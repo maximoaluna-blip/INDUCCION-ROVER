@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi avance — Plataforma Rover ASC</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <script>(function(){try{var t=localStorage.getItem('rover-theme');if(t==='dark'||(!t&&window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches)){document.documentElement.setAttribute('data-theme','dark');}}catch(e){}})();</script>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root { --morado: #622599; --morado-oscuro: #3d1660; --amarillo: #FFE675; --gris-bg: #f2f5f7; --gris-card: #ffffff;
+                --gris-texto: #2c2927; --gris-tenue: #636363; --gris-borde: #e0e0e0; --verde: #2e7d32; --naranja: #B34700; }
+        [data-theme="dark"] { --gris-bg: #1a1a1a; --gris-card: #2a2a2a; --gris-texto: #f0f0f0; --gris-tenue: #b0b0b0; --gris-borde: #3a3a3a; --verde: #81c784; --naranja: #ffb74d; }
+        body { font-family: 'Montserrat', sans-serif; background: var(--gris-bg); color: var(--gris-texto); line-height: 1.6; min-height: 100vh; }
+        .top-bar { background: var(--morado); padding: 14px 0; }
+        .top-bar-inner { max-width: 1000px; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+        .top-bar .logos { display: flex; align-items: center; gap: 15px; }
+        .top-bar .logos img { height: 40px; }
+        .top-bar a { color: var(--amarillo); font-weight: 600; text-decoration: none; font-size: .9em; }
+        .container { max-width: 1000px; margin: 0 auto; padding: 32px 16px 60px; }
+        h1 { color: var(--morado); font-size: 1.9em; margin-bottom: 6px; }
+        [data-theme="dark"] h1, [data-theme="dark"] h2 { color: #c9a6ff; }
+        h2 { color: var(--morado); font-size: 1.3em; margin: 28px 0 12px; }
+        .tenue { color: var(--gris-tenue); }
+        .card { background: var(--gris-card); border: 1px solid var(--gris-borde); border-radius: 12px; padding: 20px; margin-top: 16px; }
+        label { font-weight: 600; display: block; margin: 12px 0 6px; }
+        input[type=email], input[type=text], textarea { width: 100%; padding: 10px; font: inherit; border: 1px solid var(--gris-borde); border-radius: 8px; background: var(--gris-card); color: var(--gris-texto); }
+        .btn { display: inline-block; background: var(--morado); color: #fff; border: 0; border-radius: 8px; padding: 10px 18px; font: 600 1em 'Montserrat', sans-serif; cursor: pointer; margin-top: 12px; text-decoration: none; }
+        .btn.sec { background: transparent; color: var(--morado); border: 2px solid var(--morado); }
+        [data-theme="dark"] .btn.sec { color: #c9a6ff; border-color: #c9a6ff; }
+        .btn:disabled { opacity: .6; cursor: wait; }
+        .msg { margin-top: 10px; font-weight: 600; }
+        .kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 12px; margin-top: 16px; }
+        .kpi { background: var(--gris-card); border: 1px solid var(--gris-borde); border-radius: 12px; padding: 16px; }
+        .kpi .n { font-size: 2em; font-weight: 800; color: var(--morado); line-height: 1.1; }
+        [data-theme="dark"] .kpi .n { color: #c9a6ff; }
+        .linea { margin-top: 20px; }
+        .linea h3 { font-size: 1.05em; border-left: 5px solid var(--morado); padding-left: 10px; margin-bottom: 8px; }
+        .curso { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 10px 12px; border-bottom: 1px solid var(--gris-borde); flex-wrap: wrap; }
+        .curso a { color: inherit; }
+        .estado { font-size: .85em; font-weight: 700; padding: 3px 10px; border-radius: 12px; white-space: nowrap; }
+        .estado.ok { background: #e8f5e9; color: #1b5e20; }
+        .estado.curso-en { background: #fff3e0; color: #8a3a00; }
+        .estado.no { background: #eeeeee; color: #424242; }
+        .barra { height: 10px; background: var(--gris-borde); border-radius: 6px; overflow: hidden; margin-top: 6px; }
+        .barra > span { display: block; height: 100%; background: var(--morado); }
+        details summary { cursor: pointer; font-weight: 600; margin-top: 8px; }
+        .hidden { display: none; }
+        fieldset { border: 0; }
+        @media (max-width: 600px) { h1 { font-size: 1.5em; } }
+    </style>
+</head>
+<body>
+    <div class="top-bar"><div class="top-bar-inner">
+        <div class="logos"><img src="assets/logo-asc.png" alt="Asociación Scouts de Colombia"></div>
+        <a href="index.html">&#8592; Volver a los cursos</a>
+    </div></div>
+
+    <main class="container">
+        <h1>Mi avance</h1>
+        <p class="tenue">Los cursos de la plataforma Rover que llevas y los que ya aprobaste.</p>
+
+        <!-- Ingreso -->
+        <section id="ingreso" class="card hidden" aria-labelledby="tIngreso">
+            <h2 id="tIngreso" style="margin-top:0">Ingresa con tu correo</h2>
+            <p class="tenue">Te enviamos un código de 6 dígitos al correo con el que te inscribiste. Después, este navegador te recuerda: los cursos traerán tu avance solos.</p>
+            <label for="correo">Correo</label>
+            <input type="email" id="correo" autocomplete="email">
+            <button class="btn" id="btnCodigo" type="button">Enviarme el código</button>
+            <div id="cajaCodigo" class="hidden">
+                <label for="codigo">Código</label>
+                <input type="text" id="codigo" inputmode="numeric" maxlength="6" autocomplete="one-time-code">
+                <button class="btn" id="btnEntrar" type="button">Entrar</button>
+            </div>
+            <p id="msgIngreso" class="msg" role="status"></p>
+        </section>
+
+        <!-- Avance -->
+        <section id="avance" class="hidden" aria-live="polite">
+            <p id="saludo" style="font-size:1.1em;margin-top:12px"></p>
+            <div class="kpis" id="kpis"></div>
+            <div id="lineas"></div>
+            <p style="margin-top:20px"><button class="btn sec" id="btnSalir" type="button">Cerrar sesión en este navegador</button></p>
+        </section>
+
+        <!-- Retroalimentación -->
+        <section class="card" aria-labelledby="tRetro" style="margin-top:32px">
+            <h2 id="tRetro" style="margin-top:0">Observaciones, recomendaciones y felicitaciones</h2>
+            <p class="tenue">Cuéntanos qué mejorar o qué te sirvió. Es anónimo, salvo que pidas respuesta. No escribas nombres de otras personas.</p>
+            <fieldset>
+                <legend class="tenue" style="margin-top:8px">¿Qué quieres dejarnos?</legend>
+                <label style="font-weight:400;display:inline-block;margin-right:14px"><input type="radio" name="tipo" value="observacion" checked> Observación</label>
+                <label style="font-weight:400;display:inline-block;margin-right:14px"><input type="radio" name="tipo" value="recomendacion"> Recomendación</label>
+                <label style="font-weight:400;display:inline-block"><input type="radio" name="tipo" value="felicitacion"> Felicitación</label>
+            </fieldset>
+            <label for="retroTexto">Tu mensaje</label>
+            <textarea id="retroTexto" rows="4" maxlength="2000"></textarea>
+            <label style="font-weight:400"><input type="checkbox" id="retroQuiere"> Quiero que me respondan</label>
+            <div id="retroContactoBox" class="hidden">
+                <label for="retroContacto">Correo para responderte</label>
+                <input type="email" id="retroContacto">
+                <p class="tenue" style="font-size:.85em">Solo lo usamos para responder este mensaje (Ley 1581 de 2012).</p>
+            </div>
+            <button class="btn" id="btnRetro" type="button">Enviar</button>
+            <p id="msgRetro" class="msg" role="status"></p>
+        </section>
+    </main>
+
+    <script>
+    (function () {
+        // Backend de Rover: propio, con su token y su hoja (ADR-020). Fuera del portal a propósito.
+        var API = 'https://script.google.com/macros/s/AKfycbzHd4KB4MafCKKPp8kEf9V-vLnlsCKUhmqR6eMFB-Qvz2f03xy9bYSx86eGUuS5RkfX2g/exec';
+        var TOKEN = 'ROVER_ASC_2025';
+        var CLAVE = 'ascSesionRover';   // la misma llave que usan los cursos Rover (templates/engine.js)
+        var $ = function (id) { return document.getElementById(id); };
+        function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+        function leerSesion() { try { var s = JSON.parse(localStorage.getItem(CLAVE) || 'null'); if (s && s.email && /^[0-9a-f]{64}$/.test(s.llave || '')) return s; } catch (e) {} return null; }
+        function guardarSesion(email, llave) { try { localStorage.setItem(CLAVE, JSON.stringify({ email: email, llave: llave, desde: new Date().toISOString() })); } catch (e) {} }
+        function getJSON(url) { return fetch(url, { redirect: 'follow' }).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }); }
+
+        function mostrarIngreso(texto) {
+            $('avance').classList.add('hidden'); $('ingreso').classList.remove('hidden');
+            if (texto) $('msgIngreso').textContent = texto;
+        }
+
+        $('btnCodigo').onclick = function () {
+            var email = ($('correo').value || '').trim().toLowerCase();
+            if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) { $('msgIngreso').textContent = '⚠️ Escribe un correo válido.'; return; }
+            this.disabled = true; var b = this;
+            $('msgIngreso').textContent = 'Enviando el código…';
+            getJSON(API + '?action=recover&v=2&email=' + encodeURIComponent(email)).then(function (d) {
+                b.disabled = false;
+                if (d && d.success && d.data && d.data.codeSent) { $('cajaCodigo').classList.remove('hidden'); $('msgIngreso').textContent = '📧 ' + d.data.message; $('codigo').focus(); }
+                else $('msgIngreso').textContent = '⚠️ ' + ((d && d.error) || 'No pudimos enviar el código.');
+            }).catch(function () { b.disabled = false; $('msgIngreso').textContent = '⚠️ Sin conexión con el servidor.'; });
+        };
+
+        $('btnEntrar').onclick = function () {
+            var email = ($('correo').value || '').trim().toLowerCase();
+            var codigo = ($('codigo').value || '').replace(/\s/g, '');
+            if (!/^\d{6}$/.test(codigo)) { $('msgIngreso').textContent = '⚠️ El código tiene 6 dígitos.'; return; }
+            $('msgIngreso').textContent = 'Buscando tu avance…';
+            getJSON(API + '?action=recover&v=2&email=' + encodeURIComponent(email) + '&code=' + encodeURIComponent(codigo)).then(function (d) {
+                if (d && d.success && d.data) {
+                    if (d.data.session) guardarSesion(email, d.data.session);
+                    pintar(d.data, email);
+                } else $('msgIngreso').textContent = '⚠️ ' + ((d && d.error) || 'No encontramos avance con ese correo.');
+            }).catch(function () { $('msgIngreso').textContent = '⚠️ Sin conexión con el servidor.'; });
+        };
+
+        $('btnSalir').onclick = function () {
+            var s = leerSesion();
+            try { localStorage.removeItem(CLAVE); } catch (e) {}
+            if (s) fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify({ action: 'logout', token: TOKEN, email: s.email, session: s.llave }) }).catch(function () {});
+            mostrarIngreso('Cerraste la sesión en este navegador.');
+        };
+
+        // Catálogo: líneas del portal y cursos de cada una (mismo dominio).
+        function cargarCatalogo() {
+            // Una sola "línea": Rover. Mismo formato que lineas.json del portal.
+            return Promise.resolve([{ name: 'Plataforma Rover', icon: '🔥', color: '#622599', status: 'active', url: './' }]).then(function (lineas) {
+                var activas = lineas;
+                return Promise.all(activas.map(function (l) {
+                    return fetch(l.url + '02-Plataforma-Web/cursos.json', { cache: 'no-cache' }).then(function (r) { return r.json(); })
+                        .then(function (cs) { l.cursos = cs.filter(function (c) { return c.status === 'active'; }); return l; })
+                        .catch(function () { l.cursos = []; return l; });
+                }));
+            });
+        }
+
+        function pintar(d, email) {
+            $('ingreso').classList.add('hidden');
+            $('avance').classList.remove('hidden');
+            var nombre = (d.registration && d.registration.fullName) ? d.registration.fullName.split(' ')[0] : '';
+            $('saludo').innerHTML = (nombre ? 'Hola, <strong>' + esc(nombre) + '</strong>. ' : '') + '<span class="tenue">' + esc(email) + '</span>';
+            var certs = {}; (d.certificates || []).forEach(function (c) { if (c.course && !certs[c.course]) certs[c.course] = c; });
+            var mods = {}; (d.modules || []).forEach(function (m) { if (!m.course) return; (mods[m.course] = mods[m.course] || {})[m.moduleCompleted] = true; });
+            cargarCatalogo().then(function (lineas) {
+                var tot = 0, aprob = 0, enCurso = 0, html = '';
+                lineas.forEach(function (l) {
+                    var filas = '', aL = 0;
+                    l.cursos.sort(function (a, b) { return (a.level - b.level) || (a.order - b.order); }).forEach(function (c) {
+                        tot++;
+                        var cert = certs[c.courseId];
+                        var hechos = mods[c.courseId] ? Object.keys(mods[c.courseId]).length : 0;
+                        var href = l.url + '02-Plataforma-Web/' + (c.file || (c.folder + '/index.html'));
+                        var est;
+                        if (cert) { aprob++; aL++; est = '<span class="estado ok">✅ Aprobado' + (cert.certificateCode ? ' · ' + esc(cert.certificateCode) : '') + '</span>'; }
+                        else if (hechos > 0) { enCurso++; est = '<span class="estado curso-en">En curso · ' + hechos + ' lección' + (hechos === 1 ? '' : 'es') + '</span>'; }
+                        else est = '<span class="estado no">Sin empezar</span>';
+                        filas += '<div class="curso"><span>' + esc(c.icon || '') + ' <a href="' + esc(href) + '">' + esc(c.title) + '</a></span>' + est + '</div>';
+                    });
+                    var pct = l.cursos.length ? Math.round(aL * 100 / l.cursos.length) : 0;
+                    html += '<div class="linea card"><h3 style="border-left-color:' + esc(l.color || '#622599') + '">' + esc(l.icon || '') + ' ' + esc(l.name) +
+                        ' <span class="tenue" style="font-weight:400">· ' + aL + ' de ' + l.cursos.length + ' aprobados</span></h3>' +
+                        '<div class="barra" aria-hidden="true"><span style="width:' + pct + '%;background:' + esc(l.color || '#622599') + '"></span></div>' +
+                        '<details' + (aL > 0 || enCurso > 0 ? ' open' : '') + '><summary>Ver cursos</summary>' + filas + '</details></div>';
+                });
+                $('kpis').innerHTML =
+                    '<div class="kpi"><div class="n">' + aprob + '</div>cursos aprobados</div>' +
+                    '<div class="kpi"><div class="n">' + enCurso + '</div>cursos en curso</div>' +
+                    '<div class="kpi"><div class="n">' + tot + '</div>cursos publicados</div>';
+                $('lineas').innerHTML = html;
+            });
+        }
+
+        // Al entrar: si hay sesión, se trae el avance sin pedir código.
+        var ses = leerSesion();
+        if (ses) {
+            $('saludo').textContent = 'Cargando tu avance…';
+            $('avance').classList.remove('hidden');
+            getJSON(API + '?action=recover&v=2&email=' + encodeURIComponent(ses.email) + '&session=' + encodeURIComponent(ses.llave)).then(function (d) {
+                if (d && d.success && d.data) pintar(d.data, ses.email);
+                else { if (d && d.data && d.data.sessionError) { try { localStorage.removeItem(CLAVE); } catch (e) {} } $('correo').value = ses.email; mostrarIngreso((d && d.error) || ''); }
+            }).catch(function () { mostrarIngreso('⚠️ Sin conexión con el servidor.'); });
+        } else {
+            mostrarIngreso('');
+        }
+
+        // Retroalimentación del portal (anónima salvo que pida respuesta).
+        $('retroQuiere').onchange = function () {
+            $('retroContactoBox').classList.toggle('hidden', !this.checked);
+            var s = leerSesion(); if (this.checked && !$('retroContacto').value && s) $('retroContacto').value = s.email;
+        };
+        $('btnRetro').onclick = function () {
+            var texto = ($('retroTexto').value || '').trim();
+            var quiere = $('retroQuiere').checked, contacto = ($('retroContacto').value || '').trim();
+            if (texto.length < 5) { $('msgRetro').textContent = '⚠️ Escribe tu mensaje.'; return; }
+            if (quiere && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(contacto)) { $('msgRetro').textContent = '⚠️ Escribe un correo válido para responderte.'; return; }
+            var b = this; b.disabled = true; $('msgRetro').textContent = 'Enviando…';
+            var tipo = document.querySelector('input[name="tipo"]:checked').value;
+            fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify({ action: 'feedback', token: TOKEN, tipo: tipo, texto: texto, quiereRespuesta: quiere, contacto: quiere ? contacto : '', linea: 'rover', curso: 'portal-rover' }) })
+                .then(function (r) { return r.json(); })
+                .then(function (res) { b.disabled = false; if (res && res.success) { $('msgRetro').textContent = '✅ ¡Gracias! Recibimos tu mensaje.'; $('retroTexto').value = ''; } else $('msgRetro').textContent = '⚠️ ' + ((res && res.error) || 'No pudimos enviarlo.'); })
+                .catch(function () { b.disabled = false; $('msgRetro').textContent = '⚠️ Sin conexión.'; });
+        };
+    })();
+    </script>
+    <script src="assets/theme-toggle.js"></script>
+</body>
+</html>

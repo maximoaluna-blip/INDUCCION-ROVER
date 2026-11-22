@@ -30,6 +30,16 @@ var RECOVER_CODIGO_SEG = 600;     // vida del codigo
 var RECOVER_INTENTOS = 3;         // intentos fallidos que lo invalidan
 var CONTACTO_DATOS = 'adultos.valle@scout.org.co';
 
+// --- Sesion recordada y retroalimentacion (22-nov-2026) ---
+// Tras un codigo valido, el backend entrega una LLAVE de sesion. El navegador la
+// guarda y todos los cursos (mismo dominio) recuperan el avance solos con ella,
+// sin pedir otro codigo: antes habia que recuperar curso por curso. En la hoja se
+// guarda solo el hash de la llave, nunca la llave.
+var SESION_DIAS = 180;            // vida de una llave de sesion
+var FEEDBACK_POR_MINUTO = 20;     // tope GLOBAL de mensajes de retroalimentacion por minuto
+var FEEDBACK_MAX_TEXTO = 2000;
+
+
 // ============================================================================
 // FUNCIONES AUXILIARES (HELPERS)
 // ============================================================================
@@ -309,6 +319,18 @@ var SHEET_CONFIG = {
   planes: {
     name: 'Planes',
     headers: ['Timestamp', 'Email', 'Nombre', 'Curso', 'PlanId', 'PlanType', 'Contenido']
+  },
+  // Llaves de sesion: SOLO el hash sha256 de la llave. Quien lea la hoja no puede
+  // entrar como nadie.
+  sesiones: {
+    name: 'Sesiones',
+    headers: ['Creada', 'HashLlave', 'Email', 'Vence', 'UltimoUso']
+  },
+  // Observaciones, recomendaciones y felicitaciones. ANONIMA por defecto: el
+  // correo solo se guarda si la persona pide respuesta (QuiereRespuesta = 1).
+  retroalimentacion: {
+    name: 'Retroalimentacion',
+    headers: ['Timestamp', 'Tipo', 'Linea', 'Curso', 'Texto', 'QuiereRespuesta', 'Contacto', 'Estado', 'Respuesta']
   }
 };
 
@@ -385,11 +407,77 @@ function handleRecover(params) {
     }
     return recoverData_(email, cursoPedido, '');
   }
+  // Sesion recordada: con una llave vigente de ESTE correo no se pide codigo.
+  var llave = sanitize(params.session, 80);
+  if (llave) {
+    if (!validarSesion_(email, llave)) {
+      return jsonResponse(false, { sessionError: true }, 'Tu sesion vencio. Pide un codigo nuevo para recuperar tu avance.');
+    }
+    return recoverData_(email, cursoPedido, '', '');
+  }
   var codigo = sanitize(params.code, 10);
   if (!codigo) return enviarCodigoRecuperacion_(email);
   var verif = verificarCodigoRecuperacion_(email, codigo);
   if (!verif.ok) return jsonResponse(false, { codeError: verif.motivo }, verif.mensaje);
-  return recoverData_(email, cursoPedido, sanitize(params.consentVersion, 20));
+  // El codigo demostro que el correo es suyo: se le entrega una llave para no
+  // volver a pedirlo en este dispositivo.
+  return recoverData_(email, cursoPedido, sanitize(params.consentVersion, 20), true);
+}
+
+/** Crea una llave de sesion para el correo y guarda SOLO su hash. Devuelve la llave. */
+function crearSesion_(email) {
+  try {
+    var llave = (Utilities.getUuid() + Utilities.getUuid()).replace(/-/g, '');
+    var ahora = new Date();
+    var vence = new Date(ahora.getTime() + SESION_DIAS * 86400000);
+    var sh = getOrCreateSheet(SHEET_CONFIG.sesiones.name, SHEET_CONFIG.sesiones.headers);
+    sh.appendRow([ahora, hashCorreo_(llave), email, vence, ahora]);
+    return llave;
+  } catch (err) {
+    return ''; // sin llave se sigue como antes: con codigo
+  }
+}
+
+/** La llave vale si su hash esta en la hoja, es de ESTE correo y no vencio. */
+function validarSesion_(email, llave) {
+  if (!/^[0-9a-f]{64}$/.test(llave)) return false;
+  var hash = hashCorreo_(llave);
+  var cache = CacheService.getScriptCache();
+  var enCache = cache.get('ses_' + hash);
+  if (enCache) return enCache === email;
+  try {
+    var sh = getOrCreateSheet(SHEET_CONFIG.sesiones.name, SHEET_CONFIG.sesiones.headers);
+    var data = sh.getDataRange().getValues();
+    var ahora = new Date();
+    for (var i = data.length - 1; i >= 1; i--) {
+      if (String(data[i][1]) === hash) {
+        if (String(data[i][2]).toLowerCase() !== email) return false;
+        if (new Date(data[i][3]) < ahora) return false;
+        sh.getRange(i + 1, 5).setValue(ahora);
+        cache.put('ses_' + hash, email, 3600);
+        return true;
+      }
+    }
+  } catch (err) { /* sin hoja no hay sesiones */ }
+  return false;
+}
+
+/** Cerrar sesion: la llave deja de valer (se le pone vencida). */
+function revocarSesion_(email, llave) {
+  if (!/^[0-9a-f]{64}$/.test(llave || '')) return false;
+  var hash = hashCorreo_(llave);
+  CacheService.getScriptCache().remove('ses_' + hash);
+  try {
+    var sh = getOrCreateSheet(SHEET_CONFIG.sesiones.name, SHEET_CONFIG.sesiones.headers);
+    var data = sh.getDataRange().getValues();
+    for (var i = 1; i < data.length; i++) {
+      if (String(data[i][1]) === hash && String(data[i][2]).toLowerCase() === email) {
+        sh.getRange(i + 1, 4).setValue(new Date(0));
+        return true;
+      }
+    }
+  } catch (err) { }
+  return false;
 }
 
 /**
@@ -399,8 +487,11 @@ function handleRecover(params) {
  * la UNICA escritura de este GET, y solo ocurre con el codigo ya verificado: quien
  * llega aqui demostro que el correo es suyo, y solo se tocan sus propias celdas.
  */
-function recoverData_(email, cursoPedido, consentVersion) {
+function recoverData_(email, cursoPedido, consentVersion, sesionNueva) {
   var result = {
+    // Llave de sesion recien creada (solo tras un codigo valido). Ver handleRecover.
+    // Se llena al final, y SOLO si el correo tiene datos: sin avance no hay llave.
+    session: null,
     registration: null,
     // null cuando no se pregunto por un curso; true/false cuando si (ADR-082).
     // Este GET es publico y sin autenticar, asi que NO escribe: el alta la crea el
@@ -575,6 +666,7 @@ function recoverData_(email, cursoPedido, consentVersion) {
     return jsonResponse(false, null, 'No se encontraron datos para el email: ' + email);
   }
 
+  if (sesionNueva === true) result.session = crearSesion_(email) || null;
   return jsonResponse(true, result);
 }
 
@@ -1032,6 +1124,12 @@ function doPost(e) {
       case 'plan':
         return handlePlan(body, timestamp);
 
+      case 'feedback':
+        return handleFeedback(body, timestamp);
+
+      case 'logout':
+        return jsonResponse(true, { revoked: revocarSesion_(email || '', sanitize(body.session, 80)) });
+
       default:
         return jsonResponse(false, null, 'Accion POST no reconocida: ' + action);
     }
@@ -1044,6 +1142,36 @@ function doPost(e) {
 // ============================================================================
 // MANEJADORES DE ACCIONES POST
 // ============================================================================
+
+/**
+ * Observaciones, recomendaciones y felicitaciones (22-nov-2026).
+ * ANONIMA POR DEFECTO: el correo de contacto solo se guarda si la persona marca
+ * que quiere respuesta. El texto es libre: se recorta y se guarda tal cual; la
+ * interfaz pide no escribir nombres de terceros (ADR-087).
+ * Sin correo no hay rate limit por persona: hay un tope GLOBAL por minuto.
+ */
+function handleFeedback(body, timestamp) {
+  var tipos = { observacion: 1, recomendacion: 1, felicitacion: 1 };
+  var tipo = String(body.tipo || '').toLowerCase();
+  if (!tipos[tipo]) return jsonResponse(false, null, 'Tipo invalido: observacion, recomendacion o felicitacion.');
+  var texto = sanitize(body.texto, FEEDBACK_MAX_TEXTO);
+  if (!texto || texto.length < 5) return jsonResponse(false, null, 'Escribe tu mensaje (minimo 5 caracteres).');
+  var quiere = body.quiereRespuesta === true;
+  var contacto = '';
+  if (quiere) {
+    contacto = String(sanitize(body.contacto, 200) || '').toLowerCase();
+    if (!validateEmail(contacto)) return jsonResponse(false, null, 'Para responderte necesitamos un correo valido.');
+  }
+  var cache = CacheService.getScriptCache();
+  var minuto = 'fb_' + Math.floor(Date.now() / 60000);
+  var n = parseInt(cache.get(minuto) || '0', 10);
+  if (n >= FEEDBACK_POR_MINUTO) return jsonResponse(false, null, 'Hay muchos mensajes en este momento. Intenta en un minuto.');
+  cache.put(minuto, String(n + 1), 120);
+  var sh = getOrCreateSheet(SHEET_CONFIG.retroalimentacion.name, SHEET_CONFIG.retroalimentacion.headers);
+  sh.appendRow([timestamp, tipo, sanitize(body.linea, 60), sanitize(body.curso, 120), texto,
+    quiere ? 1 : 0, contacto, 'nuevo', '']);
+  return jsonResponse(true, { saved: true });
+}
 
 /**
  * Registra un nuevo estudiante.

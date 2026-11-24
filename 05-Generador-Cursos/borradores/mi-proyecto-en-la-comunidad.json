@@ -3,7 +3,7 @@
   "title": "Mi proyecto de servicio en la comunidad",
   "subtitle": "Ruta Servir en la comunidad · Nivel 3 · Proyecto",
   "description": "Para el Rover que quiere hacer un proyecto de servicio con una organización de su comunidad. En unos 45 minutos ves la necesidad con quienes la viven, diseñas tu proyecto, lo cuidas, lo acuerdas y decides cómo lo vas a evaluar y a mostrar. Lección a lección vas armando tu plan, y al final lo descargas para llevarlo a la reunión donde lo acuerdas. Basado en el Modelo de Aplicación de la Política Nacional de Programa de Jóvenes (2026), la Guía de Dirigente de Clan (2026) y el Equipo de Bolsillo - Rover (2025).",
-  "contentVersion": "2026-10-04",
+  "contentVersion": "2026-11-23",
   "route": "comunidad",
   "level": 3,
   "branch": null,
@@ -151,22 +151,24 @@
         "title": "Evaluación - La necesidad",
         "questions": [
           {
-            "text": "Un Rover propone hacer visitas en un hogar de adultos mayores. La directora le dice que eso es justo lo que más les falta: los residentes casi no reciben visitas. ¿Qué es lo más coherente con la lección?",
+            "text": "Un Rover propone hacer visitas en un hogar de adultos mayores, y la directora le confirma que eso es justo lo que más les falta. Según el primer paso que da el Modelo, ¿qué deja definido en su plan?",
             "options": [
-              "Seguir con las visitas y definir con la directora qué días y a qué residentes les sirven",
-              "Dejar que la directora le arme el proyecto entero, porque ella sabe qué necesita el hogar",
-              "Sumarles a las visitas pintar la fachada: así el proyecto deja algo que se vea"
+              "Para quién son las visitas y qué criterios de calidad tendrán, y anota por su rol lo que dijo la directora.",
+              "Para quién son las visitas y qué producto esperan de ellas, y anota por su rol lo que dijo la directora.",
+              "Para quién son las visitas y qué competencias le dejarán a él, y anota por su rol lo que dijo la directora."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "el primer paso es este: «Define el “para quién” (audiencia/destinatario) y el producto esperado» (p. 101)."
           },
           {
-            "text": "El hogar le pide tres cosas: visitas los fines de semana, arreglar el jardín y ayuda con trámites de salud; lo que más pesa son las visitas. El Rover tiene cuatro sábados libres. ¿Qué hace con su plan?",
+            "text": "El hogar le pide tres cosas: visitas los fines de semana, arreglar el jardín y ayuda con trámites de salud; lo que más pesa son las visitas. El Rover tiene cuatro sábados libres. ¿Qué escribe en su plan, según la lección?",
             "options": [
-              "Escoge las visitas y anota en su plan que el jardín y los trámites quedan por fuera",
-              "Escoge las visitas y deja abierto lo demás, por si en el camino le alcanza el tiempo",
-              "Toma las tres, una por sábado, porque fue el hogar el que se las pidió todas"
+              "Las visitas, y en el alcance escribe qué incluye el proyecto y qué podría sumar: el jardín y los trámites.",
+              "Las tres cosas, y en el alcance escribe qué incluye cada sábado y en qué orden: visitas, jardín, trámites.",
+              "Las visitas, y en el alcance escribe qué incluye el proyecto y qué no incluye: el jardín y los trámites."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "pide ponerle alcance a tu idea: ¿qué incluye y qué no incluye tu proyecto? (p. 19)."
           }
         ],
         "nextLabel": "Continuar: diseñar ➡️"
@@ -253,22 +255,24 @@
         "title": "Evaluación - Diseñar",
         "questions": [
           {
-            "text": "En marzo, el Rover escribe el objetivo de sus visitas al hogar de adultos mayores. ¿Cuál lo dice mejor?",
+            "text": "El Rover y el hogar acordaron que el proyecto es conseguir voluntarios fijos para las visitas de los sábados. En marzo, el Rover escribe el objetivo. ¿Cuál cumple lo que la lección le pide a un objetivo?",
             "options": [
-              "Que el Rover haga cuatro visitas al hogar en abril, de dos horas cada sábado",
-              "Que al terminar abril cada residente que no recibía visitas tenga una por semana",
-              "Que este año los residentes del hogar se sientan más acompañados y felices"
+              "Que antes de junio el hogar tenga diez voluntarios fijos para las visitas de los sábados.",
+              "Que antes de junio el Rover visite diez tiendas del barrio para buscar voluntarios al hogar.",
+              "Que antes de junio el Rover dé diez charlas en el barrio para buscar voluntarios al hogar."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "«ayudar al comedor» no es un objetivo; «que antes de junio el comedor tenga diez donantes fijos de mercado» sí. Y «visitar las tiendas del barrio» tampoco: es una actividad"
           },
           {
-            "text": "A mitad del proyecto, al Rover le faltan $150.000 para el material de las visitas, y la directora le ofrece que el hogar los ponga. ¿Qué es lo más coherente con la lección?",
+            "text": "Al formular su proyecto, el Rover calcula que necesita $150.000 para el material de las visitas, y el hogar ofrece poner la mitad. ¿Cómo lo deja en el campo de recursos, según la lección?",
             "options": [
-              "Aceptarla, y dejar en el plan qué pone el hogar y quién responde por esa plata",
-              "No aceptarla y conseguirla con su Clan: los recursos son responsabilidad de los Rovers",
-              "Aceptarla y pedir también un apoyo de la Asociación, por si el hogar se queda corto otra vez"
+              "Que la otra mitad la responde su adulto acompañante del Clan, y que el aporte del hogar queda escrito.",
+              "Que la otra mitad la responde la Asociación, con un acuerdo al cierre, y que el aporte del hogar queda escrito.",
+              "Que la otra mitad la responden los Rovers que hacen el proyecto, y que el aporte del hogar queda escrito."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "los recursos del proyecto —fondos, materiales, logística— son responsabilidad exclusiva de los Rovers que lo hacen; solo de manera excepcional la Asociación podría apoyar, y con acuerdos explícitos previos."
           }
         ],
         "nextLabel": "Continuar: cuidar y acordar ➡️"
@@ -369,22 +373,24 @@
         "title": "Evaluación - Cuidar y acordar",
         "questions": [
           {
-            "text": "El proyecto de un Rover es leerles cuentos a niños del barrio en la biblioteca comunitaria, los sábados. Según la lección, ¿qué debería decir el campo de cuidados de su plan?",
+            "text": "El proyecto de un Rover de 19 años es leerles cuentos a niños del barrio en la biblioteca comunitaria, los sábados. En su campo de cuidados escribe que siempre habrá alguien de la biblioteca presente y que su adulto acompañante del Clan estará al tanto. ¿Por qué no basta con que esté él, según la lección?",
             "options": [
-              "Que irá con su adulto acompañante del Clan, así que nadie de la biblioteca necesita estar",
-              "Que leerá con alguien de la biblioteca presente y que antes conocerá su política",
-              "Que, como ya es mayor de edad, puede quedarse con los niños si la bibliotecaria sale un rato"
+              "Porque la biblioteca, aunque sea un espacio público, es la que responde por los niños; además, seguirá la política de la biblioteca.",
+              "Porque él, aunque ya sea mayor de edad, no cuenta como uno de los adultos del cuidado; además, seguirá la política de la biblioteca.",
+              "Porque leer cuentos, aunque lo proponga él, es una actividad de la biblioteca; además, seguirá la política de la biblioteca."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Tú no eres el adulto a cargo ni cuentas como uno en la proporción de adultos: sigues siendo Protagonista de Programa"
           },
           {
-            "text": "La fundación, el Consejo de Clan y el adulto acompañante de una Rover firmaron su plan el martes, con los cuidados escritos. Ella quiere empezar este sábado. ¿Qué es lo más coherente con la lección?",
+            "text": "Una Rover tiene listo el plan de su proyecto con una fundación y quiere firmarlo antes de empezar, como recomienda este curso. ¿Con quiénes lo firma, según la lección?",
             "options": [
-              "Esperar a la siguiente reunión del Clan, porque el Consejo debe revisarlo una vez más",
-              "Empezar el sábado, porque así quedó en el plan que firmaron las tres partes",
-              "Pedirle a la fundación una carta aparte que la autorice"
+              "Con su Consejo de Clan, su adulto acompañante del Clan y el responsable de la fundación, antes del primer día.",
+              "Con su Consejo de Clan, su adulto acompañante del Clan y la Asociación Scouts de Colombia, antes del primer día.",
+              "Con su adulto acompañante del Clan, el responsable de la fundación y la Asociación Scouts de Colombia, antes del primer día."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Por su rol: el Consejo de Clan, tu adulto acompañante del Clan y el responsable de la organización."
           }
         ],
         "nextLabel": "Continuar: evaluar y mostrar ➡️"
@@ -482,22 +488,24 @@
         "title": "Evaluación - Evaluar y mostrar",
         "questions": [
           {
-            "text": "Para sus visitas al hogar, un Rover escribió tres criterios y los compartió con el hogar y su Clan: «que cada residente sin visitas reciba una por semana», «que el hogar pida repetirlo» y «que el hogar lleve un registro de las visitas de cada residente». ¿Qué le cambiarías?",
+            "text": "Para sus visitas al hogar, un Rover escribió siete criterios para saber si funcionó, todos sobre cosas que se ven en el hogar. ¿Qué le aconsejas, según la lección?",
             "options": [
-              "Nada: son tres, todos se pueden ver en el hogar y ya están compartidos",
-              "Agregar «que yo me sienta útil»: lo que vive el Rover también cuenta",
-              "Nada de fondo, pero sumar dos o tres criterios más del hogar para no quedarse corto"
+              "Que deje cinco de los siete, los que más se vean en el hogar, y los comparta con el hogar y con su Clan.",
+              "Que deje cinco de los siete, los que más se vean en el hogar, y los comparta con su Clan y su adulto acompañante.",
+              "Que deje cuatro de los siete, los que más se vean en el hogar, y los comparta con el hogar y con su Clan."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Escribe ahora dos a cuatro criterios que se puedan ver: algo que pasa en la comunidad, no algo que sientes."
           },
           {
-            "text": "El Rover va a presentar su proyecto en el hogar, ante los residentes y quienes lo ayudaron. ¿Qué es lo más coherente con la lección?",
+            "text": "El Rover va a presentar su proyecto en el hogar y quiere mostrar fotos de las visitas donde se ve a los residentes. Según la lección, ¿cómo prepara esa presentación?",
             "options": [
-              "Mostrar qué pasó con sus criterios y dejar que los residentes digan cómo lo vivieron",
-              "Mostrar las fotos que tomó de cada residente, sin preguntarle antes al hogar, para que se reconozcan",
-              "Contar sábado por sábado lo que hizo: así el hogar ve todo el trabajo que hubo"
+              "Ante otras fundaciones que podrían repetirlo, recogiendo sus impresiones, y con las fotos de personas revisadas antes según las directrices.",
+              "Ante quienes participaron o se beneficiaron, recogiendo sus impresiones, y con las fotos de personas revisadas antes según las directrices.",
+              "Ante otras fundaciones que podrían repetirlo, recogiendo sus impresiones, y con las fotos de personas que los residentes elijan al verlas."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "una presentación pública «ante quienes participaron, intervinieron o se vieron beneficiados», recogiendo sus impresiones (p. 101)."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

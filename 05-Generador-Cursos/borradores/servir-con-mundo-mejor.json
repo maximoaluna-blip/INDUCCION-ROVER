@@ -3,7 +3,7 @@
   "title": "Servir más allá del Grupo: Mundo Mejor",
   "subtitle": "Servir en la comunidad · Nivel 1",
   "description": "La puerta de la ruta Servir en la comunidad. En ~40 minutos vas a ver qué cambia cuando sirves con tu comunidad y no para ella, cómo se ordenan las iniciativas de Scouts por los ODS, con quién se acuerda un servicio fuera del Grupo y cómo cuidarte y cuidar a otros cuando sirves afuera.",
-  "contentVersion": "2026-10-04",
+  "contentVersion": "2026-11-23",
   "route": "comunidad",
   "level": 1,
   "branch": null,
@@ -103,22 +103,24 @@
         "title": "Evaluación - Hacer con",
         "questions": [
           {
-            "text": "La junta de una vereda le pide a tu Clan que la ayude a redactar la carta a la alcaldía por el camino que se inunda cada invierno. Un Rover propone hacer antes una asamblea con toda la vereda, para confirmar que eso es lo que de verdad necesita. ¿Qué es lo más coherente con la lección?",
+            "text": "La junta de una vereda le pide a tu Clan que la ayude a redactar la carta a la alcaldía por el camino que se inunda cada invierno. ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Hacer primero la asamblea, para que la decisión salga de toda la vereda y no solo de la junta",
-              "Redactar la carta con quienes la piden: la necesidad ya la dijo la vereda, y su junta va al frente",
-              "Redactar la carta y llevarla el Clan a la alcaldía: así el trámite no depende de la junta"
+              "Proponerle a la junta abrir antes una consulta en la vereda, para que la carta salga respaldada por más vecinos",
+              "Proponerle a la junta sumar a la carta otras necesidades que el Clan vio en la vereda, para que la carta pida más",
+              "Proponerle a la junta redactar con ella la carta tal como la pidió, para que la carta salga como la vereda la necesita"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "si la comunidad ya se organizó y te dice qué necesita, hacer con es sumarte a lo que ella lleva, no volver a empezar la pregunta"
           },
           {
-            "text": "Una Rover arma una campaña de reciclaje en redes «para el planeta». ¿Qué cambio la acerca más a lo que pide la lección?",
+            "text": "Una Rover arma con su Clan una campaña de reciclaje en redes «para el planeta». ¿Qué cambio la acerca más a lo que pide la lección?",
             "options": [
-              "Conectarla con el ODS de consumo responsable, para que la campaña tenga un marco más claro",
-              "Pedirle a su adulto acompañante que la revise antes de publicarla y que corrija el mensaje",
-              "Elegir el colegio de su barrio y medir con sus estudiantes cuánto reciclan antes y después"
+              "Mantener la campaña y enmarcarla en el ODS de consumo responsable, para saber al final si de verdad sirvió",
+              "Mantener la campaña y contar cuántas cuentas la comparten en redes, para saber al final si de verdad sirvió",
+              "Mantener la campaña y dirigirla a los estudiantes del colegio de su barrio, para saber al final si de verdad sirvió"
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "No pierdas de vista el para quién: sin destinatario real, el desafío se vacía"
           }
         ],
         "nextLabel": "Continuar: Mundo Mejor ➡️"
@@ -200,22 +202,24 @@
         "title": "Evaluación - Mundo Mejor",
         "questions": [
           {
-            "text": "Tu Clan y la junta quieren recoger con los abuelos del barrio cómo se fundó, y armar con eso un recorrido por sus calles. Según la lección, ¿en qué iniciativa encaja?",
+            "text": "Tu Clan quiere servir con un grupo de estudiantes universitarios y elige el desafío Constructores de Mentes. Según la lección, ¿bajo qué iniciativa queda su proyecto?",
             "options": [
-              "Life Leaders: entrevistar y armar un recorrido son habilidades para la vida",
-              "Tribu Tierra: el recorrido se hace a pie y es movilidad activa por el barrio",
-              "Mensajeros de la Paz: recoger la memoria del barrio es parte de su trabajo"
+              "Bajo Life Leaders (Habilidades para la Vida), que le da al proyecto su marco y su reconocimiento",
+              "Bajo Health Allies (Salud y Bienestar), que le da al proyecto su marco y su reconocimiento",
+              "Bajo Mensajeros de la Paz (paz e involucramiento comunitario), que le da al proyecto su marco"
             ],
-            "correctIndex": 2
+            "correctIndex": 1,
+            "evidencia": "Salud y bienestar. Dos desafíos: Nutrición y Constructores de Mentes."
           },
           {
-            "text": "Tu Clan ya acordó con una junta ayudar a recuperar la cancha del barrio, pero todavía no ha elegido ningún desafío. ¿Qué es lo más coherente con la lección?",
+            "text": "Tu Clan acordó con una junta recuperar la cancha del barrio, y no encuentran ningún desafío de Mundo Mejor en el que encaje. ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Elegir primero un desafío de Mensajeros de la Paz: sin marco, el servicio no tiene cómo medirse ni reconocerse",
-              "Esperar a que la junta proponga el desafío: si lo elige el Clan, ya no sería un servicio hecho con ella",
-              "Empezar con la junta: el desafío ayuda a enmarcar, pero lo que no puede faltar es la necesidad y el para quién"
+              "Empezar ya con la junta: el desafío no es condición, y la Guía de Clan cuenta ese proyecto entre tus Vivencias Rovers",
+              "Empezar ya con la junta: el desafío no es condición, y el Modelo cuenta ese proyecto como una distinción de iniciativa",
+              "Elegir antes un desafío con la junta: sin él no hay marco, y el Modelo cuenta el proyecto como distinción de iniciativa"
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "Y si tu necesidad no encaja en ningún desafío, también puedes servir: el marco ayuda, pero no es una condición. La Guía de Clan cuenta los proyectos de servicio comunitario entre tus Vivencias Rovers"
           }
         ],
         "nextLabel": "Continuar: con quién se sirve ➡️"
@@ -286,22 +290,24 @@
         "title": "Evaluación - Con quién",
         "questions": [
           {
-            "text": "Una Rover suma a su proyecto de huertas a dos amigos de la universidad que no son scouts. Un compañero del Clan le advierte: «Aunque sean de afuera, el proyecto igual tiene que pasar por el Consejo de Clan». Según la lección, ¿tiene razón?",
+            "text": "Una Rover suma a su proyecto de huertas a dos amigos de la universidad que no son scouts. Según la lección, ¿cómo queda el proyecto?",
             "options": [
-              "Tiene razón a medias: pasa por el Consejo de Clan, pero los amigos salen del equipo hasta que lo aprueben",
-              "No: con gente de afuera el proyecto ya es del equipo, y lo acuerdan entre los que lo hacen",
-              "Sí: el equipo puede ser mixto, y el Consejo de Clan igual establece, orienta y evalúa el proyecto"
+              "Lo establece, orienta y evalúa el propio equipo, que ella lidera, y los dos amigos siguen dentro como parte del equipo",
+              "Lo establece, orienta y evalúa el Consejo de Clan, con ella, y los dos amigos siguen dentro como parte del equipo",
+              "Lo establece, orienta y evalúa el propio equipo, que ella lidera, y los dos amigos lo apoyan desde fuera del equipo"
             ],
-            "correctIndex": 2
+            "correctIndex": 1,
+            "evidencia": "Tu servicio fuera del Grupo no es un asunto privado entre tú y una fundación: tu Clan lo establece contigo, lo orienta y lo evalúa."
           },
           {
-            "text": "Un Rover quiere dar talleres de dibujo en la casa de la cultura de su municipio, y su adulto acompañante conoce a la coordinadora. Según la lección, ¿qué le toca al adulto?",
+            "text": "Tu Clan tiene 16 Rovers y un solo adulto acompañante, que asesora tres proyectos. Según la lección, ¿qué pasa con el acompañamiento?",
             "options": [
-              "Dejar que el Rover busque solo el contacto, para no interferir en la autonomía propia de la Rama",
-              "Presentarle a la coordinadora y seguir al tanto; los talleres los arma el Rover",
-              "Ir él a acordar los talleres con la casa de la cultura y luego pasarle al Rover las fechas"
+              "Hace falta al menos otro adulto acompañante, porque hay al menos uno por cada 7 u 8 Rovers del Clan",
+              "Alcanza con el que hay, porque el límite de cada adulto es de 5 proyectos y no un número de Rovers",
+              "Hace falta al menos otro adulto acompañante, porque hay al menos uno por cada 5 Rovers del Clan"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "En el Clan hay al menos un adulto acompañante por cada 7 u 8 Rovers, y cada uno asesora un máximo de 5 proyectos, clubes o iniciativas"
           }
         ],
         "nextLabel": "Continuar: cuidar fuera del Grupo ➡️"
@@ -383,20 +389,22 @@
           {
             "text": "La fundación donde tu Clan da refuerzo escolar les pide a los voluntarios no tomar fotos de los niños, ni de lejos. Tu Clan tiene que mostrarle a su Consejo cómo va el proyecto. ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Fotos de los niños de espaldas, sin caras, que es lo que en el Grupo se llama «fotos responsables»",
-              "Fotos solo para el informe del Consejo de Clan, sin publicarlas en redes ni en grupos de chat",
-              "Fotos del salón y los materiales, ninguna de los niños; lo demás lo cuentan por escrito"
+              "Solo fotos del salón y los materiales, porque la Política prohíbe tomar fotos de menores en las actividades scouts",
+              "Solo fotos del salón y los materiales, porque este curso recomienda seguir la política de protección de la fundación",
+              "Fotos de los niños de espaldas y sin caras, porque la Política solo pide directrices y así no se reconoce a nadie"
             ],
-            "correctIndex": 2
+            "correctIndex": 1,
+            "evidencia": "tu adulto acompañante del Clan al tanto del proyecto; y sigue la política de protección de la organización aliada"
           },
           {
-            "text": "Al salir del refuerzo escolar, un niño de la fundación le cuenta a la Rover algo que le pasa en su casa y que puede estarle haciendo daño, y le pide que no le diga a nadie. ¿Qué es lo más coherente con la lección?",
+            "text": "Al salir del refuerzo escolar, un niño de la fundación, que no es scout, le cuenta a la Rover algo que le pasa en su casa y que puede estarle haciendo daño, y le pide que no le diga a nadie. ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Le promete el secreto, porque el niño no es scout y la Política de la Asociación no lo cubre",
-              "No promete el secreto: ese mismo día avisa a su adulto acompañante y lo reporta por el botón",
-              "No promete el secreto y se lo cuenta a su adulto acompañante en la próxima reunión del Clan"
+              "No promete el secreto, porque reportar un posible delito contra un niño es un deber, no una recomendación, y ese mismo día avisa a su adulto acompañante",
+              "No promete el secreto, porque reportar es una recomendación de este curso con niños que no son scouts, y ese mismo día avisa a su adulto acompañante",
+              "No promete el secreto, porque reportar es lo que pide la política de protección de la fundación aliada donde sirve, y ese mismo día avisa a su adulto acompañante"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Y una cosa que no es recomendación. Si lo que ves o te cuentan puede ser un delito contra un niño o una niña, la Política habla de «cualquier acción que represente un posible delito»: hay que reportarlo"
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

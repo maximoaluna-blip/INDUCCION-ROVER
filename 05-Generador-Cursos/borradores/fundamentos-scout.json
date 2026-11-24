@@ -3,7 +3,7 @@
   "title": "Fundamentos del Movimiento Scout",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1",
   "description": "Curso completo sobre los fundamentos esenciales del Movimiento Scout: historia, misión, método scout y su impacto global. Base de la ruta para servir en el Grupo, apoyando a las otras ramas.",
-  "contentVersion": "2026-09-27",
+  "contentVersion": "2026-11-23",
   "route": "grupo",
   "level": 1,
   "branch": null,
@@ -114,22 +114,24 @@
         "title": "Evaluación - Misión y Propósito",
         "questions": [
           {
-            "text": "¿Cuál es el objetivo principal de la misión scout?",
+            "text": "En la reunión de padres de la Manada, una mamá le pregunta al Rover para qué existe el Movimiento Scout. Él responde con la misión que trae la lección: «Contribuir a la educación de los jóvenes, mediante un sistema de…». ¿Cómo termina la frase?",
             "options": [
-              "Enseñar técnicas de campamento y supervivencia al aire libre",
-              "Contribuir a la educación para construir un mundo mejor",
-              "Formar exploradores profesionales"
+              "valores del Método Scout, para ayudar a construir un mundo mejor",
+              "valores del Método Scout, para formar a los líderes que pide el país",
+              "valores de la Promesa y la Ley, para ayudar a construir un mundo mejor"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Contribuir a la educación de los jóvenes, mediante un sistema de valores basado en la Promesa y la Ley Scout, para ayudar a construir un mundo mejor"
           },
           {
-            "text": "¿En qué se basa el sistema de valores scout?",
+            "text": "El Rover ayuda a planear un ciclo en la Tropa con una actividad por cada propósito fundamental que nombra la lección. ¿Qué lista usa?",
             "options": [
-              "En reglamentos militares",
-              "En la Promesa y la Ley Scout",
-              "En técnicas de supervivencia"
+              "Desarrollo del carácter, entrenamiento para la ciudadanía, desarrollo físico y mental, y servicio a los demás",
+              "Desarrollo del carácter, aprender haciendo, desarrollo físico y mental, y servicio a los demás",
+              "Desarrollo del carácter, aprender haciendo, contacto con la naturaleza, y servicio a los demás"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Entrenamiento para la ciudadanía: Preparar ciudadanos activos y responsables"
           }
         ],
         "nextLabel": "Continuar a Mafeking ⛰️"
@@ -198,22 +200,24 @@
         "title": "Evaluación - Mafeking",
         "questions": [
           {
-            "text": "¿Qué descubrió Baden-Powell sobre los jóvenes en Mafeking?",
+            "text": "Un Rover que sirve en la Tropa quiere aplicar lo que Baden-Powell descubrió en Mafeking sobre los jóvenes. Según la lección, ¿qué les da?",
             "options": [
-              "Que necesitan que un adulto les indique constantemente qué hacer",
-              "Que son capaces de mucho más cuando se les da responsabilidad",
-              "Que solo sirven para tareas simples"
+              "Les da disciplina y confianza, y así rinden más de lo que los adultos imaginan",
+              "Les da responsabilidad y confianza, y así rinden más de lo que los adultos imaginan",
+              "Les da disciplina y supervisión cercana, y así rinden más de lo que los adultos imaginan"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Baden-Powell descubrió que los jóvenes, cuando se les da responsabilidad y confianza, son capaces de mucho más de lo que los adultos imaginan."
           },
           {
-            "text": "¿Cuál fue el papel de los jóvenes en Mafeking?",
+            "text": "Para una velada de la Tropa, un Rover prepara una dramatización de Mafeking. Según la lección, ¿cómo presenta a los jóvenes de la ciudad?",
             "options": [
-              "Mensajeros, primeros auxilios, centinelas y apoyo logístico",
-              "Solo observadores",
-              "Combatientes armados en la línea de defensa de la ciudad"
+              "Como la Brigada Juvenil de Mafeking: mensajeros, primeros auxilios, centinelas y cocineros",
+              "Como la Brigada Juvenil de Mafeking: mensajeros, primeros auxilios, centinelas y rastreadores",
+              "Como el Cuerpo de Cadetes de Mafeking: mensajeros, primeros auxilios, centinelas y cocineros"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Organizó a los jóvenes de la ciudad en el \"Cuerpo de Cadetes de Mafeking\". Les asignó tareas importantes: mensajeros, primeros auxilios, centinelas, cocineros."
           }
         ],
         "nextLabel": "Continuar a Brownsea 🏝️"
@@ -284,18 +288,24 @@
         "title": "Evaluación - Brownsea Island",
         "questions": [
           {
-            "text": "¿Cuántos jóvenes participaron en el primer campamento scout?",
-            "options": ["20 jóvenes", "50 jóvenes", "100 jóvenes"],
-            "correctIndex": 0
+            "text": "En la Tropa, un Rover cuenta cómo fue el campamento experimental de Brownsea en 1907. Según la lección, ¿a quiénes reunió Baden-Powell?",
+            "options": [
+              "A 20 jóvenes de diferentes clases sociales, en una isla del Canal de la Mancha",
+              "A 40 jóvenes de diferentes clases sociales, en una isla del Canal de la Mancha",
+              "A 40 jóvenes de una misma escuela inglesa, en una isla del Canal de la Mancha"
+            ],
+            "correctIndex": 0,
+            "evidencia": "20 jóvenes de diferentes clases sociales • 9 días de actividades • 4 patrullas: Cuervos, Lobos, Toros y Chorlitos"
           },
           {
-            "text": "¿Cuál fue una innovación clave del campamento?",
+            "text": "Para un campamento de la Tropa al estilo de Brownsea, un Rover propone organizar a los scouts como en 1907. Según la lección, ¿qué propone?",
             "options": [
-              "Disciplina militar estricta y jerárquica",
-              "Sistema de patrullas con liderazgo juvenil",
-              "Clases teóricas intensivas"
+              "Cuatro patrullas con nombres de animales, cada una con un dirigente adulto al frente",
+              "Cuatro patrullas con nombres de animales, cada una con su propio líder juvenil",
+              "Cuatro patrullas con nombres de próceres, cada una con un dirigente adulto al frente"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "4 patrullas: Cuervos, Lobos, Toros y Chorlitos • Cada patrulla con su propio líder juvenil"
           }
         ],
         "nextLabel": "Continuar a la Expansión Mundial 🌍"
@@ -374,14 +384,24 @@
         "title": "Evaluación - Expansión Mundial",
         "questions": [
           {
-            "text": "¿En cuántos países está presente el movimiento scout actualmente?",
-            "options": ["50 países", "100 países y territorios", "172 países y territorios"],
-            "correctIndex": 2
+            "text": "En la Tropa, una scout pregunta desde cuándo hay niñas en el escultismo. ¿Qué le responde el Rover con lo que trae la lección?",
+            "options": [
+              "Que en 1909, en el Rally de Crystal Palace, aparecieron niñas y Baden-Powell creó las Guías Scouts con su esposa Olave",
+              "Que en 1920, en el primer Jamboree Mundial, aparecieron niñas y Baden-Powell creó las Guías Scouts con su esposa Olave",
+              "Que en 1909, en el Rally de Crystal Palace, aparecieron niñas y Baden-Powell creó las Guías Scouts con su hermana Agnes"
+            ],
+            "correctIndex": 2,
+            "evidencia": "En el Rally de Crystal Palace aparecen niñas uniformadas que se autodenominan \"Scouts\". Baden-Powell crea las Guías Scouts con su hermana Agnes."
           },
           {
-            "text": "¿Cuándo se fundó oficialmente el escultismo en Colombia?",
-            "options": ["1907", "1917", "1936"],
-            "correctIndex": 1
+            "text": "Un Rover le cuenta a la Tropa qué pasó en 1908 con Escultismo para Muchachos. Según la lección, ¿qué pasó?",
+            "options": [
+              "Que se publicó por entregas y miles de jóvenes formaron patrullas sin esperar organización adulta",
+              "Que se publicó en un solo tomo y miles de jóvenes formaron patrullas sin esperar organización adulta",
+              "Que se publicó en un solo tomo y miles de maestros formaron patrullas en sus propias escuelas"
+            ],
+            "correctIndex": 0,
+            "evidencia": "se publica por entregas. Miles de jóvenes forman patrullas espontáneamente sin esperar organización adulta."
           }
         ],
         "nextLabel": "Continuar al Método Scout ⚙️"
@@ -431,18 +451,24 @@
         "title": "Evaluación - Método Scout",
         "questions": [
           {
-            "text": "¿Cuántos elementos componen el Método Scout?",
-            "options": ["5 elementos", "8 elementos", "10 elementos"],
-            "correctIndex": 1
+            "text": "En la Tropa, el Rover ve que un dirigente resuelve cada problema por los scouts. Quiere conversarlo desde el elemento Apoyo del Adulto, tal como lo describe la lección. ¿Qué dice ese elemento?",
+            "options": [
+              "Adultos preparados que orientan y corrigen el proceso educativo, sin imponer ni sustituir",
+              "Adultos preparados que facilitan y apoyan el proceso educativo, sin imponer ni sustituir",
+              "Adultos preparados que orientan y corrigen el proceso educativo, con firmeza y cercanía"
+            ],
+            "correctIndex": 1,
+            "evidencia": "Acompañamiento de adultos preparados que facilitan y apoyan el proceso educativo sin imponer ni substituir."
           },
           {
-            "text": "¿Qué característica es fundamental del Método Scout?",
+            "text": "En una reunión de la Tropa casi no se notaron la naturaleza ni el marco simbólico, y el Rover se preocupa. ¿Qué le aclara la lección sobre cómo funciona el Método?",
             "options": [
-              "Los elementos funcionan de manera integrada",
-              "Cada elemento funciona independientemente",
-              "Solo algunos elementos son importantes"
+              "Que funciona cuando los 8 elementos actúan equilibrados a lo largo del tiempo, aunque en cada actividad unos se noten más",
+              "Que funciona cuando sus 5 elementos principales actúan equilibrados a lo largo del tiempo, aunque en cada actividad unos se noten más",
+              "Que funciona cuando sus 5 elementos principales actúan equilibrados en cada actividad, sin que ninguno se note más que otro"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "el Método funciona cuando TODOS estos elementos actúan de manera equilibrada a lo largo del tiempo, aunque en cada actividad unos se noten más que otros"
           }
         ],
         "nextLabel": "Continuar al Impacto Global 💫"
@@ -527,18 +553,24 @@
         "title": "Evaluación Final - Impacto Global",
         "questions": [
           {
-            "text": "¿Aproximadamente cuántas personas han sido scouts en la historia?",
-            "options": ["100 millones", "500 millones", "50 millones"],
-            "correctIndex": 1
+            "text": "Un Rover arma con la Tropa una cartelera sobre el impacto del escultismo en el mundo. Según la lección, ¿qué cifras pone?",
+            "options": [
+              "Más de 200 millones de personas han sido scouts y hoy hay más de 20 millones activos",
+              "Más de 200 millones de personas han sido scouts y hoy hay más de 50 millones activos",
+              "Más de 500 millones de personas han sido scouts y hoy hay más de 50 millones activos"
+            ],
+            "correctIndex": 2,
+            "evidencia": "500+ millones de personas han sido scouts • 50+ millones de scouts activos actualmente"
           },
           {
-            "text": "¿Cuál es una contribución importante del escultismo?",
+            "text": "En la Tropa, un scout pregunta qué tiene que ver el escultismo con la paz. ¿Qué le responde el Rover con lo que trae la lección?",
             "options": [
-              "Solo actividades recreativas al aire libre",
-              "Construcción de paz y servicio comunitario",
-              "Únicamente campamentos"
+              "Que los campamentos regionales reúnen jóvenes de zonas en conflicto y que el escultismo tiene estatus consultivo en la ONU",
+              "Que los Jamborees mundiales reúnen jóvenes de países en conflicto y que el escultismo tiene estatus consultivo en la ONU",
+              "Que los campamentos regionales reúnen jóvenes de zonas en conflicto y que el escultismo tiene voto en la Asamblea de la ONU"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Los Jamborees mundiales reúnen jóvenes de países en conflicto, promoviendo la comprensión intercultural. El escultismo tiene estatus consultivo en la ONU."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

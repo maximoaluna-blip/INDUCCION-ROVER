@@ -3,7 +3,7 @@
   "title": "Servir en la Comunidad",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1 · Comunidad de Nómadas Scout",
   "description": "Para el Rover que va a servir con jóvenes de 15 a 17 años, casi de su edad. En ~35 minutos vas a conocer cómo son a esa edad, qué deciden ellos, cómo se vive la aventura hacia la ciudadanía, dónde está la frontera de quien sirve y cómo apoyar sus proyectos cuidando el riesgo. Basado en la Guía para el Dirigente de Comunidad de Nómadas Scout (2026).",
-  "contentVersion": "2026-09-27",
+  "contentVersion": "2026-11-23",
   "route": "grupo",
   "level": 1,
   "branch": "comunidad",
@@ -93,22 +93,24 @@
         "title": "Evaluación - Los Nómadas",
         "questions": [
           {
-            "text": "Presentas una idea para la salida y un nómada responde, delante de todos: «Eso ya lo hicimos el año pasado; ¿por qué otra vez lo mismo?». ¿Qué es lo más coherente con la lección?",
+            "text": "Presentas una idea para la salida y un nómada responde, delante de todos: «Eso ya lo hicimos el año pasado; ¿por qué otra vez lo mismo?». No la defiendes: la llevas como una idea más a que la Comunidad decida. Otro Rover te pregunta por qué. ¿Con qué frase de la Guía se lo explicas?",
             "options": [
-              "Recordarle con calma que tú tienes más experiencia y que por eso lo propusiste",
-              "Preguntarle qué propondría él, y llevar ambas ideas a que la Comunidad decida",
-              "Retirar tu idea de inmediato para evitar el conflicto con él delante del grupo"
+              "Con esta: «Nuestro rol como adultos en el movimiento es de facilitadores y orientadores, no de protagonistas»",
+              "Con esta: «Nuestro rol como adultos en el movimiento es de mediadores y consejeros, no de protagonistas»",
+              "Con esta: «Nuestro rol como adultos en el movimiento es de guías y orientadores, no de protagonistas»"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Nuestro rol como adultos en el movimiento es de facilitadores y orientadores, no de protagonistas."
           },
           {
-            "text": "Otro Rover comenta: «Ese nómada ya no escucha a nadie: ahora solo le importa lo que digan sus amigos del equipo». ¿Qué le responderías, según la lección?",
+            "text": "Otro Rover comenta: «Ese nómada ya no escucha a nadie: ahora solo le importa lo que digan sus amigos del equipo». Le respondes que es propio de la edad y que se acompaña sin pelearlo. ¿Cómo lo describe la Guía, según la lección?",
             "options": [
-              "Que tiene razón, y que hay que hablar con él para que vuelva a escuchar a los adultos",
-              "Que es propio de la edad: ganan peso los amigos, y eso se acompaña sin pelearlo",
-              "Que conviene cambiarlo de equipo, para que no dependa tanto de esos amigos"
+              "Como los pares primero: se toma distancia de los adultos y ganan peso los amigos",
+              "Como búsqueda de identidad: se toma distancia de los adultos y ganan peso los amigos",
+              "Como los pares primero: se toma distancia de la familia y ganan peso los amigos"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Los pares primero: se toma distancia de la familia y ganan peso los amigos"
           }
         ],
         "nextLabel": "Continuar: lo que ellos eligen ➡️"
@@ -168,22 +170,24 @@
         "title": "Evaluación - Equipos y Congreso",
         "questions": [
           {
-            "text": "En el Congreso de Comunidad, la votación sobre el destino del campamento queda empatada. Varios nómadas te piden: «Tú desempata, que conoces los dos lugares». ¿Qué es lo más coherente con la Guía?",
+            "text": "En el Congreso de Comunidad no hay consenso sobre el destino del campamento, y la votación queda empatada. Varios nómadas te piden: «Tú desempata, que conoces los dos lugares». No lo haces. ¿Qué les propones, según la lección?",
             "options": [
-              "Desempatar tú, porque te lo pidieron los nómadas y conoces bien los dos lugares",
-              "Devolverles la decisión: que usen el desempate que la Comunidad acordó antes",
-              "Pedirle al Jefe de Unidad que desempate él, porque es el adulto que tiene la última palabra"
+              "Que voten solo los nómadas, con un mecanismo de desempate que la Comunidad acuerde ahí mismo",
+              "Que voten solo los nómadas, con el mecanismo de votación que la Comunidad acordó antes",
+              "Que voten los nómadas y los dirigentes, con un mecanismo de desempate que acuerden ahí mismo"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Se privilegia el consenso, y cuando no se logra se usan mecanismos de votación que la Comunidad acordó antes"
           },
           {
-            "text": "Después del campamento, escribes una crónica muy completa y quieres que quede en la Carta de Navegación. ¿Qué es lo más coherente con la lección?",
+            "text": "Después del campamento escribes una crónica muy completa y quieres que quede en la memoria de la Comunidad. Como los cargos son de ellos, no la pegas tú: se la ofreces a quien corresponde. ¿A quién, y dónde queda?",
             "options": [
-              "Ofrecérsela al Navegante como un aporte, porque la memoria la recoge y la cuida él",
-              "Pegarla tú en la Carta de Navegación, porque así la Comunidad tiene un relato completo",
-              "Guardarla para ti, porque en la Carta de Navegación solo pueden escribir los nómadas"
+              "Al Navegante, que recopila y cuida la memoria de la Comunidad en la Bitácora de Navegación",
+              "Al Secretario, que recopila y cuida la memoria de la Comunidad en la Bitácora de Navegación",
+              "Al Navegante, que recopila y cuida la memoria de la Comunidad en la Carta de Navegación"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "El Navegante recopila y cuida la memoria de la Comunidad en la Carta de Navegación"
           }
         ],
         "nextLabel": "Continuar: la aventura ➡️"
@@ -238,22 +242,24 @@
         "title": "Evaluación - La aventura",
         "questions": [
           {
-            "text": "Es la primera fogata de unos nómadas nuevos. Antes de encenderla, un Rover propone explicarles qué significa la fogata en el escultismo, para que la aprovechen mejor. ¿Qué es lo más coherente con la Guía?",
+            "text": "Es la primera fogata de unos nómadas nuevos. Un Rover propone explicarles antes qué significa, para que la aprovechen. Le dices que no hace falta, que basta con que la vivan. ¿Qué ejemplo de la Guía, citado en la lección, te respalda?",
             "options": [
-              "Explicarla antes, porque a esta edad entienden mejor lo que se les explica primero",
-              "Explicársela tú al terminar, en el círculo de palabra, para que les quede claro",
-              "Dejar que la vivan, sin explicarla antes, y estar con ellos desde tu lugar"
+              "Que no es necesario definir con palabras el significado de la reflexión alrededor de una fogata",
+              "Que no es necesario definir con palabras el significado de la hermandad alrededor de una fogata",
+              "Que no es necesario definir con palabras el significado del compromiso alrededor de una fogata"
             ],
-            "correctIndex": 2
+            "correctIndex": 1,
+            "evidencia": "ni definir con palabras el significado de la hermandad alrededor de una fogata. Basta con permitirle vivir la experiencia."
           },
           {
-            "text": "La Comunidad prepara un proyecto sobre el agua del barrio. Se acercan elecciones, y un Rover propone invitar al candidato que él apoya, «porque tiene la mejor propuesta sobre el tema». ¿Qué es lo más coherente con la lección?",
+            "text": "La Comunidad prepara un proyecto sobre el agua del barrio. Se acercan elecciones, y un Rover propone invitar al candidato que él apoya, «porque tiene la mejor propuesta sobre el tema». Le dices que no. ¿Cómo lo explica la lección?",
             "options": [
-              "Aceptarlo, porque la ciudadanía que propone la Guía incluye participar en lo político",
-              "Buscar otra fuente sobre el agua, sin candidatos: la Comunidad no toma partido",
-              "Dejar el proyecto para después de las elecciones: los temas públicos no son de scouts"
+              "Porque el Movimiento Scout es apolítico: no toma partido, y su ciudadanía incluye el control social",
+              "Porque el Movimiento Scout es apartidista: no toma partido, y su ciudadanía incluye el control social",
+              "Porque el Movimiento Scout es apolítico: no toma partido, y deja el control social a los adultos"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Pero aclara que «comunidad política» no se refiere a partidos ni a militancia: el Movimiento Scout es apartidista, y no toma partido ni hace propaganda"
           }
         ],
         "nextLabel": "Continuar: la frontera de quien sirve ➡️"
@@ -309,31 +315,34 @@
         "title": "Evaluación - Casi pares",
         "questions": [
           {
-            "text": "Estuviste en la Comunidad hasta hace dos años. Ahora sirves en ella, y un nómada te agrega de nuevo al grupo de chat de los amigos de la Comunidad, donde estabas antes. ¿Qué es lo más coherente con la lección?",
+            "text": "Estuviste en la Comunidad hasta hace dos años. Ahora sirves en ella, y un nómada te agrega de nuevo al grupo de chat de los amigos de la Comunidad. Sales con un mensaje amable y sigues en contacto por un canal donde está el dirigente. ¿Cómo presenta la lección esa pauta?",
             "options": [
-              "Quedarte en el grupo, porque ya estabas ahí antes de empezar a servir en la unidad",
-              "Salir del grupo con un mensaje amable, y seguir en contacto por el canal de la unidad",
-              "Seguir en el grupo pero sin escribir nada, solo para saber lo que está pasando"
+              "Como recomendación de la Guía de Comunidad, que se apoya en la estrategia 2+1",
+              "Como norma escrita de la Guía de Comunidad, que se apoya en la estrategia 2+1",
+              "Como recomendación de este curso, que se apoya en la estrategia 2+1"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Casi todas son recomendaciones de este curso, no normas escritas así por la Asociación."
           },
           {
-            "text": "Después de una reunión, una nómada te cuenta algo grave que le está pasando y te dice: «Te lo cuento a ti porque tú sí me entiendes; no se lo digas a los dirigentes». ¿Qué es lo más coherente con la lección?",
+            "text": "Después de una reunión, una nómada te cuenta algo grave que le está pasando y te pide: «No se lo digas a los dirigentes». Le dices que la escuchas pero que no puedes guardarlo, y esa misma noche avisas al dirigente. ¿Cómo presenta la lección esa pauta de no guardar el secreto?",
             "options": [
-              "Decirle que la escuchas pero no puedes guardarlo, y avisar esa noche al dirigente",
-              "Guardarlo por ahora, porque te lo contó a ti justamente por no ser dirigente",
-              "Animarla a que ella misma se lo cuente al dirigente, y esperar a ver si lo hace"
+              "Como una obligación de todos, que la Política escribe como norma y no solo este curso",
+              "Como una recomendación de este curso, que se apoya en lo que pide la Política",
+              "Como una obligación de los dirigentes, que este curso te recomienda cumplir a ti"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La de no guardar secretos y avisar, en cambio, sí es una obligación de todos"
           },
           {
-            "text": "Una nómada de 17 años, con la que te llevas muy bien desde que compartieron Comunidad, te dice después de una salida que le gustas y te propone verse un fin de semana. ¿Qué es lo más coherente con lo que te recomienda el curso?",
+            "text": "Una nómada de 17 años, con la que te llevas muy bien desde que compartieron Comunidad, te dice después de una salida que le gustas y te propone verse un fin de semana. Le dices con cariño que no, y lo hablas con el dirigente antes de que crezca. ¿En qué se apoya la lección para pedirte eso?",
             "options": [
-              "Salir con ella solo por fuera del Movimiento, donde ya no eres quien sirve",
-              "Decirle con cariño que no, y hablarlo con el dirigente antes de que crezca",
-              "Decirle que no, y esperar a ver si insiste antes de contárselo al dirigente"
+              "En que la Guía reconoce esos afectos a esta edad, y el curso los ve legítimos entre ellos, pero no con quien sirve en su unidad",
+              "En que la Guía reconoce esos afectos a esta edad, pero pide no vivirlos en el Movimiento, ni entre ellos ni con quien sirve en su unidad",
+              "En que la Guía reconoce esos afectos a esta edad, pero pide dejarlos para la Rama Rover, ni entre ellos ni con quien sirve en su unidad"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Esos afectos son legítimos entre ellos; entre quien sirve en la unidad y un nómada menor de edad, no."
           }
         ],
         "nextLabel": "Continuar: tu apoyo, paso a paso ➡️"
@@ -399,31 +408,34 @@
         "title": "Evaluación - Paso a paso",
         "questions": [
           {
-            "text": "Faltan tres semanas para pintar la escuela. En el Grupo de Trabajo de Proyectos, una nómada dice: «Los riesgos los vemos allá, el día del proyecto». ¿Qué es lo más coherente con la lección?",
+            "text": "Faltan tres semanas para pintar la escuela. En el Grupo de Trabajo de Proyectos, una nómada dice: «Los riesgos los vemos allá, el día del proyecto». Les preguntas ahora qué podría salir mal, para que ellos armen su lista antes. ¿Qué debe tener esa lista, según la Guía?",
             "options": [
-              "Dejarlo así: el proyecto es de ellos, y decidir cuándo ver los riesgos también",
-              "Preguntarles ahora qué podría salir mal, para que armen su lista antes del día",
-              "Hacer tú la lista de riesgos por tu cuenta, para tenerla lista por si algo pasa"
+              "Con una probabilidad y un impacto estimados para cada riesgo, y responsables claros",
+              "Con acciones concretas y realizables para mitigar cada riesgo, y responsables claros",
+              "Con una probabilidad y un impacto estimados para cada riesgo, y fechas de revisión claras"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "recomendamos que siempre se haga un análisis previo de los posibles riesgos en pro de plantear acciones concretas y realizables para su mitigación, con responsables claros"
           },
           {
-            "text": "El Grupo de Trabajo te muestra su lista: «Carretera: tener cuidado. Escalera: ojo. Calor: llevar agua». ¿Qué es lo más coherente con la Guía?",
+            "text": "El día del proyecto, la Comunidad va con cuatro equipos. Van el Jefe de Unidad, otros tres dirigentes y tú. Un dirigente hace la cuenta de adultos con la recomendación del Modelo de Aplicación. ¿Qué resultado le da, según la lección?",
             "options": [
-              "Aprobarla: ya identificaron los riesgos, que es la parte difícil del análisis",
-              "Completarla tú con las medidas que faltan, para que llegue lista a los dirigentes",
-              "Preguntarles qué harán en concreto con cada riesgo, y quién se encarga de cada uno"
+              "Que falta un adulto: el Modelo recomienda uno por cada equipo, más el Jefe de Unidad, y tú no cuentas",
+              "Que la cuenta está completa: el Modelo recomienda uno por cada equipo, con el Jefe de Unidad incluido, y tú no cuentas",
+              "Que faltan cuatro adultos: el Modelo recomienda dos por cada equipo, con el Jefe de Unidad incluido, y tú no cuentas"
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "El Modelo de Aplicación recomienda para la Comunidad un adulto por cada equipo, más el Jefe de Unidad"
           },
           {
-            "text": "El Grupo de Trabajo terminó su lista, con una acción y un responsable para cada riesgo, y te dice: «Revísala tú y danos el visto bueno, así no molestamos a los dirigentes». ¿Qué es lo más coherente con la lección?",
+            "text": "El Grupo de Trabajo terminó su lista, con una acción y un responsable para cada riesgo, y te dice: «Revísala tú y danos el visto bueno, así no molestamos a los dirigentes». Los animas a revisarla con los dirigentes. ¿Cómo lo explica la lección?",
             "options": [
-              "Darles tú el visto bueno, porque la lista ya tiene una acción y un responsable",
-              "Animarlos a revisarla con los dirigentes, que son quienes responden por la actividad",
-              "Preguntarles si quieren que tú la corrijas antes, para que llegue mejor a los dirigentes"
+              "Porque la Guía dice que esa responsabilidad es compartida, y que es parte del rol del Grupo de Trabajo",
+              "Porque la Guía dice que esa responsabilidad es de los nómadas, y que es parte del rol del Grupo de Trabajo",
+              "Porque la Guía dice que esa responsabilidad es compartida, y que es parte fundamental del rol del Dirigente"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "esa responsabilidad es compartida, y que seguir los protocolos de gestión del riesgo es «parte fundamental del rol del Dirigente»"
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

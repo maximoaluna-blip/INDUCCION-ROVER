@@ -3,7 +3,7 @@
   "title": "Servir en el Grupo",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1",
   "description": "El curso común de la ruta. En ~40 minutos vas a ubicar la rama donde quieres servir dentro de tu Grupo, entender la diferencia entre apoyar y dirigir, acordar tu servicio con las personas indicadas, aplicar lo básico de A Salvo del Peligro y planear tu primera semana.",
-  "contentVersion": "2026-09-27",
+  "contentVersion": "2026-11-23",
   "route": "grupo",
   "level": 1,
   "branch": null,
@@ -112,22 +112,24 @@
         "title": "Evaluación - El Grupo por dentro",
         "questions": [
           {
-            "text": "Un Rover recuerda que pasó a la Tropa «como a los 10». Hoy quiere servir con niños de 10 años y se ofrece en la Tropa. ¿Qué le dirías?",
+            "text": "Un Rover quiere servir con los niños de 10 años de su Grupo, la edad que mejor recuerda de su paso por el Movimiento. Según el Modelo, como lo trae la lección, ¿en qué unidad los encuentra?",
             "options": [
-              "Que a los 10 todavía es Manada: según el Modelo, la Tropa empieza a los 11",
-              "Que su recuerdo sirve: si él pasó a la Tropa a los 10, así sigue siendo hoy",
-              "Que la edad no importa: puede servir en la unidad que le quede más cómoda"
+              "En la Tropa de Scouts, que según el Modelo recibe a los niños desde los 10 años",
+              "En la Manada de Lobatos, que según el Modelo recibe a los niños hasta los 10 años",
+              "En la Tropa de Scouts, que según el Modelo recibe a los niños de los 10 a los 14 años"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "De 7 a 10 años. Aventura compartida, relatos y símbolos, con reglas sencillas."
           },
           {
-            "text": "Una Manada tiene 18 lobatos y un solo dirigente. El dirigente le dice al Rover que empieza a apoyar: «Con usted ya completamos los adultos, así que el sábado se queda con seis lobatos mientras yo atiendo a los otros». ¿Qué es lo más coherente?",
+            "text": "Una Manada tiene 18 lobatos y solo a su Jefe de Unidad. El Jefe le dice al Rover que empieza a apoyar: «Con usted ya completamos los adultos; el sábado se queda solo con seis lobatos». ¿Qué le responde el Rover, según la lección?",
             "options": [
-              "Aceptar: ya es mayor de edad, y con él la Manada completa los adultos que pide el Modelo",
-              "Explicarle con respeto que un Rover apoya pero no reemplaza a un dirigente, y no quedarse solo",
-              "Quedarse solo con ellos por esta vez, y pedir que quede escrito en su acuerdo de servicio"
+              "Que no se queda solo, porque no cuenta como adulto, y que el Modelo pide mínimo dos dirigentes, contando al Jefe",
+              "Que no se queda solo, porque no cuenta como adulto, y que el Modelo pide mínimo dos dirigentes, además del Jefe",
+              "Que no se queda solo, porque no cuenta como adulto, y que el Modelo pide uno por cada seis lobatos, además del Jefe"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "en la Familia de Cachorros, al menos uno por cada 6 cachorros y mínimo dos dirigentes; en la Manada, uno por cada 6 lobatos más el Jefe de Unidad"
           }
         ],
         "nextLabel": "Continuar: apoyar no es dirigir ➡️"
@@ -193,22 +195,24 @@
         "title": "Evaluación - Apoyar no es dirigir",
         "questions": [
           {
-            "text": "Durante una reunión, un lobato le pide al Rover que sirve en su Manada que le firme una etapa de su progresión, porque «el dirigente está ocupado». ¿Qué es lo más coherente con la lección?",
+            "text": "Durante una reunión, un lobato le pide al Rover que sirve en su Manada que le firme una etapa de su progresión, porque «el dirigente está ocupado». El Rover le dice que espere y le lleva la petición al dirigente. Según la lección, ¿qué dice el Modelo de Aplicación que lo justifica?",
             "options": [
-              "Decirle que sí y firmarla, porque el Rover vio que el lobato cumplió lo pedido",
-              "Decirle que espere y llevarle la petición al dirigente, a quien le toca",
-              "Decirle que espere y firmarla al final de la reunión, si el dirigente sigue ocupado"
+              "Que apoyar, acompañar y enlazar la progresión personal son funciones de los dirigentes",
+              "Que acompañar, evaluar y certificar la progresión personal son funciones de los dirigentes",
+              "Que motivar, evaluar y reconocer la progresión personal son funciones de los dirigentes"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Llevar la progresión personal de alguien: apoyarla, acompañarla y enlazarla son funciones de los dirigentes"
           },
           {
-            "text": "En plena reunión, una patrulla termina antes y se aburre. Tú sabes un juego rápido. ¿Qué haces?",
+            "text": "Durante el juego que preparó el dirigente de la Manada, ves a un lobato que se queda por fuera mirando a los demás. Aplicando la pregunta de la lección para saber si algo te toca, ¿qué haces?",
             "options": [
-              "Preguntarle al dirigente si puede proponerle ese juego a la patrulla",
-              "Arrancar el juego con la patrulla: es corto y no cambia la actividad del día",
-              "Esperar sin proponer nada: quien apoya no debería llevar juegos propios"
+              "Ir primero a preguntarle al dirigente si puedes animarlo, porque animar a un lobato es algo que él decidiría",
+              "Acercarte en medio del juego y animarlo a entrar, porque estar atento a quien se queda por fuera sí te toca",
+              "Cambiar las reglas del juego para que pueda entrar, porque animar a la Manada durante el juego sí te toca"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Animar, cuidar y estar atento a quien se queda por fuera"
           }
         ],
         "nextLabel": "Continuar: tu acuerdo ➡️"
@@ -260,22 +264,24 @@
         "title": "Evaluación - Tu acuerdo",
         "questions": [
           {
-            "text": "El jefe de la Tropa de tu Grupo es tu amigo y te dice: «Venga el sábado y arrancamos, no hay que hablar con nadie más». ¿Qué es lo más coherente con la lección?",
+            "text": "El jefe de la Tropa de tu Grupo es tu amigo y te dice: «Venga el sábado y arrancamos, no hay que hablar con nadie más». Según la lección, ¿con quién más tienes que hablar antes de arrancar?",
             "options": [
-              "Arrancar el sábado: si el jefe de la rama lo recibe, el acuerdo ya está hecho",
-              "Arrancar después de que el jefe lo confirme por escrito; el Grupo no tiene que saber",
-              "Arrancar después de hablar también con el Jefe de Grupo y con su Clan"
+              "Con el Jefe de Grupo, que coordina a los dirigentes de las ramas, y con tu Clan",
+              "Con las familias de la Tropa, que le confían sus hijos a la rama, y con tu Clan",
+              "Con las familias de la Tropa, que le confían sus hijos a la rama, y con sus scouts"
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "Hay tres conversaciones que tienen que ocurrir. La primera, con el Jefe de Grupo: él coordina a los dirigentes de las ramas y es quien los nombra"
           },
           {
-            "text": "Una Rover apoya en la Manada desde hace un mes. Cada reunión llega sin saber qué le toca: un día mueve sillas, otro cuida la puerta, y lo que sabe hacer no se usa. ¿Qué pregunta del acuerdo se quedó sin una respuesta concreta?",
+            "text": "Una Rover escribe su acuerdo con la Manada: «Voy a ayudar los sábados, durante un semestre, en reuniones y salidas; le reporto al jefe de la rama, y lo revisamos el primer sábado de abril». Según la lección, ¿qué pregunta del acuerdo quedó sin una respuesta concreta?",
             "options": [
-              "¿Qué voy a hacer?",
-              "¿A quién le reporto?",
-              "¿Qué días?"
+              "La de qué días, porque «los sábados» no dice en concreto cuántas horas le va a dedicar",
+              "La de a quién le reporta, porque «el jefe de la rama» no dice con su nombre quién es",
+              "La de qué va a hacer, porque «ayudar» no dice en palabras concretas qué le va a tocar"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "¿Qué voy a hacer? (en palabras concretas: «apoyar el juego de apertura», no «ayudar»)"
           }
         ],
         "nextLabel": "Continuar: A Salvo del Peligro ➡️"
@@ -324,22 +330,24 @@
         "title": "Evaluación - Nunca a solas",
         "questions": [
           {
-            "text": "Un nómada de 17 años, con quien estuviste en la Comunidad hace dos años, te escribe al privado para preguntarte por la salida del sábado. ¿Qué es lo más coherente?",
+            "text": "Un nómada de 17 años, con quien estuviste en la Comunidad hace dos años, te escribe al privado para preguntarte por la salida del sábado. Recuerdas que tú no cuentas como uno de los adultos de la 2+1. Según la lección, ¿qué haces y qué pide esa estrategia?",
             "options": [
-              "Contestarle en un chat donde también esté el dirigente, no por el privado",
-              "Contestarle por el privado: se conocen de antes y la pregunta es de logística",
-              "Contestarle en el privado y luego mandarle al dirigente un pantallazo"
+              "Pasar a un chat donde esté el dirigente: la 2+1 pide dos adultos y un menor, o dos adultos y dos menores, también por chat",
+              "Pasar a un chat donde esté el dirigente: la 2+1 pide dos adultos y un menor, o un adulto y dos menores, también por chat",
+              "Pasar a un chat donde esté el dirigente: la 2+1 pide tres adultos y un menor, o dos adultos y dos menores, también por chat"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "que siempre haya al menos tres personas presentes en las actividades, interacciones o acompañamientos —dos personas adultas responsables y una menor de edad, o una adulta y dos menores—, y que valga también para las comunicaciones"
           },
           {
-            "text": "Durante una salida, un lobato se raspa la rodilla y el dirigente está con el resto de la Manada a 50 metros. ¿Qué es lo más coherente con la lección?",
+            "text": "Durante una salida, un lobato se raspa la rodilla y el dirigente está con el resto de la Manada a 50 metros. Llamas a otro adulto o te mueves con el lobato a donde el grupo los vea. Según la lección, ¿por qué lo haces así?",
             "options": [
-              "Llamar a otro adulto o llevarlo hacia donde el grupo los vea, antes de curarlo",
-              "Llevarlo aparte a curarlo con calma, para que el resto no se asuste con la herida",
-              "Curarlo tú ahí mismo, porque en una emergencia la estrategia 2+1 no se aplica"
+              "Porque en una salida, si un momento te deja a solas con un niño que se lastima, la 2+1 sigue valiendo",
+              "Porque en una salida, curar una herida es una tarea que le corresponde solo al dirigente de la rama",
+              "Porque en una salida, toda herida se reporta por el botón «Me Pongo A Salvo del Peligro» de la Política"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Si un momento te deja a solas —alguien se lastima, un niño se aleja—, llama a otro adulto o muévete a donde te vean."
           }
         ],
         "nextLabel": "Continuar: si alguien te cuenta algo ➡️"
@@ -381,22 +389,24 @@
         "title": "Evaluación - Si alguien te cuenta algo",
         "questions": [
           {
-            "text": "Al final de una reunión, una niña de la Manada le cuenta al Rover algo que le pasa en casa y le pide que no se lo diga a nadie. ¿Qué es lo más coherente con la política?",
+            "text": "Al final de una reunión, una niña de la Manada le cuenta al Rover algo que le pasa en casa y le pide que no se lo diga a nadie. El Rover la escucha sin presionarla y va a avisar al dirigente de inmediato. Según la lección, ¿qué le dice a ella antes?",
             "options": [
-              "Prometerle el secreto para no perder su confianza, y esperar a ver si se repite",
-              "Preguntarle con detalle qué pasó y quién fue, para estar seguro antes de decir algo",
-              "Escucharla sin presionar, no prometer el secreto y avisar al dirigente de inmediato"
+              "No le promete el secreto: le dice que lo que le contó tiene solución y que el dirigente lo resolverá pronto",
+              "No le promete el secreto: le dice que lo que le contó tiene solución y que buscará a alguien que pueda ayudar",
+              "No le promete el secreto: le dice que lo que le contó es importante y que buscará a alguien que pueda ayudar"
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "puedes decirle que lo que te contó es importante y que vas a buscar a alguien que pueda ayudar"
           },
           {
-            "text": "Una scout de la Tropa te cuenta que un dirigente de la rama le escribe de noche por el privado y le pidió no decirle a nadie. ¿Qué es lo más coherente con la lección?",
+            "text": "Una scout de la Tropa te cuenta, por chat y de noche, que un dirigente de la rama le escribe por el privado, y te pide que no se lo digas a nadie. Usas tú mismo el botón «Me Pongo A Salvo del Peligro». Según la lección, ¿qué hace que esa sea la ruta en este caso?",
             "options": [
-              "Avisar al Jefe de Grupo o usar el botón «Me Pongo A Salvo del Peligro»",
-              "Avisarle al jefe de la rama, que es a quien le reportas lo que pasa en la unidad",
-              "Esperar a tener una prueba, como un pantallazo, antes de avisarle a alguien"
+              "Usar el botón «Me Pongo A Salvo del Peligro» tú mismo, porque lo que ella te contó te llegó por chat",
+              "Usar el botón «Me Pongo A Salvo del Peligro» tú mismo, porque el implicado es del equipo de la rama",
+              "Usar el botón «Me Pongo A Salvo del Peligro» tú mismo, porque ella te pidió no decírselo a nadie"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Si lo que te contaron tiene que ver con alguien del equipo de la rama, o ves que no se está reportando, usa tú mismo el botón «Me Pongo A Salvo del Peligro»"
           }
         ],
         "nextLabel": "Continuar: tu primera semana ➡️"
@@ -457,22 +467,24 @@
         "title": "Evaluación - Tu primera semana",
         "questions": [
           {
-            "text": "Es tu primer sábado en la Tropa. Ves a un scout que se queda por fuera del juego de su patrulla, y se te ocurre cómo reorganizar las patrullas para que no pase. ¿Qué haces?",
+            "text": "Es tu primer sábado en la Tropa. Ves que una patrulla siempre le deja a la misma scout las tareas más aburridas, y se te ocurre una forma de repartir turnos. ¿Qué haces, según la lección?",
             "options": [
-              "Anotarlo y comentárselo al dirigente al terminar, para saber qué opina",
-              "Reorganizar las patrullas ahí mismo: se nota que algo no está funcionando",
-              "No decir nada, ni ahora ni después: el primer día un Rover solo observa"
+              "Anotarlo y, al terminar, contarle al dirigente lo que viste y preguntarle qué podrías aportar la próxima vez",
+              "Anotarlo y, al terminar, contarle al dirigente lo que viste y proponerle tu forma de repartir los turnos",
+              "Anotarlo y, al terminar, contarle al dirigente lo que viste y acordar con él la fecha para revisar el acuerdo"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Cuéntale al dirigente lo que viste y pregúntale qué podrías aportar la próxima vez."
           },
           {
-            "text": "Llevas cuatro semanas en la Manada. Te gusta, pero entre la universidad, el trabajo y el Clan, los sábados te están pesando, y te da pena decirlo. ¿Qué es lo más coherente?",
+            "text": "Llevas cuatro semanas sirviendo en la Manada. Te gusta, pero entre la universidad y el trabajo los sábados te están pesando, y te da pena decirlo. ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Llevarlo a la revisión del acuerdo: está para ajustar lo que no se sostiene",
-              "Seguir igual hasta el final del semestre: lo que se acuerda se cumple completo",
-              "Ir dejando de ir poco a poco, para no complicarle la planeación a nadie"
+              "Llevarlo a la revisión del acuerdo, que mira si el tiempo que le dedicas es sostenible para la unidad y el Grupo",
+              "Llevarlo a la revisión del acuerdo, que mira si el tiempo que le dedicas es sostenible para ti y para la unidad",
+              "Llevarlo a la revisión del acuerdo, que mira si el tiempo que le dedicas es sostenible para ti y para tu Clan"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Revisen juntos el acuerdo: qué está funcionando, qué ajustar y si el tiempo que le dedicas es sostenible para ti y para tu Clan."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

@@ -3,7 +3,7 @@
   "title": "Herramientas para la Comunidad",
   "subtitle": "Ruta Servir en el Grupo · Nivel 2 · Comunidad",
   "description": "Para el Rover que ya sirve en la Comunidad de Nómadas Scout y quiere hacerlo mejor. En unos 40 minutos vas a aprender a proponer dinámicas que los reten y que ellos mismos diseñen, a apoyar la vida al aire libre sin rellenar la técnica que la Guía no trae, a saber cuándo hablar y cuándo callar, y a reconocer señales de alerta. Al final armas y descargas tu propio kit. Basado en la Guía para el Dirigente de Comunidad de Nómadas Scout (2026).",
-  "contentVersion": "2026-09-28",
+  "contentVersion": "2026-11-23",
   "route": "grupo",
   "level": 2,
   "branch": "comunidad",
@@ -106,22 +106,24 @@
         "title": "Evaluación - Dinámicas",
         "questions": [
           {
-            "text": "Arrancas un juego de roles sobre una negociación entre dos pueblos. A los cinco minutos, dos Equipos discuten porque cada uno entendió un objetivo distinto, y a tres nómadas nadie les dio papel. ¿Qué es lo más coherente con la lección?",
+            "text": "Arrancas un juego de roles sobre una negociación entre dos pueblos. A los cinco minutos, dos Equipos discuten porque cada uno entendió un objetivo distinto, y a tres nómadas nadie les dio papel. ¿Qué haces?",
             "options": [
-              "Pararlo, aclarar las reglas y el papel de cada uno, y volver a empezar",
-              "Dejar que sigan improvisando, que a esta edad ya saben organizarse por su cuenta",
-              "Terminarlo ahí y, en la evaluación, preguntarles por qué creen que no funcionó"
+              "Pausar el juego, que el Equipo que lo diseñó aclare las reglas y los papeles, y retomarlo",
+              "Pausar el juego, aclarar tú mismo las reglas y los papeles que faltan, y retomarlo",
+              "Pausar el juego, que el dirigente a cargo aclare las reglas y los papeles, y retomarlo"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Si a mitad de camino se desarma porque nadie sabe qué le toca, para un momento y aclara: eso no les quita autonomía, les devuelve el juego."
           },
           {
-            "text": "El Equipo diseñó su propia actividad para el próximo mes: una carrera de orientación por el barrio. Al revisarla con ellos notas que todas las pruebas son de correr, y uno de los nómadas tiene la rodilla lesionada. ¿Qué es lo más coherente con la lección?",
+            "text": "El dirigente te pide que lleves la actividad del próximo mes para la Comunidad. ¿Con qué llegas a la reunión con el Equipo?",
             "options": [
-              "Contarles lo que notaste, y que el Equipo rehaga las pruebas para que él también compita",
-              "Dejarla como la diseñó el Equipo, y que él se encargue de tomar los tiempos",
-              "Cambiar tú dos pruebas de correr por unas de observación, y presentarles la versión final"
+              "Con la medida DURASLID, y que el Equipo elija el reto, arme la dinámica, la viva y la evalúe",
+              "Con la medida DURASLID, y que el Equipo elija el reto con el dirigente, arme la dinámica y la evalúe",
+              "Con el reto y la medida DURASLID, y que el Equipo arme la dinámica, la viva y la evalúe"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "No llegues con la dinámica cerrada: lleva el reto y la medida DURASLID, y deja que los nómadas la armen"
           }
         ],
         "nextLabel": "Continuar: la naturaleza ➡️"
@@ -166,31 +168,34 @@
         "title": "Evaluación - Naturaleza",
         "questions": [
           {
-            "text": "Cada año la Comunidad limpia la misma quebrada, y este año un Equipo propone repetirla «porque siempre se hace». ¿Qué es lo más coherente con la lección?",
+            "text": "Cada año la Comunidad limpia la misma quebrada, y este año un Equipo propone repetirla «porque siempre se hace». ¿Qué le propones al Equipo?",
             "options": [
-              "Proponerles un desafío de Tribu Tierra, que tiene más propósito que limpiar",
-              "Preguntarles qué quieren cambiar en la quebrada y cómo sabrían si lo lograron",
-              "Apoyar la limpieza como siempre: la idea salió del Equipo y no de ti"
+              "Que la limpieza siga, pero como un desafío de Tribu Tierra, con un propósito que ellos mismos expliquen",
+              "Que la limpieza siga, pero como una campaña en redes del barrio, con un mensaje que ellos mismos difundan",
+              "Que la limpieza siga, pero como la tradición de la Comunidad, con un sentido que ellos mismos recuerden"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "evitando el \"activismo\" o la repetición de actividades tradicionales sin comprender su propósito"
           },
           {
-            "text": "Este trimestre no hay salidas al campo, y el Equipo dice que la naturaleza «tendrá que esperar al campamento». ¿Qué va más con lo que pide la Guía?",
+            "text": "Este trimestre no habrá salidas al campo, y el Equipo dice que sin campo no hay naturaleza: «tendrá que esperar al campamento». ¿Qué le propones?",
             "options": [
-              "Aceptarlo, y guardar para el campamento los retos de aventura que ya tenían",
-              "Proponerles un reto de Tribu Tierra para el campamento, y que lo vayan planeando desde ya",
-              "Retarlos a explorar un parque del barrio y a decidir qué cuidar allí"
+              "Un reto para el campamento, que es donde se vive la naturaleza, y que el Equipo decida qué cuidar allí",
+              "Un reto para el campamento, que es donde se vive la naturaleza, y que el dirigente decida qué cuidar allí",
+              "Un reto en un parque de su ciudad este trimestre, y que el Equipo decida qué observar y qué cuidar"
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "también puede vivirse en la ciudad, aprendiendo «a habitar el entorno con ojos atentos y con ética del cuidado»"
           },
           {
-            "text": "El Equipo prepara una travesía de un día y te pide que les enseñes a orientarse con brújula, como aprendiste en tu Tropa. ¿Qué es lo más coherente con la lección?",
+            "text": "El Equipo prepara una travesía de un día y te pide que les enseñes a orientarse con brújula, como aprendiste en tu Tropa. ¿Qué haces?",
             "options": [
-              "Contar lo aprendido como experiencia, y que busquen una fuente que revise el dirigente",
-              "Enseñarles a usar la brújula esa tarde, y avisarle al dirigente cuando ya la manejen bien",
-              "Decirles que eso no se enseña aquí: la Guía de Comunidad no trae la técnica para navegar"
+              "Contarles lo que sabes como técnica de su Guía, y que busquen una fuente confiable que revise el dirigente",
+              "Contarles lo que sabes como tu experiencia, y que busquen una fuente confiable que revise el dirigente",
+              "Contarles lo que sabes como técnica de su Guía, y que lo practiquen contigo en la sede antes de salir"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Si tú sabes del tema, cuéntalo como lo que es: tu experiencia, no la norma."
           }
         ],
         "nextLabel": "Continuar: presencia y distancia ➡️"
@@ -257,31 +262,34 @@
         "title": "Evaluación - Presencia y distancia",
         "questions": [
           {
-            "text": "En plena reunión, delante de su Equipo, un nómada te pide consejo: le ofrecen un trabajo los sábados y no sabe si dejar la Comunidad. «¿Tú qué harías?», te dice. ¿Qué va más con lo que pide la Guía?",
+            "text": "En plena reunión, delante de su Equipo, un nómada te pide consejo: le ofrecen un trabajo los sábados y no sabe si dejar la Comunidad. «¿Tú qué harías?», te dice. ¿Qué haces?",
             "options": [
-              "Contarle con honestidad qué harías en su lugar, y que él decida con eso",
-              "Preguntarle qué quiere lograr, qué opciones tiene y qué pasa con cada una",
-              "Decirle que la decisión es solo suya, y que la vas a respetar sea cual sea"
+              "Devolverle preguntas: qué le gustaría lograr, qué opciones tiene y qué pasaría si elige cada una",
+              "Devolverle preguntas: qué esperan de él en casa, qué opciones tiene y qué pasaría si elige cada una",
+              "Devolverle preguntas: qué esperan de él en casa, qué le pide su Equipo y qué pasaría si elige cada una"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "la Guía sugiere preguntas antes que respuestas: «¿Qué te gustaría lograr?, ¿Qué opciones tienes?, ¿Qué pasaría si eliges esto?»"
           },
           {
-            "text": "Al final de la reunión notas a un nómada muy decaído y quieres hablar con él de lo que le pasa. ¿Qué es lo más coherente con la lección?",
+            "text": "Al final de la reunión notas a un nómada muy decaído y crees que necesita hablar de lo que le pasa. ¿Qué haces?",
             "options": [
-              "Hablar con él en un rincón de la sede, a la vista de todos, y luego contarle al dirigente",
-              "Contarle al dirigente lo que notaste, y ofrecerte de segundo adulto en esa charla",
-              "Contarle al dirigente lo que notaste, y que él arme esa conversación con otro adulto"
+              "Contárselo al dirigente, y que él tenga esa charla con su mamá o su papá también presentes",
+              "Contárselo al dirigente, y que él tenga esa charla en la sede, con la puerta abierta y a la vista",
+              "Contárselo al dirigente, y que él tenga esa charla con otro adulto del Movimiento también presente"
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "si hace falta una conversación personalizada con un nómada, «al menos dos adultos en el movimiento deberán estar presentes»"
           },
           {
-            "text": "En una reunión de la Comunidad, un nómada nuevo presenta al Equipo su propuesta y varios se ríen de cómo habla, mientras nadie dice nada. ¿Qué es lo más coherente con la lección?",
+            "text": "En una reunión, un nómada nuevo presenta su propuesta al Equipo y varios se ríen de cómo habla, mientras nadie dice nada. ¿Qué haces?",
             "options": [
-              "Decir en ese momento que aquí se escucha a todos, y dejar que el nómada termine",
-              "Callar para no quitarles la reunión, y preguntarles en la evaluación cómo se sintió cada uno",
-              "Dejar que siga la reunión, y al final pedirle al dirigente que hable con el Equipo"
+              "Hablar al terminar la reunión, con calma, y dejar en manos del Equipo el resto de la decisión",
+              "Hablar en ese momento, con calma, y dejar en manos del Equipo el resto de la decisión",
+              "Hablar al terminar la reunión, con calma, y dejar en manos del dirigente el resto de la decisión"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Si está en juego la seguridad de alguien, o que alguien quede por fuera o humillado, habla en ese momento, con calma, y deja en sus manos el resto de la decisión."
           }
         ],
         "nextLabel": "Continuar: cuidar ➡️"
@@ -335,22 +343,24 @@
         "title": "Evaluación - Cuidar",
         "questions": [
           {
-            "text": "Hace un mes le contaste al dirigente que un nómada dijo, medio en broma, que «en la casa es peor». Desde entonces ha faltado a tres reuniones sin dar razón, y nadie te ha comentado nada. ¿Qué es lo más coherente con la lección?",
+            "text": "Hace un mes un nómada dijo, medio en broma, que «en la casa es peor». Desde entonces ha faltado a tres reuniones sin dar razón. ¿Qué haces?",
             "options": [
-              "Reportar con el botón de la Asociación lo que has visto, y contarle al dirigente lo nuevo",
-              "Contarle al dirigente lo nuevo, y dejar que él decida si hace falta usar el botón",
-              "Preguntarle al nómada qué pasa en su casa, y usar el botón si te cuenta algo"
+              "Reportar tú con el botón y contarle al dirigente lo que oíste y viste, sin averiguar nada más",
+              "Reportar tú con el botón cuando el nómada te cuente, a la vista de otros, qué pasa en su casa",
+              "Reportar tú con el botón cuando sepas por su Equipo, con mucha discreción, qué pasa en su casa"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "No te toca averiguar qué pasa: la función del adulto en estos casos no es investigativa (Política, p. 29)."
           },
           {
-            "text": "Pasada la medianoche, en el chat de la Comunidad, una nómada escribe que ya se despidió de todos y que esta noche se acaba todo. ¿Qué es lo más coherente con la lección?",
+            "text": "Pasada la medianoche, en el chat de la Comunidad, una nómada escribe que ya se despidió de todos y que esta noche se acaba todo. ¿Qué haces?",
             "options": [
-              "Llamar de una vez a la Policía o al centro de salud, y enseguida contárselo al dirigente",
-              "Avisarle de una vez al dirigente, para que él llame enseguida a la Policía o al centro de salud",
-              "Llamarla para escucharla sin presionar hasta que se calme, y en la mañana contarle al dirigente"
+              "Avisar tú de una vez al dirigente, y que él enseguida llame a la Policía o al centro de salud",
+              "Avisar tú de una vez a su familia, y que ella enseguida llame a la Policía o al centro de salud",
+              "Avisar tú de una vez a la Policía o al centro de salud, y enseguida contárselo al dirigente"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Si su vida o su integridad corren peligro inmediato, no esperes a nadie: avisa tú de una vez, de palabra, a la Policía Nacional o al centro de salud más cercano"
           }
         ],
         "nextLabel": "Continuar: arma tu kit ➡️"
@@ -513,22 +523,24 @@
         "title": "Evaluación - Tu kit",
         "questions": [
           {
-            "text": "Un Equipo lleva dos reuniones discutiendo entre dos proyectos, y cada vez se repiten los mismos argumentos. Te piden una idea para destrabarlo. ¿Qué dinámica de tu kit sirve más para eso?",
+            "text": "Un Equipo lleva dos reuniones sin poder elegir entre dos proyectos, y cada vez se repiten los mismos argumentos. Te piden una dinámica de tu kit para destrabarlo. ¿Cuál propones?",
             "options": [
-              "Un círculo de palabra, donde cada uno reconoce lo que ha aportado el otro",
-              "Un mapa con dos caminos: cada uno elige uno y cuenta qué ganaría eligiéndolo",
-              "El ritual de sembrar un árbol juntos, que les recuerde que son un solo Equipo"
+              "Un círculo de palabra: una ronda sobre los dos proyectos, y cada uno dice cuál elige y por qué",
+              "Un camino de decisiones: un mapa con dos caminos, y cada uno dice cuál elige y por qué",
+              "Un ritual simbólico: cruzar un puente hacia un proyecto, y cada uno dice cuál elige y por qué"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "un mapa con bifurcaciones; cada uno elige y explica por qué"
           },
           {
-            "text": "El proyecto de la huerta del colegio no salió: se secó a mitad de camino y el Equipo está desanimado. ¿Qué es lo más coherente con todo el curso?",
+            "text": "Le prometiste al Equipo traer para el sábado el contacto de una fundación para su proyecto. El jueves te das cuenta de que no lo vas a conseguir a tiempo. ¿Qué haces?",
             "options": [
-              "Preguntarles si quieren intentarlo otra vez, y que el Equipo elija qué sigue",
-              "Celebrar con un ritual lo que sí lograron, y dejar la evaluación para cuando estén animados",
-              "Proponerles un semáforo: qué decidieron, qué funcionó y qué harían distinto"
+              "Avisarle al Equipo desde hoy, por el grupo de la Comunidad, y acordar con ellos otra fecha",
+              "Avisarle al Equipo el sábado, cuando te pregunten, con honestidad, y acordar con ellos otra fecha",
+              "Pedirle al dirigente que el sábado le avise al Equipo, y acordar con ellos otra fecha"
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "Cumplo lo que prometo; si no puedo, lo digo antes de que me lo pregunten."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

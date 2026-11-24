@@ -3,11 +3,13 @@
   "title": "Características Educativas del Movimiento Scout",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1",
   "description": "Curso sobre las características educativas que definen al Movimiento Scout: su propósito, el Método Scout con sus 8 elementos, el sistema de valores y los principios que lo hacen único como movimiento juvenil mundial.",
-  "contentVersion": "2026-09-27",
+  "contentVersion": "2026-11-23",
   "route": "grupo",
   "level": 1,
   "branch": null,
-  "registration": { "motivationLabel": "¿Por qué quieres servir en otra rama de tu Grupo?" },
+  "registration": {
+    "motivationLabel": "¿Por qué quieres servir en otra rama de tu Grupo?"
+  },
   "icon": "📖",
   "duration": "2 horas",
   "totalContentModules": 6,
@@ -145,31 +147,34 @@
         "title": "Evaluación - Propósito Educativo",
         "questions": [
           {
-            "text": "¿Cuáles son las dos dimensiones del desarrollo que el Movimiento Scout considera igualmente importantes?",
+            "text": "En el Clan, un Rover dice que la dimensión «como ciudadano» del desarrollo se cumple con servir en su barrio. Según la lección, ¿qué alcance le da el Movimiento a esa dimensión?",
             "options": [
-              "Desarrollo físico y desarrollo mental",
-              "Crecer como individuo y crecer como ciudadano",
-              "Crecer en lo académico y crecer en lo deportivo"
+              "Ser miembro responsable y activo de las comunidades locales, regionales y nacionales",
+              "Ser miembro responsable y activo de las comunidades locales, nacionales e internacionales",
+              "Ser miembro responsable y activo de las comunidades familiares, escolares y locales"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Ser un miembro responsable y activo de las comunidades locales, nacionales e internacionales."
           },
           {
-            "text": "¿Qué referencia internacional ha adoptado el Movimiento Scout como marco de referencia para su acción educativa?",
+            "text": "Un Rover propone que el servicio de la Tropa en el barrio se conecte con los ODS. Un padre de familia pregunta por qué un grupo scout habla de los ODS. Según la lección, ¿qué le responde el dirigente?",
             "options": [
-              "La Declaración de los Derechos del Niño (ONU, 1959), que el Movimiento cita desde entonces",
-              "Los 17 ODS (Objetivos de Desarrollo Sostenible) de la ONU",
-              "El Convenio de Ginebra"
+              "Que el Movimiento los adoptó como marco porque la educación es clave para alcanzar cada uno de los 17",
+              "Que el Movimiento los adoptó como marco porque la juventud es clave para alcanzar cada uno de los 17",
+              "Que el Movimiento los adoptó como marco porque el voluntariado es clave para alcanzar cada uno de los 17"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "El Movimiento Scout los ha adoptado como marco de referencia, reconociendo que la educación es clave para alcanzar cada uno de los 17 ODS."
           },
           {
-            "text": "¿Cuál de los cuatro pilares de la educación se refiere a desarrollar la comprensión del otro y las interdependencias?",
+            "text": "En la Tropa, el Rover apoya una actividad en la que las patrullas practican cómo lidiar con situaciones diversas en una salida y trabajar en equipo. Según la lección, ¿con qué pilar de la educación se relaciona esa competencia?",
             "options": [
-              "Aprender a Ser",
-              "Aprender a Hacer",
-              "Aprender a Vivir Juntos"
+              "Con Aprender a Vivir Juntos, uno de los cuatro pilares del informe de la UNESCO",
+              "Con Aprender a Conocer, uno de los cuatro pilares del informe de la UNESCO",
+              "Con Aprender a Hacer, uno de los cuatro pilares del informe de la UNESCO"
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "Adquirir competencias que permitan lidiar con diversas situaciones y trabajar en equipo."
           }
         ],
         "nextLabel": "Continuar a Principios del Aprendizaje 🧠"
@@ -280,33 +285,36 @@
         "title": "Evaluación - Principios del Aprendizaje",
         "questions": [
           {
-            "text": "¿A qué tipo de educación pertenece el Movimiento Scout?",
+            "text": "Un amigo del Rover que es docente le pregunta qué tipo de educación es el escultismo y en qué se distingue de los otros. Según la lección, ¿qué le responde el Rover?",
             "options": [
-              "Educación formal (la escolar)",
-              "Educación no formal",
-              "Educación informal",
-              "Educación virtual"
+              "Que es educación informal: espontánea y cotidiana, pero dentro de un grupo organizado",
+              "Que es educación no formal: espontánea y cotidiana, pero dentro de un grupo organizado",
+              "Que es educación informal: organizada y sistemática, pero fuera del sistema formal",
+              "Que es educación no formal: organizada y sistemática, pero fuera del sistema formal"
             ],
-            "correctIndex": 1
+            "correctIndex": 3,
+            "evidencia": "Organizada y sistemática pero fuera del sistema formal. El Movimiento Scout es el ejemplo más grande del mundo de educación no formal para jóvenes."
           },
           {
-            "text": "¿Cuál es el concepto central del enfoque educativo scout?",
+            "text": "Un Rover que sirve en su Grupo se pregunta desde cuándo, según la lección, un joven puede asumir la responsabilidad de su propio desarrollo dentro de la autoeducación progresiva. ¿Qué encuentra?",
             "options": [
-              "La memorización de contenidos",
-              "La autoeducación progresiva",
-              "La evaluación estandarizada",
-              "La instrucción dirigida por adultos"
+              "Que cada joven puede asumirla desde la pubertad, y que eso es aprender a aprender",
+              "Que cada joven puede asumirla desde temprana edad, y que eso es aprender a aprender",
+              "Que cada joven puede asumirla desde la adolescencia, y que eso es aprender a aprender",
+              "Que cada joven puede asumirla desde la juventud, y que eso es aprender a aprender"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "cada joven es un individuo único que tiene el potencial de desarrollarse en todas las dimensiones y asumir la responsabilidad de su propio desarrollo desde temprana edad"
           },
           {
-            "text": "Según los principios del aprendizaje, ¿qué papel juegan las emociones?",
+            "text": "El dirigente de la Tropa le pide al Rover un ejemplo scout del principio de las conexiones horizontales, tal como lo da la lección. ¿Cuál le da el Rover?",
             "options": [
-              "No son relevantes en el aprendizaje",
-              "Son un obstáculo para el aprendizaje",
-              "Son parte integral del aprendizaje"
+              "El Método Scout, que integra todas las dimensiones de manera holística",
+              "La progresión personal, que permite al joven evaluar su propio avance",
+              "Las patrullas y equipos, donde se aprende mejor en interacción con otros"
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "Las conexiones entre áreas de conocimiento son fundamentales. El Método Scout integra todas las dimensiones del desarrollo de manera holística."
           }
         ],
         "nextLabel": "Continuar al Método Scout ⚜️"
@@ -464,44 +472,48 @@
         "title": "Evaluación - El Método Scout",
         "questions": [
           {
-            "text": "¿Cuántos elementos componen el Método Scout?",
+            "text": "El dirigente de la Tropa le pide al Rover ideas para reforzar la cohesión y la solidaridad dentro de la Tropa y con el movimiento global. Según la lección, ¿qué elemento del Método describe justamente ese efecto?",
             "options": [
-              "5 elementos",
-              "6 elementos",
-              "8 elementos",
-              "10 elementos"
+              "Lo describe el elemento Sistema de Equipos del Método Scout",
+              "Lo describe el elemento Ley y Promesa del Método Scout",
+              "Lo describe el elemento Marco Simbólico del Método Scout",
+              "Lo describe el elemento Progresión Personal del Método Scout"
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "Este marco simbólico crea sentido de pertenencia, transmite mensajes educativos y estimula la cohesión y solidaridad dentro del grupo y del movimiento global."
           },
           {
-            "text": "¿Cuál es el rol del adulto en el Método Scout?",
+            "text": "En la Manada, el dirigente le explica al Rover cómo es la relación educativa del adulto con los lobatos, según el elemento Apoyo Adulto. ¿En qué se basa esa relación, según la lección?",
             "options": [
-              "Instructor que dicta las actividades",
-              "Guía y facilitador que acompaña al joven",
-              "Supervisor que evalúa el rendimiento",
-              "Director que toma todas las decisiones del equipo"
+              "En el diálogo, la confianza mutua y el acompañamiento",
+              "En el diálogo, el juego compartido y el acompañamiento",
+              "En el diálogo, la escucha activa y el acompañamiento",
+              "En el diálogo, el cariño cercano y el acompañamiento"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "La relación educativa se basa en el diálogo, la confianza mutua y el acompañamiento."
           },
           {
-            "text": "¿Qué función cumple el sistema de equipos en el Movimiento Scout?",
+            "text": "En la Tropa, el Rover pregunta por qué el dirigente insiste en que las patrullas decidan por sí mismas sus salidas. Según la lección, ¿por qué el sistema de equipos empodera a los jóvenes?",
             "options": [
-              "Solo organizar las actividades de campamento",
-              "Facilitar el aprendizaje colaborativo, liderazgo y toma de decisiones",
-              "Separar a los jóvenes por su nivel de experiencia y habilidad",
-              "Crear competencia entre los miembros"
+              "Porque asumen roles de liderazgo, deciden democráticamente y aprenden a avanzar a su propio ritmo",
+              "Porque asumen roles de liderazgo, deciden democráticamente y aprenden a servir a su comunidad",
+              "Porque asumen roles de liderazgo, deciden democráticamente y aprenden a vivir su Promesa",
+              "Porque asumen roles de liderazgo, deciden democráticamente y aprenden a convivir con la diversidad"
             ],
-            "correctIndex": 1
+            "correctIndex": 3,
+            "evidencia": "permite que asuman roles de liderazgo, participen democráticamente en las decisiones del grupo y aprendan a convivir con la diversidad."
           },
           {
-            "text": "¿Por qué los 8 elementos del Método Scout funcionan como un sistema?",
+            "text": "Un dirigente nuevo de la Tropa dice que este año van a trabajar solo las patrullas y la naturaleza, y dejar el resto del Método para después. El Rover recuerda lo que dice la lección. ¿Qué es?",
             "options": [
-              "Porque se aplican uno por uno en orden secuencial",
-              "Porque cada uno puede funcionar de manera independiente",
-              "Porque son interactivos y se complementan entre sí como un todo integrado",
-              "Porque cada elemento se aplica solo en el rango de edad que le corresponde"
+              "Que el Método tiene 7 elementos interactivos y ninguno funciona aislado",
+              "Que el Método tiene 8 elementos interactivos y ninguno funciona aislado",
+              "Que el Método tiene 6 elementos interactivos y ninguno funciona aislado",
+              "Que el Método tiene 10 elementos interactivos y ninguno funciona aislado"
             ],
-            "correctIndex": 2
+            "correctIndex": 1,
+            "evidencia": "El Método Scout es un sistema de autoeducación progresiva compuesto por 8 elementos interactivos que trabajan juntos como un todo integrado. Ningún elemento funciona aislado"
           }
         ],
         "nextLabel": "Continuar a Valores Scout ⚖️"
@@ -613,34 +625,37 @@
         "title": "Evaluación - Valores y Principios",
         "questions": [
           {
-            "text": "¿Cuáles son los tres principios fundamentales del Movimiento Scout?",
+            "text": "La Tropa en la que sirve el Rover adoptó un humedal y lo cuida cada mes. En la evaluación, el dirigente pregunta a cuál principio de la Constitución de la OMMS corresponde el respeto por el mundo natural. Según la lección, ¿a cuál?",
             "options": [
-              "Lealtad, Disciplina y Obediencia al jefe",
-              "Deber para con Dios, con los Demás y Consigo Mismo",
-              "Valor, Sabiduría y Fuerza",
-              "Fe, Esperanza y Caridad"
+              "Al principio del Deber para Consigo Mismo",
+              "Al principio del Deber para con Dios",
+              "Al principio del Deber para con la Creación",
+              "Al principio del Deber para con los Demás"
             ],
-            "correctIndex": 1
+            "correctIndex": 3,
+            "evidencia": "Lealtad al país, participación en el desarrollo de la comunidad, reconocimiento de la dignidad humana y respeto por la integridad del mundo natural."
           },
           {
-            "text": "¿Qué significa el 'deber para con Dios' en el Movimiento Scout?",
+            "text": "En una reunión de la Comunidad, un caminante comenta que su familia no practica ninguna religión y pregunta si entonces el «deber para con Dios» no es para él. Según la lección, ¿qué le explica el dirigente?",
             "options": [
-              "Pertenecer a una religión específica",
-              "Asistir de forma obligatoria a los servicios religiosos del grupo scout",
-              "La búsqueda de la dimensión espiritual y de una realidad trascendente",
-              "Seguir las reglas de una iglesia determinada"
+              "Que se refiere a la religión que elija su familia, y que el Grupo respeta esa decisión",
+              "Que se refiere a la vida en comunidad del Grupo, más que a la fe de cada persona",
+              "Que se refiere a la dimensión espiritual de la persona, no a una religión específica",
+              "Que se refiere a la fe que comparte el Grupo, que respeta las creencias de cada uno"
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "Se refiere a la dimensión espiritual, no a una religión específica."
           },
           {
-            "text": "¿Cuál es la posición del Movimiento Scout frente al adoctrinamiento?",
+            "text": "En la Comunidad, un caminante dice que todavía no está convencido de uno de los artículos de la Ley. El dirigente le pide al Rover que no lo presione. Según la lección, ¿cómo busca el Movimiento que cada joven interiorice los valores?",
             "options": [
-              "Lo permite cuando se trata de transmitir los valores scouts",
-              "Lo rechaza completamente; la adhesión a los valores debe ser libre",
-              "Lo acepta solo en las ramas menores",
-              "No tiene una posición definida al respecto"
+              "De manera autónoma y reflexiva, por libre elección y comprensión personal",
+              "De manera gradual y vivencial, por libre elección y comprensión personal",
+              "De manera progresiva y acompañada, por libre elección y comprensión personal",
+              "De manera colectiva y dialogada, por libre elección y comprensión personal"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "El objetivo es que cada joven interiorice estos valores de manera autónoma y reflexiva."
           }
         ],
         "nextLabel": "Continuar a Características del Movimiento 🌍"
@@ -746,34 +761,37 @@
         "title": "Evaluación - Características del Movimiento",
         "questions": [
           {
-            "text": "¿Por qué se dice que el Movimiento Scout es un 'movimiento' y no solo una organización?",
+            "text": "Un Rover visita otro Grupo y ve que allí celebran las ceremonias distinto que en el suyo. Le preocupa que eso rompa la unidad del Movimiento. Según la lección, ¿de dónde viene esa unidad?",
             "options": [
-              "Porque lo que define a un movimiento es su tamaño: basta con reunir muchos miembros en muchos países para serlo",
-              "Porque está formado por personas que comparten valores y trabajan por un objetivo común desde las comunidades locales",
-              "Porque cambia constantemente sus reglas",
-              "Porque se mueven físicamente de un lugar a otro"
+              "De compartir un propósito, unos valores y unas tradiciones comunes",
+              "De compartir un propósito, unos valores y un método educativo común",
+              "De compartir un propósito, unos valores y un uniforme común",
+              "De compartir un propósito, unos valores y una estructura común"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "La unidad del movimiento es resultado de compartir un propósito, valores y un método educativo común."
           },
           {
-            "text": "¿Qué significa que el Movimiento Scout es 'voluntario'?",
+            "text": "En la Comunidad, un caminante dice que, como ya hizo su Promesa, está obligado a seguir en el Movimiento aunque ya no quiera. Según la lección, ¿qué dice el carácter voluntario del Movimiento?",
             "options": [
-              "Que nadie en el Movimiento puede recibir pago por su trabajo, ni siquiera quienes cumplen funciones profesionales",
-              "Que los miembros se unen por libre elección y el compromiso voluntario es parte del proceso educativo",
-              "Que las actividades son opcionales",
-              "Que no hay reglas obligatorias"
+              "Que sí existe obligatoriedad una vez que se hace la Promesa, aunque no la haya para unirse",
+              "Que sí existe obligatoriedad mientras se tenga un cargo, aunque no la haya para unirse",
+              "Que no existe obligatoriedad una vez que se es miembro, igual que no la hay para unirse",
+              "Que sí existe obligatoriedad hasta acabar el año scout, aunque no la haya para unirse"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "No hay obligación de unirse y no existe obligatoriedad una vez que se es miembro."
           },
           {
-            "text": "¿Cuál es el deber adicional del Movimiento respecto a los adultos que desean participar?",
+            "text": "Al Grupo donde sirve el Rover llega un adulto que quiere ser dirigente de la Manada. Según la lección, ¿qué debe tener cualquier candidato a cargo educativo, como parte del deber de proteger a los miembros jóvenes?",
             "options": [
-              "Exigir experiencia previa en campamentos y trabajo con jóvenes antes de darles un cargo",
-              "Que sean profesionales de la educación",
-              "Proteger a los jóvenes verificando la madurez y equilibrio de los candidatos a cargos educativos",
-              "Que pertenezcan a una comunidad religiosa"
+              "La empatía y la sensibilidad necesarias para una relación educativa respetuosa",
+              "La serenidad y la paciencia necesarias para una relación educativa respetuosa",
+              "La cercanía y la calidez necesarias para una relación educativa respetuosa",
+              "La madurez y el equilibrio psicológico necesarios para una relación educativa respetuosa"
             ],
-            "correctIndex": 2
+            "correctIndex": 3,
+            "evidencia": "Cualquier candidato a cargo educativo debe tener la madurez y equilibrio psicológico necesarios para desarrollar una relación educativa respetuosa."
           }
         ],
         "nextLabel": "Continuar a Independencia del Movimiento 🏛️"
@@ -861,44 +879,48 @@
         "title": "Evaluación - El Movimiento en la Sociedad",
         "questions": [
           {
-            "text": "¿Por qué el Movimiento Scout no debe identificarse con partidos políticos?",
+            "text": "En el Clan, un Rover pregunta por qué el Movimiento no se identifica con ningún partido político. Según la lección, ¿de qué peligro advirtió Baden-Powell?",
             "options": [
-              "Porque la política es mala",
-              "Porque comprometería la neutralidad y objetividad del enfoque educativo centrado en la persona",
-              "Porque Baden-Powell les prohibió a los miembros del Movimiento afiliarse a un partido",
-              "Porque los jóvenes no tienen edad para votar"
+              "De que las personas se acostumbren a que otros determinen sus formas de pensar",
+              "De que las personas se acostumbren a que la política divida a sus comunidades",
+              "De que las personas se acostumbren a ver la política como algo ajeno a ellas",
+              "De que las personas se acostumbren a que los partidos usen a la juventud"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Baden-Powell advirtió sobre el peligro de que las personas se acostumbren a que otros determinen sus formas de pensar, sin ejercer su propio juicio."
           },
           {
-            "text": "¿Puede el Movimiento Scout tomar posición sobre temas como los Derechos del Niño o los ODS?",
+            "text": "El Clan quiere hacer una campaña pública sobre los Derechos del Niño, y alguien del Grupo duda de que el Movimiento pueda tomar posición. Según la lección, ¿qué deben ser esas posiciones?",
             "options": [
-              "No, debe mantenerse completamente neutral en todos los temas públicos del país en el que está",
-              "Sí, siempre que estén vinculados a su misión educativa y no a política partidista",
-              "Solo si un partido político lo solicita",
-              "Solo en países democráticos"
+              "Herramientas educativas que den a los jóvenes la capacidad de participar en política",
+              "Herramientas educativas que den a los jóvenes la capacidad de exigir sus derechos",
+              "Herramientas educativas que den a los jóvenes la capacidad de influir en las leyes",
+              "Herramientas educativas que den a los jóvenes la capacidad de pensar críticamente"
             ],
-            "correctIndex": 1
+            "correctIndex": 3,
+            "evidencia": "Lo importante es que estas posiciones sean herramientas educativas que brinden a los jóvenes la capacidad de pensar críticamente."
           },
           {
-            "text": "¿Qué significa la independencia del Movimiento Scout?",
+            "text": "La alcaldía le propone al Grupo donde sirve el Rover un convenio para que sus actividades hagan parte de un programa oficial del municipio. Según la lista de la lección, ¿qué nunca deben provocar los vínculos con autoridades locales o nacionales?",
             "options": [
-              "Que no coopera con ninguna otra organización ni acepta acuerdos con gobiernos, empresas o iglesias",
-              "Que cada grupo scout hace lo que quiere",
-              "Que la organización puede tomar decisiones libremente sin interferencia externa, salvaguardando su identidad",
-              "Que no recibe financiamiento de nadie"
+              "Que el Movimiento sea visto como una agencia de desarrollo y no educativo",
+              "Que se cuestione el papel educativo voluntario y no formal del Movimiento",
+              "Que la Organización Scout sea controlada o percibida como subordinada",
+              "Que se pierda la independencia y el papel específico del Movimiento"
             ],
-            "correctIndex": 2
+            "correctIndex": 1,
+            "evidencia": "Nunca deben ser tales que se cuestione el papel educativo voluntario y no formal del Movimiento."
           },
           {
-            "text": "¿Qué debe pasar si una organización patrocinadora intenta controlar a una Organización Scout Nacional?",
+            "text": "La parroquia que patrocina el Grupo pide que su logo vaya en la camiseta y que el párroco hable en todas las ceremonias. Según la lista de la lección, ¿qué nunca debe resultar del patrocinio por organizaciones religiosas o comunitarias?",
             "options": [
-              "Se debe aceptar el control porque la organización patrocinadora es la que proporciona los recursos económicos",
-              "Se debe salvaguardar la identidad e independencia del Movimiento sin comprometer su propósito educativo",
-              "Se debe romper toda relación inmediatamente",
-              "Se debe consultar a los miembros jóvenes"
+              "Que se cuestione el papel educativo voluntario y no formal del Movimiento",
+              "Que el Movimiento sea visto como una agencia de desarrollo y no educativo",
+              "Que la Organización Scout sea controlada o percibida como subordinada",
+              "Que se pierda la independencia y el papel específico del Movimiento"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Nunca debe resultar en que la Organización Scout sea controlada o percibida como subordinada."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

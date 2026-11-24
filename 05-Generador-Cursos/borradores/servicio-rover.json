@@ -3,7 +3,7 @@
   "title": "El servicio Rover",
   "subtitle": "Tronco común · Empieza aquí",
   "description": "El primer curso de la plataforma. En ~35 minutos vas a entender por qué «Servir» es el lema de tu rama, qué formas toma el servicio, dónde puedes servir —en tu Grupo o en tu comunidad— y cómo tu servicio entra en tu PARCE sin descuidar a tu Clan.",
-  "contentVersion": "2026-09-27",
+  "contentVersion": "2026-11-23",
   "route": "tronco",
   "level": 1,
   "branch": null,
@@ -103,22 +103,24 @@
         "title": "Evaluación - El lema",
         "questions": [
           {
-            "text": "Un Clan organiza una caminata para disfrutar la montaña y, a mitad de camino, decide recoger la basura que encuentra en el sendero. Según la lección, ¿cómo se entiende mejor lo que pasó?",
+            "text": "Un Clan sale de caminata y, a mitad de camino, recoge la basura del sendero que usa la vereda. Un Rover lo explica con el marco simbólico que la Guía de Dirigente de Clan da a la rama. ¿Qué dice?",
             "options": [
-              "Como una salida recreativa que no cuenta como servicio, porque no estaba planeada",
-              "Como la actitud de servicio actuando en un entorno donde el Clan ya estaba",
-              "Como servicio solo si el Clan lo anota después como su jornada de servicio del año"
+              "Que el marco es el ejercicio de la Ciudadanía Activa, y el servicio es una expresión tangible de ella.",
+              "Que el marco es el ejercicio de la Ciudadanía Global, y el servicio es una expresión tangible de ella.",
+              "Que el marco es el ejercicio del Liderazgo Comunitario, y el servicio es una expresión tangible de él."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "La Guía de Dirigente de Clan dice que el marco simbólico de la rama Rover es el ejercicio de la Ciudadanía Activa (p. 31)."
           },
           {
-            "text": "En la discusión de la carta constitutiva, un Rover propone: «Este año hagamos nuestras actividades y, si sobra tiempo, un día de servicio en diciembre». Según la lección, ¿qué le falta a esa propuesta?",
+            "text": "Un sábado, tu Clan planea una salida, discute su carta constitutiva y recoge mercado para una familia del barrio. Según la lección, ¿en cuál de las tres empieza el servicio del año?",
             "options": [
-              "Nada: el servicio es una actividad más, que se programa cuando el calendario deja",
-              "Ver el servicio como el para qué de todo el año: su forma de vivir la ciudadanía",
-              "Programar más jornadas de servicio, porque lo que cuenta es cuántas veces sirve el Clan"
+              "En la planeación de la salida, porque ahí el Clan decide para qué va a hacer lo que hace.",
+              "En la recogida del mercado, porque ahí el Clan decide para qué va a hacer lo que hace.",
+              "En la discusión de la carta constitutiva, porque ahí el Clan decide para qué va a hacer lo que hace."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "y una discusión de la carta constitutiva donde el Clan decide a quién quiere servir este año es donde el servicio empieza."
           }
         ],
         "nextLabel": "Continuar: formas de servir ➡️"
@@ -179,22 +181,24 @@
         "title": "Evaluación - Formas de servir",
         "questions": [
           {
-            "text": "Un Clan dona útiles escolares a una escuela rural. Al año siguiente vuelve, esta vez con los profesores y las familias, para montar juntos una biblioteca que ellos mismos van a administrar. ¿Qué cambió?",
+            "text": "Un Clan organiza durante un mes una colecta de útiles y la entrega en una escuela rural, sin que la escuela participe en planearla. Al año siguiente, con los profesores y las familias, planea, monta y evalúa una biblioteca que ellos van a administrar. Según la distinción de la guía de 2018, ¿qué cambió?",
             "options": [
-              "Nada de fondo: las dos veces el Clan entregó cosas que la escuela necesitaba",
-              "Pasó de un servicio social a un servicio como proyecto, hecho con la comunidad",
-              "Pasó de una buena acción a un servicio social, porque esta vez sí se planeó"
+              "Pasó de una buena acción a un servicio como proyecto, porque la segunda vez lo hizo con la comunidad.",
+              "Pasó de un servicio social a un servicio como proyecto, porque la segunda vez lo hizo con la comunidad.",
+              "Pasó de una buena acción a un servicio social, porque la segunda vez lo hizo con la comunidad."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "La diferencia entre las dos últimas está en una preposición: el servicio social se hace para la comunidad; el servicio como proyecto se hace con ella."
           },
           {
-            "text": "Tu Clan reparte almuerzos cada domingo, todo el año, en el mismo parque; quienes los reciben no participan en planearlo. Un Rover dice: «Como dura todo el año, ya es un servicio como proyecto». ¿Qué le responderías según la lección?",
+            "text": "Tu Clan reparte almuerzos cada domingo, todo el año, en el mismo parque, y quienes los reciben no participan en planearlo. En el Clan discuten cómo encaja eso con el servicio prolongado del que habla la política vigente. Según la lección, ¿qué es lo correcto?",
             "options": [
-              "Que es un servicio social: dura todo el año, pero se hace para ellos y no con ellos",
-              "Que tiene razón: un servicio que se sostiene todo un año ya es un servicio como proyecto",
-              "Que es una buena acción repetida, porque cada domingo resuelve una necesidad del momento"
+              "Que lo prolongado no es un cuarto tipo, sino cuánto dura, y que esto es un servicio social.",
+              "Que lo prolongado sí es un cuarto tipo, el de la política vigente, y que esto es un servicio social.",
+              "Que lo prolongado sí es un cuarto tipo, el de la política vigente, y que esto es una buena acción."
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Fíjate en que no es un cuarto tipo: es una pregunta por cuánto dura tu servicio."
           }
         ],
         "nextLabel": "Continuar: dónde servir ➡️"
@@ -248,22 +252,24 @@
         "title": "Evaluación - Dónde servir",
         "questions": [
           {
-            "text": "Una Rover quiere apoyar los sábados en la Manada de su Grupo, y un compañero quiere trabajar con su Junta de Acción Comunal en un proyecto de reciclaje. ¿Qué ruta de la plataforma corresponde a cada uno?",
+            "text": "Una Rover quiere apoyar los sábados, en su Grupo, a los dirigentes de la sección donde están los niños de 10 años. Un compañero quiere trabajar con la Junta de Acción Comunal de su barrio en un proyecto de reciclaje. Según la lección, ¿dónde y por qué ruta va cada uno?",
             "options": [
-              "Ella, Servir en el Grupo; él, Servir en la comunidad",
-              "Los dos siguen la misma ruta, porque ambos son servicio",
-              "Ella, Servir en el Grupo; él, ninguna: no es con su Grupo"
+              "Ella, en la Tropa, por Servir en el Grupo; él, por Servir en la comunidad.",
+              "Ella, en la Manada, por Servir en el Grupo; él, por Servir en la comunidad.",
+              "Ella, en la Tropa, por Servir en el Grupo; él, también por Servir en el Grupo."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "la Familia de Cachorros (5 a 6 años), la Manada (7 a 10), la Tropa (11 a 14) y la Comunidad de Nómadas Scout (15 a 17)"
           },
           {
-            "text": "Un Rover empieza a apoyar en la Tropa de su Grupo. Según la lección, ¿qué cambia en su lugar dentro del Grupo?",
+            "text": "Un Rover de 20 años va a apoyar en la Tropa de su Grupo. Leyó que la guía de 2018 tenía una figura para el Rover que sirve en otra rama y quiere acogerse a ella. Según la lección, ¿qué le respondes?",
             "options": [
-              "Pasa a ser dirigente de la Tropa mientras dure su servicio",
-              "Nada formal, pero puede corregir a los scouts si el dirigente no está",
-              "Nada de eso: presta un servicio acordado, sin cargo ni mando"
+              "Que esa figura pedía 18 años cumplidos; lo suyo es un servicio acordado con su Grupo, que no lo hace dirigente.",
+              "Que esa figura pedía 21 años cumplidos; lo suyo es un servicio acordado con su Grupo, que no lo hace dirigente.",
+              "Que esa figura pedía 18 años cumplidos; lo suyo es un servicio acordado con su Grupo, que lo hace dirigente de la Tropa."
             ],
-            "correctIndex": 2
+            "correctIndex": 1,
+            "evidencia": "La guía de 2018 sí hablaba de algo parecido, pero con otras reglas: pedía 21 años cumplidos y solo era para Manada y Tropa (p. 49–50)."
           }
         ],
         "nextLabel": "Continuar: tu PARCE ➡️"
@@ -319,22 +325,24 @@
         "title": "Evaluación - Tu PARCE",
         "questions": [
           {
-            "text": "Una Rover va a apoyar un semestre en la Familia de Cachorros y se pregunta si eso «cuenta» para su progresión. Según la lección, ¿qué le responderías?",
+            "text": "Una Rover va a apoyar un semestre en la Familia de Cachorros de su Grupo y pregunta si eso cuenta para su PARCE. Según la lección, ¿qué le respondes?",
             "options": [
-              "Que puede ser una de sus Vivencias Rovers, si la elige para crecer en una competencia",
-              "Que no cuenta: la progresión se mide solo con lo que hace dentro de su propio Clan",
-              "Que cuenta como un extra aparte, que se suma cuando ya completó sus competencias"
+              "Que puede contar como una de sus Experiencias Rovers, si la elige para crecer en una competencia concreta.",
+              "Que puede contar como uno de sus Desafíos Rovers, si lo elige para crecer en una competencia concreta.",
+              "Que puede contar como una de sus Vivencias Rovers, si la elige para crecer en una competencia concreta."
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "En el PARCE, las oportunidades de aprendizaje se llaman Vivencias Rovers (p. 43), y entre ellas la guía nombra expresamente los proyectos de servicio comunitario (p. 42)."
           },
           {
-            "text": "Un Rover le pide a su dirigente de Clan que le asigne un servicio para cumplir con su progresión. Según la lección, ¿qué le falta a ese planteamiento?",
+            "text": "Un Rover le pide a su dirigente de Clan que le asigne un servicio para cumplir con su PARCE. Según la lección, ¿qué le responde el dirigente?",
             "options": [
-              "Nada: en la progresión Rover el dirigente decide qué servicio hace cada joven",
-              "Pedirlo por escrito al Jefe de Grupo, que es quien aprueba los servicios del Clan",
-              "Que el propio Rover lo elija y lo co-construya, como dueño de la canoa que rema"
+              "Que la A de PARCE es de Acompañado: el servicio lo elige el Rover y lo conversa con su dirigente.",
+              "Que la A de PARCE es de Autónomo: el servicio lo elige el Rover y lo conversa con su dirigente.",
+              "Que la A de PARCE es de Acompañado: el servicio lo elige el dirigente y lo conversa con el Rover."
             ],
-            "correctIndex": 2
+            "correctIndex": 1,
+            "evidencia": "Tu progresión personal en el Clan tiene nombre propio: el PARCE, Proceso Autónomo del Rover en Competencias para su Evolución."
           }
         ],
         "nextLabel": "Continuar: tu compromiso ➡️"
@@ -391,22 +399,24 @@
         "title": "Evaluación - El Clan va primero",
         "questions": [
           {
-            "text": "Una Rover acordó con su Jefe de Grupo apoyar en la Manada los sábados. Su Clan se enteró tres meses después, cuando ella dejó de llegar a las reuniones. ¿Qué paso se saltó?",
+            "text": "Una Rover acordó con su Jefe de Grupo apoyar en la Manada los sábados. Su Clan se enteró tres meses después, cuando ella dejó de llegar a las reuniones. Según la lección, ¿dónde pudo dejar su compromiso?",
             "options": [
-              "Ninguno: su servicio en otra rama es un asunto entre ella y su Jefe de Grupo",
-              "Llevar su compromiso a la carta constitutiva, para que su Clan lo conociera",
-              "Registrarse ante la jefatura de la Manada donde iba a empezar a servir"
+              "En su PARCE, para que su compromiso quedara a la vista de todo su Clan.",
+              "En su PARCE, para que su compromiso quedara a la vista de su dirigente de Clan.",
+              "En la carta constitutiva, para que su compromiso quedara a la vista de todo su Clan."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Tu compromiso de servicio también puede ir ahí: a la vista de tu Clan."
           },
           {
-            "text": "Un Rover sirve en la Manada todos los sábados y ya no le queda tiempo para el proyecto de su Clan. ¿Qué es lo más coherente con la lección?",
+            "text": "Un Rover sirve en la Manada todos los sábados y ya no le queda tiempo para el proyecto de su Clan. Según el antecedente de la guía de 2018 que cita la lección, ¿qué tenía prioridad y qué hace él?",
             "options": [
-              "Seguir igual: el servicio a otra rama pesa más que el proyecto del Clan",
-              "Dejar el servicio en la Manada, porque los dos compromisos no son compatibles",
-              "Conversarlo en su Clan y reacordar su servicio para cuidar los dos compromisos"
+              "Lo que hacía con su equipo o su Clan; así que lo conversa en su Clan y reacuerda su servicio en la Manada.",
+              "Lo que hacía en la rama donde servía; así que lo conversa en su Clan y reacuerda su tiempo en el proyecto.",
+              "Lo que había acordado primero; así que lo conversa en su Clan y reacuerda el compromiso más reciente."
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "no se le podía imponer a ningún Rover, y siempre tenía prioridad lo que el Rover hacía con su equipo o su Clan (p. 49–50)."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

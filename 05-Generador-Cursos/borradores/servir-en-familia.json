@@ -3,7 +3,7 @@
   "title": "Servir en la Familia de Cachorros",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1 · Familia de Cachorros",
   "description": "Para el Rover que va a servir con niños y niñas de 5 y 6 años. En ~35 minutos vas a conocer cómo son a esa edad, cómo cuidar su Fantasía, por qué aprenden jugando, cómo funciona la vida en Familia y las reglas de cuidado que en esta rama no se negocian. Basado en la Guía para el Dirigente de Familia de Cachorros (2026).",
-  "contentVersion": "2026-10-02",
+  "contentVersion": "2026-11-23",
   "route": "grupo",
   "level": 1,
   "branch": "familia",
@@ -91,22 +91,24 @@
         "title": "Evaluación - Los Cachorros",
         "questions": [
           {
-            "text": "Durante un juego de la Familia, un Rover que apoya contesta mensajes en el celular mientras los cachorros esperan su turno. Según la lección, ¿qué es lo más importante de esa situación?",
+            "text": "Durante un juego de la Familia, un Rover contesta mensajes en el celular mientras un cachorro le habla. Otro Rover le dice que eso de dar ejemplo la Guía lo pide a los Viejos Lobos. ¿Qué le responderías según la lección?",
             "options": [
-              "Que los cachorros aprenden imitando, y ese gesto también se aprende",
-              "Que el juego pierde ritmo y los cachorros se aburren un poco más rápido",
-              "Nada grave, porque los cachorros están ocupados esperando su turno"
+              "Que a esa edad aprenden principalmente observando e imitando, y que la Guía dice que toda conducta adulta tiene un impacto afectivo en los niños",
+              "Que a esa edad aprenden principalmente observando e imitando, y que la Guía dice que toda conducta adulta tiene un impacto en su confianza",
+              "Que a esa edad aprenden principalmente observando e imitando, y que la Guía dice que toda conducta adulta tiene un impacto formativo en los niños"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "La Guía lo dice del Viejo Lobo, pero también dice que «toda conducta adulta tiene un impacto formativo en los niños» (p. 9). Eso te incluye."
           },
           {
-            "text": "El Viejo Lobo te pide que prepares algo para los últimos 20 minutos de la reunión. ¿Qué propuesta va mejor con cómo son los cachorros a esa edad?",
+            "text": "El Viejo Lobo te pide que prepares algo para los últimos 20 minutos de la reunión. ¿Qué propuesta va mejor con cómo describe la Guía a los cachorros?",
             "options": [
-              "Un juego de mesa de 20 minutos, para que aprendan a quedarse concentrados",
-              "Un par de juegos cortos y movidos, que abran y cierren con la canción de siempre",
-              "Un torneo por equipos fijos, con puntos y un premio para el equipo ganador"
+              "Tres rondas cortas y movidas del mismo juego, para que dominen sus reglas, que abran y cierren con la misma canción",
+              "Tres juegos cortos y movidos, cada uno distinto del anterior, que abran y cierren con la misma canción",
+              "Un solo juego de movimiento, para que no pierdan el hilo de la historia, que abra y cierre con la misma canción"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Disfrutan de actividades cortas, variadas y llenas de movimiento"
           }
         ],
         "nextLabel": "Continuar: la Fantasía ➡️"
@@ -181,20 +183,22 @@
           {
             "text": "Al final de la reunión, el Jefe de Unidad está atendiendo a una mamá y los cachorros te piden a gritos: «¡hagamos el Eo-Wawa!». ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Dirigirlo tú, ya que los cachorros están listos y el Jefe está ocupado",
-              "Proponerles otro grito que sí puedas dirigir, para cerrar con alegría",
-              "Animarlos a esperar a su Viejo Lobo y avisarle que lo están pidiendo"
+              "Pedirles que esperen al Jefe de Unidad o a un Viejo Lobo que él autorice, y avisarle al Jefe que lo están pidiendo",
+              "Pedirles que esperen al Jefe de Unidad o a un Viejo Lobo con Nombre de Caza, y avisarle al Jefe que lo están pidiendo",
+              "Pedirles que esperen al Jefe de Unidad o al Viejo Lobo con más tiempo en la Familia, y avisarle al Jefe que lo están pidiendo"
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "El Eo-Wawa, el grito de felicidad de los Cachorros, lo dirige el Jefe de Unidad o un Viejo Lobo autorizado por él (p. 38)"
           },
           {
-            "text": "En su primer día, un cachorro le pregunta al Rover: «¿y tú cómo te llamas en el Cubil?». ¿Qué es lo más coherente con la lección?",
+            "text": "En su primer día, un cachorro le pregunta al Rover: «¿y tú cómo te llamas en el Cubil?». El Rover no inventa nada y después se lo consulta al Jefe de Unidad. ¿Qué le explica el Jefe sobre el Nombre de Caza, según la lección?",
             "options": [
-              "Inventar un Nombre de Caza en el momento, para no romper la Fantasía",
-              "Explicarle que eso de los nombres es un juego y decirle su nombre real",
-              "Responder como lo haya acordado con el Jefe de Unidad para presentarse"
+              "Que es un nombre de fantasía que se otorga a cada cachorro, y lo entregan Raksha o Papá Lobo según lo que la Familia necesita fortalecer",
+              "Que es un nombre de fantasía que se otorga a cada cachorro, y lo entregan Raksha o Papá Lobo según las cualidades de quien lo recibe",
+              "Que es un nombre de fantasía que se otorga a un Viejo Lobo, y lo entregan Raksha o Papá Lobo según lo que la Familia necesita fortalecer"
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "El Nombre de Caza es un nombre de fantasía que se otorga a un Viejo Lobo; lo entregan Raksha o Papá Lobo"
           }
         ],
         "nextLabel": "Continuar: aprenden jugando ➡️"
@@ -253,22 +257,24 @@
         "title": "Evaluación - Aprenden jugando",
         "questions": [
           {
-            "text": "Dos Rovers dirigen el mismo juego de relevos. Uno lo pone «para que se cansen antes del Círculo»; la otra, para que practiquen esperar su turno y animar al compañero. Según la lección, ¿cuál es una Oportunidad de Aprendizaje?",
+            "text": "Dos Rovers discuten qué le hace falta a un juego de relevos para ser una Oportunidad de Aprendizaje y no solo un entretenimiento momentáneo. Según la cita de la Guía en la lección, ¿qué lo convierte?",
             "options": [
-              "Los dos por igual, porque en la Familia todo juego educa por sí solo",
-              "El de la Rover, porque lo planeó con un propósito claro desde antes",
-              "El del Rover, porque cansarse también les enseña a regular su energía"
+              "Que se planee con una reflexión al final, en la que los cachorros cuenten qué aprendieron",
+              "Que se planee con un propósito claro, sabiendo desde antes para qué se va a jugar",
+              "Que se planee con una adaptación, para que participe también el cachorro que no corre rápido"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "cuando es planeado con un propósito claro, se convierte en una Oportunidad de Aprendizaje"
           },
           {
-            "text": "Un cachorro está pisando el material de otra actividad. ¿Cuál de estas frases va más con la forma de hablarles que propone la Guía?",
+            "text": "Un cachorro llega hoy distinto al Círculo. El Viejo Lobo te recuerda que la Guía propone la «escucha emocional» para hablarles. Según la lección, ¿qué hace un Rover que aplica esa estrategia?",
             "options": [
-              "«¡Te dije que no! Sal de ahí ya mismo»",
-              "«Intentemos caminar por el borde, así»",
-              "«No pises eso, por favor, que se daña»"
+              "Le presta atención a lo que dicen su tono, su mirada o su silencio, no solo a sus palabras",
+              "Le pregunta cómo se siente y lo escucha sin interrumpirlo, no solo le da instrucciones",
+              "Le pone nombre a la emoción que ve en él, no solo a lo que hizo durante el juego"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Escucha emocional: su tono, su mirada o su silencio también dicen algo"
           }
         ],
         "nextLabel": "Continuar: la vida en Familia ➡️"
@@ -326,22 +332,24 @@
         "title": "Evaluación - La vida en Familia",
         "questions": [
           {
-            "text": "Durante una actividad, un cachorro quiere quedarse solo en otro salón terminando su dibujo. Según la Guía de Familia, ¿qué es lo coherente?",
+            "text": "Durante una actividad, un cachorro quiere quedarse solo en otro salón terminando su dibujo. ¿Qué es lo coherente con la Guía de Familia?",
             "options": [
-              "Permitírselo, porque así desarrolla autonomía y se concentra mejor",
-              "Invitarlo a volver con la Familia: ningún cachorro queda aislado",
-              "Dejarlo solo un rato, mientras el Rover se asoma de vez en cuando"
+              "Invitarlo a terminarlo con los demás, porque el sistema de la rama es el de Camadas y nadie trabaja lejos de sus hermanos",
+              "Invitarlo a terminarlo con los demás, porque el sistema de la rama es el de Camadas y nadie trabaja lejos de su Viejo Lobo",
+              "Invitarlo a terminarlo con los demás, porque el sistema de la rama es el Sistema de Familia y nadie trabaja lejos de sus hermanos"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "La Familia de Cachorros no se organiza en equipos permanentes como la Tropa. Su sistema es el Sistema de Familia: todos comparten el mismo espacio, las mismas vivencias y el mismo acompañamiento adulto"
           },
           {
             "text": "Es tu primera reunión y el Viejo Lobo llama a formar el Círculo de Familia. Nadie te ha dicho dónde ponerte. ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Entrar al círculo de la mano de los cachorros, para acompañarlos",
-              "Preguntarle al Viejo Lobo dónde te ubicas, antes de que empiece",
-              "Ponerte en el centro junto al Viejo Lobo, para ayudarle a dirigir"
+              "Preguntarle antes al Viejo Lobo dónde ubicarte, sabiendo que los demás Viejos Lobos van dentro del círculo como símbolo de protección",
+              "Preguntarle antes al Viejo Lobo dónde ubicarte, sabiendo que los demás Viejos Lobos van detrás del círculo como símbolo de protección",
+              "Preguntarle antes al Viejo Lobo dónde ubicarte, sabiendo que los demás Viejos Lobos van dentro del círculo como símbolo de igualdad"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "«los demás Viejos Lobos se deberán ubicar detrás del círculo como símbolo de protección» (p. 29)"
           }
         ],
         "nextLabel": "Continuar: tu apoyo, paso a paso ➡️"
@@ -412,31 +420,34 @@
         "title": "Evaluación - Paso a paso",
         "questions": [
           {
-            "text": "En plena reunión, un cachorro le pide al Rover que lo lleve al baño y le ayude porque no alcanza a subirse la ropa. ¿Qué es lo coherente con la Guía?",
+            "text": "Un cachorro necesita ayuda con la ropa en el baño. Haces lo que pide la lección: avisas, dos adultos del equipo lo acompañan hasta la puerta sin contarte a ti, nadie entra y se llama a su acudiente. Un Rover nuevo te pregunta por qué él tiene que seguir esa regla. ¿Qué le respondes?",
             "options": [
-              "Avisar a los Viejos Lobos para que lo lleven hasta la puerta y llamen a su acudiente",
-              "Entrar con él, pero junto con otro adulto de la Familia, para que nadie quede a solas con el niño",
-              "Pedirle a un Viejo Lobo que entre a ayudarlo con la ropa, porque él sí es el adulto a cargo"
+              "Que la Guía de Familia escribe esa regla para los Viejos Lobos, y que tú la sigues igual sin reemplazar a ninguno de ellos",
+              "Que la Guía de Familia escribe esa regla para los padres que acompañan, y que tú la sigues igual sin reemplazar a ninguno de ellos",
+              "Que la Guía de Familia escribe esa regla para los Rovers que sirven, y que tú la sigues igual sin reemplazar a ninguno de ellos"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "La Guía escribe estas reglas para los Viejos Lobos; tú las sigues igual, y no reemplazas a ninguno de ellos"
           },
           {
-            "text": "Termina la reunión y la mamá de un cachorro avisa por mensaje que llegará media hora tarde. ¿Qué es lo coherente con la Guía?",
+            "text": "Llegas temprano a la sede. Un papá llega con su cachorro antes que los Viejos Lobos y te dice: «te lo dejo, que voy de afán». ¿Qué es lo coherente con la lección?",
             "options": [
-              "Que dos Rovers esperen con él en la sede, así nunca queda a solas con un adulto",
-              "Que se vaya caminando a su casa, que queda a una cuadra, si la mamá lo autoriza por mensaje",
-              "Que siga con los Viejos Lobos, que lo entregan en persona a su mamá cuando llegue"
+              "Pedirle con amabilidad que espere con él, porque la custodia empieza cuando el Jefe de Unidad abre la reunión con el Círculo de Familia",
+              "Pedirle con amabilidad que espere con él, porque la custodia empieza cuando hay dos adultos del equipo en la sede, sin contarte a ti",
+              "Pedirle con amabilidad que espere con él, porque la custodia empieza cuando los Viejos Lobos lo reciben formalmente en el punto acordado"
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "La responsabilidad empieza cuando el cachorro es recibido formalmente por los Viejos Lobos y termina cuando es entregado directamente a su padre, madre o acudiente autorizado."
           },
           {
             "text": "Al terminar el juego, un cachorro corre hacia ti con los brazos abiertos y te pide que lo cargues. ¿Qué es lo coherente con la Guía?",
             "options": [
-              "Recibir el abrazo agachado a su altura, sin cargarlo y a la vista de todos",
-              "Cargarlo un momento frente a los Viejos Lobos, ya que todos lo están viendo",
-              "Apartarte con amabilidad y explicarle que a los adultos no se les abraza"
+              "Te quedas de pie y recibes el abrazo de lado, sin cargarlo, a la vista de todos",
+              "Te agachas a su altura y recibes el abrazo, sin cargarlo, a la vista de todos",
+              "Le ofreces chocar las manos en lugar del abrazo, con una sonrisa y a la vista"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Si un cachorro quiere abrazarte, te agachas a su altura, sin cargarlo ni levantarlo, y siempre a la vista (p. 79)"
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

@@ -3,7 +3,7 @@
   "title": "Servir en la Manada",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1 · Manada",
   "description": "Para el Rover que va a servir con niños y niñas de 7 a 10 años. En ~35 minutos vas a conocer cómo son a esa edad, cómo se vive la Selva, cómo hablarles con firmeza y ternura, cómo funcionan las seisenas y el Consejo de Roca, y cómo cuidarlos en cada actividad. Basado en la Guía para el Dirigente de Manada (2026).",
-  "contentVersion": "2026-09-27",
+  "contentVersion": "2026-11-23",
   "route": "grupo",
   "level": 1,
   "branch": "manada",
@@ -91,20 +91,22 @@
           {
             "text": "Un Rover prepara un juego nuevo y lo explica durante diez minutos con todas sus reglas. A mitad de la explicación, los lobatos ya están distraídos. ¿Qué le diría la Guía de Manada?",
             "options": [
-              "Que a esta edad aprenden viendo y probando: mejor explicar poco y empezar a jugar",
-              "Que les falta disciplina: hay que exigirles silencio hasta terminar la explicación",
-              "Que el juego no sirve para esta edad y conviene cambiarlo por uno más sencillo"
+              "Explicar poco y empezar a jugar, porque aprenden viendo, tocando, jugando y descubriendo",
+              "Explicar poco y empezar a jugar, porque aprenden viendo, tocando, probando y repitiendo",
+              "Explicar poco y empezar a jugar, porque aprenden probando, tocando, imitando y repitiendo"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "preguntan sin parar y aprenden viendo, tocando, probando y repitiendo; «las explicaciones largas suelen perderlos»"
           },
           {
-            "text": "Dos lobatos discuten a gritos por quién va primero en el juego. ¿Qué es lo más coherente con la lección?",
+            "text": "Dos lobatos discuten a gritos por quién va primero en el juego, y tú estás apoyando esa actividad. ¿Qué haces, y por qué, según la lección?",
             "options": [
-              "Decidir tú quién va primero, para que el juego siga y no se pierda tiempo",
-              "Acompañarlos para que lleguen a un acuerdo, mediando solo si hace falta",
-              "Sacar a los dos del juego un rato, para que aprendan que pelear no sirve"
+              "Mediar solo si hace falta, porque la Guía dice que esos roces son normales, pero conviene evitarlos",
+              "Mediar solo si hace falta, porque la Guía dice que esos roces son normales, pero hay que frenarlos",
+              "Mediar solo si hace falta, porque la Guía dice que esos roces son normales y necesarios"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "los amigos se vuelven muy importantes, y los roces y pequeños conflictos son normales y necesarios"
           }
         ],
         "nextLabel": "Continuar: la Selva ➡️"
@@ -186,22 +188,24 @@
         "title": "Evaluación - La Selva",
         "questions": [
           {
-            "text": "Un Rover que sirvió un año en la Familia de Cachorros empieza en la Manada y, para entrar en la historia, llama «Raksha» a una de las dirigentes. ¿Qué es lo más coherente con la Guía de Manada?",
+            "text": "Un Rover que sirvió un año en la Familia de Cachorros empieza en la Manada y, para entrar en la historia, quiere usar a Raksha, que los lobatos que vienen de la Familia ya conocen. ¿Qué es lo más coherente con la Guía de Manada?",
             "options": [
-              "Usarlo sin problema: las dos ramas comparten libro, así que los personajes son comunes",
-              "Dejar «Raksha» para la Familia y preguntar cómo llaman aquí a esa dirigente",
-              "Seguir usándolo solo con los lobatos que vienen de la Familia, que ya conocen a Raksha"
+              "Dejar a Raksha para la Familia en todo momento: la Guía dice que mezclarlos confunde a quienes pasaron de una rama a la otra",
+              "Dejar a Raksha para los lobatos que vienen de la Familia: la Guía dice que eso facilita el paso de una rama a la otra",
+              "Dejar a Raksha para la ceremonia de paso desde la Familia: la Guía dice que eso acompaña el paso de una rama a la otra"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "la Guía establece que la Familia se reserva personajes como Raksha, Papá Lobo, Chikai o Ikki (p. 31). En la Manada no se usan: mezclarlos confunde a quienes pasaron de una rama a la otra"
           },
           {
-            "text": "Preparando una reunión, un Rover dice: «el marco simbólico de la Manada es El Libro de las Tierras Vírgenes». El Viejo Lobo le pide precisarlo. ¿Qué es lo más preciso según la Guía?",
+            "text": "Un Rover nuevo le pregunta al Viejo Lobo qué papel tiene El Libro de las Tierras Vírgenes en la Manada, dicho con las palabras de la Guía. ¿Qué le responde?",
             "options": [
-              "El marco es la Fantasía, y el libro es el fondo motivador que le da historias",
-              "Está bien dicho: marco simbólico y fondo motivador son dos nombres para lo mismo",
-              "El marco es el libro, porque la Fantasía es el marco que se reserva a la Familia"
+              "Que, según la Guía, El Libro de las Tierras Vírgenes es el ambiente motivador de la Manada",
+              "Que, según la Guía, El Libro de las Tierras Vírgenes es el ambiente de referencia de la Manada",
+              "Que, según la Guía, El Libro de las Tierras Vírgenes es el fondo motivador de la Manada"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Fondo motivador: las historias de El Libro de las Tierras Vírgenes"
           }
         ],
         "nextLabel": "Continuar: firmeza con ternura ➡️"
@@ -254,20 +258,22 @@
           {
             "text": "En el pasillo de la sede, los lobatos corren hacia el patio y chocan con los que vienen de vuelta. ¿Cuál de estas frases va más con la forma de hablarles que propone la Guía?",
             "options": [
-              "«Caminemos por la derecha, así no chocamos»",
-              "«Por favor, no corran por el pasillo»",
-              "«¡Paren ya! El que corra se queda sin juego»"
+              "Decirles: «Recuerden que en el pasillo nos podemos chocar»",
+              "Decirles: «Caminemos juntos hasta el patio para llegar seguros»",
+              "Decirles: «¿Qué creen que pasa si corremos por el pasillo?»"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Sencillo y positivo: frases claras y orientadas a la acción. En lugar de «no corran», «Caminemos juntos para estar seguros»"
           },
           {
-            "text": "Un lobato se burla de otro que perdió en el juego, y el que perdió se pone a llorar. ¿Qué es lo más coherente con la firmeza con ternura?",
+            "text": "Un lobato se burla de otro que perdió en el juego, y el que perdió se pone a llorar. Quieres actuar con firmeza con ternura. ¿Qué haces, y por qué, según la lección?",
             "options": [
-              "Recordar con voz tranquila la norma de respeto y acompañar al que llora",
-              "Regañar con fuerza al que se burló delante de todos, para que no se repita",
-              "Decirle al que llora que no es para tanto, que fue solo un juego"
+              "Recordarle la norma con voz tranquila, porque la Guía pide límites sin gritos, sin humillaciones y sin comparaciones",
+              "Recordarle la norma con voz tranquila, porque la Guía pide límites sin gritos, sin humillaciones y sin castigos",
+              "Recordarle la norma con voz tranquila, porque la Guía pide límites sin gritos, sin humillaciones y sin sermones"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "voz tranquila, normas claras y conocidas, consecuencias coherentes y trato respetuoso, construidos «sin gritos, sin humillaciones y sin comparaciones»"
           }
         ],
         "nextLabel": "Continuar: seisenas y Consejo de Roca ➡️"
@@ -316,22 +322,24 @@
         "title": "Evaluación - Seisenas y Consejo de Roca",
         "questions": [
           {
-            "text": "Un lobato te pide que lo cambies de seisena porque siempre pelea con un compañero. ¿Qué es lo más coherente con la Guía?",
+            "text": "Un lobato te pide que lo cambies de seisena porque siempre pelea con un compañero, y tú se lo cuentas al Viejo Lobo. ¿Qué dice la Guía que orienta lo que sigue?",
             "options": [
-              "Pedirle al Viejo Lobo que lo cambie hoy mismo, para que deje de pelear",
-              "Contárselo al Viejo Lobo para que lo acompañen a dialogar antes de moverlo",
-              "Decirle que las seisenas son fijas y que tiene que aprender a aguantarse"
+              "Que puede cambiar de seisena, pero no como forma de huir de un conflicto: ahí su seisena lo acompaña a dialogar",
+              "Que puede cambiar de seisena, pero no como forma de huir de un conflicto: ahí el Consejo de Roca lo acompaña a dialogar",
+              "Que puede cambiar de seisena, pero no como forma de huir de un conflicto: ahí el adulto lo acompaña a dialogar"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Los lobatos pueden cambiar de seisena, pero no como forma de huir de un conflicto: ahí el adulto acompaña para que aprendan a dialogar"
           },
           {
-            "text": "El Viejo Lobo conduce el Consejo de Roca y te pidió apoyarlo. Hablan siempre los mismos tres lobatos y queda poco tiempo. ¿Qué es lo más coherente con la lección?",
+            "text": "El Viejo Lobo conduce el Consejo de Roca y te pidió apoyarlo. Hablan siempre los mismos tres lobatos y queda poco tiempo. Antes de seguir, te pide recordar qué busca la Guía con la participación de los lobatos. ¿Qué le recuerdas?",
             "options": [
-              "Invitar a hablar a los que no lo han hecho, y darles tiempo para responder",
-              "Dejar que sigan los tres, que ya tienen claro qué proponer, para alcanzar a decidir",
-              "Resumir tú lo que crees que quieren los que callan, para que quede dicho"
+              "Que no se trata de que dirijan la Manada, sino de que experimenten su capacidad de convivir",
+              "Que no se trata de que dirijan la Manada, sino de que experimenten su capacidad de aportar",
+              "Que no se trata de que dirijan la Manada, sino de que experimenten su capacidad de escuchar"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "la Guía aclara: «El objetivo no es que dirijan la Manada, sino que experimenten su capacidad de aportar»"
           }
         ],
         "nextLabel": "Continuar: tu apoyo, paso a paso ➡️"
@@ -417,31 +425,34 @@
         "title": "Evaluación - Paso a paso",
         "questions": [
           {
-            "text": "Los Viejos Lobos planean un juego de rastreo en un parque que tiene un lago, y te piden ideas para la gestión del riesgo. ¿Qué propuesta va más con lo que pide la Guía de Manada?",
+            "text": "Los Viejos Lobos planean un juego de rastreo en un parque que tiene un lago, y te piden una medida para el paso de prevenir. ¿Qué propuesta va más con lo que pide la Guía de Manada?",
             "options": [
-              "Hacer el rastreo con límites visibles lejos del lago, y contar cuántos lobatos hay",
-              "Hacer el rastreo dentro del salón: si no hay lago, no hay riesgo que gestionar",
-              "Dejar el rastreo como está y, si alguien se acerca al lago, llamarlo con calma"
+              "Acordar límites visibles lejos del lago y contar cuántos lobatos hay cada vez que cambian de zona",
+              "Acordar límites visibles lejos del lago y contar cuántos lobatos hay al empezar y al terminar el juego",
+              "Acordar límites visibles lejos del lago y contar cuántos lobatos hay cada quince minutos de juego"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "Prevenir: límites acordados, y contar cuántos lobatos hay cada vez que cambian de zona"
           },
           {
-            "text": "Una lobata le escribe al Rover al privado, desde el celular de su mamá, para preguntar si el sábado habrá juego de rastreo. ¿Qué es lo más coherente con la estrategia 2+1?",
+            "text": "Una Vieja Loba va a abrir un chat con dos lobatas de una seisena para coordinar los disfraces del campamento, y te pregunta si eso cumple la estrategia 2+1 tal como la explica la lección. ¿Qué le respondes?",
             "options": [
-              "Responder en el grupo de la Manada, donde están el Viejo Lobo y las familias",
-              "Responder ahí mismo: el celular es de su mamá, así que ella ya está en la conversación",
-              "Responder en privado y contárselo al Viejo Lobo el sábado"
+              "Que le sugieres sumar a otra Vieja Loba, porque la 2+1 pide dos adultas cuando hay dos menores",
+              "Que le sugieres sumar a otra Vieja Loba, porque la 2+1 pide dos adultas en todo chat con menores",
+              "Que le confirmas que sí cumple, porque la 2+1 se cumple también con una adulta y dos menores"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "que siempre haya al menos tres personas presentes —dos adultas responsables y una menor de edad, o una adulta y dos menores—, también en las comunicaciones"
           },
           {
-            "text": "En la salida, un lobato se perdió de vista diez minutos y apareció bien. En la evaluación con los Viejos Lobos, ¿qué es lo más coherente con la gestión del riesgo?",
+            "text": "En la salida, un lobato se perdió de vista diez minutos y apareció bien. En la evaluación con los Viejos Lobos, cuentas cuándo lo perdiste de vista y qué revisar antes de la próxima. ¿En cuál de los cinco pasos de la gestión del riesgo va eso?",
             "options": [
-              "Decir cuándo lo perdiste de vista y qué revisar antes de la próxima salida",
-              "No mencionarlo: apareció bien, y contarlo solo preocuparía a las familias",
-              "Proponer que la Manada no vuelva a ese parque, para que no se repita"
+              "En el paso de evaluar, el segundo de los cinco, que se hace al final de cada salida",
+              "En el paso de aprender, el último de los cinco, que se hace al final de cada salida",
+              "En el paso de responder, el cuarto de los cinco, que se hace al final de cada salida"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Aprender: en la evaluación, contar qué faltó para la próxima"
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

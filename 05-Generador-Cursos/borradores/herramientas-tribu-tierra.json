@@ -3,7 +3,7 @@
   "title": "Tribu de la Tierra: el ambiente con tu comunidad",
   "subtitle": "Ruta Servir en la comunidad · Nivel 2 · Herramientas",
   "description": "Para el Rover que va a servir en su comunidad con los desafíos de la Tribu de la Tierra. En unos 40 minutos conoces el viaje de la Tribu y sus cuatro desafíos, las actividades de Champions for Nature y Tide Turners Plastic para tu edad, cómo pasar de la conversación a un proyecto con tu comunidad y los cuidados en el terreno. Al final armas y descargas tu propio kit. Basado en los kits de acción Champions for Nature y Tide Turners Plastic (OMMS, 2020), el Manual de Implementación Marco de Mundo Mejor (ASC, 2021) y la Guía de Dirigente de Clan (2026).",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-11-23",
   "route": "comunidad",
   "level": 2,
   "branch": null,
@@ -110,22 +110,24 @@
         "title": "Evaluación - La ruta",
         "questions": [
           {
-            "text": "Una Rover terminó tres actividades de Champions for Nature y quiere hacer ahora Tide Turners Plastic con la misma cuenta: tres actividades y el proyecto. ¿Cómo le queda?",
+            "text": "Un Rover terminó Champions for Nature con tres actividades y su proyecto, y ahora le propone a su adulto acompañante hacer Tide Turners Plastic. ¿Qué le pide ese desafío, según la lección?",
             "options": [
-              "Mal: Tide Turners pide primero la autoevaluación de su plástico y al menos cinco",
-              "Bien: a los Rovers los dos desafíos del kit les piden tres actividades y un proyecto",
-              "Mal: en Tide Turners la autoevaluación va al final, para medir lo que cambió"
+              "Dos autoevaluaciones al terminar, al menos cuatro actividades y un proyecto con la comunidad",
+              "Dos autoevaluaciones antes de empezar, al menos cuatro actividades y un proyecto con la comunidad",
+              "Dos autoevaluaciones antes de empezar, al menos cinco actividades y un proyecto con la comunidad"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "dos autoevaluaciones antes de empezar —la del tema y la de tu uso de plástico—, al menos cinco actividades desde los 11 años y un proyecto de servicio comunitario"
           },
           {
-            "text": "Un Rover participó en un Taller Solar que organizó su Región. ¿Qué le falta para ser Explorador Solar?",
+            "text": "Un Rover participó en el Taller Solar que organizó su Región y quiere seguir el camino de Scouts Go Solar. ¿Qué le falta para ser Explorador Solar, según lo que cuenta el Manual?",
             "options": [
-              "Participar en otro Taller Solar con un grupo de otra Región, para afianzar",
-              "Replicar el taller en su Grupo o su comunidad, con el equipo de Mundo Mejor",
-              "Una instalación solar en una comunidad que no sea scout, con el equipo regional"
+              "Replicar el taller en su Grupo o su comunidad, acompañado por el equipo de Mundo Mejor",
+              "Hacer una instalación solar en una comunidad no scout, acompañado por el equipo de Mundo Mejor",
+              "Completar tres actividades del kit de Scouts Go Solar, acompañado por el equipo de Mundo Mejor"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Para ser Explorador Solar, un Rover participa en un Taller Solar y lo replica en su Grupo o su comunidad, acompañado por el equipo de Mundo Mejor"
           }
         ],
         "nextLabel": "Continuar: Champions for Nature ➡️"
@@ -204,22 +206,24 @@
         "title": "Evaluación - Champions",
         "questions": [
           {
-            "text": "Un Rover tiene hora y media con estudiantes de once grado y quiere que cada uno descubra que algo que hace todos los días, sin pensarlo, también le pesa al ambiente. ¿Qué actividad del kit le sirve más?",
+            "text": "Un Rover tiene media hora con estudiantes de noveno, de 14 años, para que conversen sobre su ambiente. ¿Cuál de estas actividades le abre la ficha a esa edad y le cabe en ese tiempo?",
             "options": [
-              "Pirámide de alimentos",
-              "Contando historias: el discurso Pixar",
-              "¿Cuál es tu posición sobre…?"
+              "La actividad Cuatro esquinas, de Champions for Nature",
+              "La actividad S.E.E. los enlaces, de Champions for Nature",
+              "La actividad Pirámide de alimentos, de Champions for Nature"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "De 14 años en adelante · 20 a 30 minutos. Con tres dados —sociedad, medio ambiente y economía— cada grupo inventa una historia"
           },
           {
-            "text": "Para Cuatro esquinas, un Rover decide no decir cuál es su esquina y dejar que cada uno se cambie si cambia de opinión. Las preguntas piensa inventarlas en el momento, según cómo vea al grupo. ¿Cómo le queda?",
+            "text": "Un Rover va a facilitar Cuatro esquinas con un grupo de vecinos de la junta. ¿Qué le pide el kit para facilitarla?",
             "options": [
-              "Bien en lo primero, pero no en lo segundo: el kit recomienda prepararse antes",
-              "Bien: el kit deja improvisar, y así cada uno piensa antes por sí mismo",
-              "Mal en lo primero: si no dice su esquina, el grupo no sabe cuál es la sostenible"
+              "Que ajuste en el momento qué va a preguntar, y anime al grupo a pensar y llegar a un acuerdo",
+              "Que prepare antes qué va a preguntar, y anime al grupo a pensar y llegar a un acuerdo",
+              "Que prepare antes qué va a preguntar, y anime a cada uno a pensar y decidir por sí mismo"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "El kit pide animar a los participantes a pensar de forma independiente y tomar sus propias decisiones, y prepararte antes sobre lo que vas a preguntar"
           }
         ],
         "nextLabel": "Continuar: menos plástico ➡️"
@@ -296,22 +300,24 @@
         "title": "Evaluación - Plástico",
         "questions": [
           {
-            "text": "Un Rover quiere saber por qué la gente de su barrio tira basura en la orilla de la quebrada, y qué piensa de eso. ¿Qué actividad del kit le sirve más?",
+            "text": "Un Rover quiere preguntarles a los vecinos por qué tiran basura en la orilla de la quebrada y cómo los afecta eso. ¿Qué actividad del kit le sirve más?",
             "options": [
+              "Operación contra la basura",
               "Basura… ¿por qué es importante?",
-              "Regular el uso de plásticos",
-              "Operación contra la basura"
+              "Regular el uso de plásticos"
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "Una encuesta en lugares públicos sobre por qué la gente tira basura y cómo la afecta, y una discusión de los resultados."
           },
           {
-            "text": "Con Operación contra la basura, el equipo descubre que la gente bota la basura a la quebrada porque el camión no sube hasta allá. Proponen hacer Revolución en la gestión de residuos y buscar al funcionario encargado. ¿Qué es lo más coherente con la lección?",
+            "text": "Con Operación contra la basura, el equipo descubre que la basura llega a la quebrada porque el camión no sube hasta allá. Proponen hacer Revolución en la gestión de residuos. ¿Qué plantea esa idea del kit?",
             "options": [
-              "Seguir: apunta a la causa, y el kit la plantea con el funcionario y con los aliados",
-              "Seguir, pero sin el funcionario: en un servicio de la alcaldía no se mete el Clan",
-              "Cambiarla por un mes de limpieza en la orilla, que el kit también propone"
+              "Un esquema de recolección que beneficie a más de cincuenta personas, con el funcionario público y los aliados",
+              "Un esquema de recolección que beneficie a más de cien personas, con el funcionario público y los aliados",
+              "Un esquema de recolección que beneficie a más de cincuenta personas, con la junta de acción comunal y los aliados"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "un esquema de recolección de plásticos que beneficie a más de cien personas, con el funcionario público y los aliados que haga falta."
           }
         ],
         "nextLabel": "Continuar: los cuidados ➡️"
@@ -376,22 +382,24 @@
         "title": "Evaluación - Cuidados",
         "questions": [
           {
-            "text": "En Operación contra la basura, una vecina responde la encuesta y ofrece dejar su nombre y su teléfono «por si necesitan algo más». ¿Qué es lo más coherente con la lección?",
+            "text": "En Operación contra la basura, una vecina responde la encuesta y ofrece dejar su nombre y su teléfono «por si necesitan algo más». ¿Qué queda anotado de ella en el formulario?",
             "options": [
-              "Anotar solo el nombre, que el formulario del kit trae como opcional",
-              "No anotarlos, y explicarle que la encuesta no lleva datos que identifiquen",
-              "Pasárselos a la junta, que es la que va a hacer el seguimiento en el barrio"
+              "Sus respuestas y su edad exacta, sin su nombre, porque la actividad compara edades",
+              "Sus respuestas, su rango de edad y su nombre, que el formulario del kit trae como opcional",
+              "Sus respuestas y su rango de edad, sin su nombre, porque la actividad compara edades"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "La edad sí sirve, porque la actividad compara cómo piensan personas de distintas edades (p. 51), pero basta con un rango"
           },
           {
-            "text": "A la limpieza de la quebrada llega la concejal del sector con camisetas de su campaña, y le pide al Rover subir a la tarima a hablar por el Clan. Él acepta: «así viene más gente». ¿Cómo le queda?",
+            "text": "A la limpieza de la quebrada llega la concejal del sector con la tarima y las camisetas de su campaña, y le pide al Rover subir con ella a hablar por el Clan. ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Mal: puede invitarla por el tema, pero la limpieza no se vuelve acto de campaña",
-              "Bien: el kit propone sumar a los representantes, y con ella llega más gente",
-              "Mal, pero se arregla si invita también a un concejal de otro partido, para equilibrar"
+              "Le dice que sube a su tarima de campaña solo si suben candidatos de otros partidos, para que el Clan quede neutral",
+              "Le dice que no sube a la tarima de su campaña y la invita a trabajar por la quebrada, para que el Clan quede neutral",
+              "Le dice que sube a su tarima de campaña a hablar por el Clan, pero sin la camiseta, para que el Clan quede neutral"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Se hace por el tema: no te sumas a la campaña de nadie ni prestas el nombre del Clan para una."
           }
         ],
         "nextLabel": "Continuar: arma tu kit ➡️"
@@ -577,22 +585,24 @@
         "title": "Evaluación - Tu kit",
         "questions": [
           {
-            "text": "En su kit, un Rover marca Confeccionar un cartel sobre contaminación marina y escribe: «Jóvenes de décimo y once del colegio del barrio, menores de edad y que no son scouts · salida a la quebrada con otro Rover del Clan · cierro con los carteles en el colegio». ¿Qué le corregirías?",
+            "text": "En su kit, un Rover marca Confeccionar un cartel sobre contaminación marina y escribe: «Jóvenes de décimo y once del colegio aliado del barrio, menores de edad y que no son scouts · salida a la quebrada con otro Rover del Clan · fotos de la salida para las redes». Antes de la salida, ¿qué le pide su lista de cuidado?",
             "options": [
-              "Que vaya un adulto del colegio: con menores no scouts, dos Rovers no alcanzan",
-              "Que sean tres Rovers: con menores rige la 2+1, y tres cuentan como el adulto que falta",
-              "Que lleven guantes y nada cortante: con ese cuidado, en la orilla dos Rovers bastan"
+              "Un adulto del colegio aliado presente, guantes de plástico desechables y, para las fotos, la autorización de las familias",
+              "Un adulto del colegio aliado presente, guantes que no sean de plástico y, para las fotos, la autorización de las familias",
+              "Un adulto del colegio aliado presente, guantes de plástico desechables y, para las fotos, la autorización del colegio"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Con residuos, guantes que no sean de plástico y nada cortante con la mano; en la orilla de un río o una quebrada, nunca solo."
           },
           {
-            "text": "Para que la quebrada no se vuelva a llenar, una Rover arma su kit con Operación contra la basura, Basura… ¿por qué es importante? y Regular el uso de plásticos. ¿Cómo le queda?",
+            "text": "Una Rover marca en su kit Pirámide de alimentos y Cuatro esquinas, de Champions for Nature, y Operación contra la basura, de Tide Turners Plastic. ¿Qué le dice su adulto acompañante, según la lección?",
             "options": [
-              "Bien: con esas tres ya completa Tide Turners Plastic y puede pasar directo al proyecto",
-              "Bien: primero entiende con la gente por qué se llena; luego, un debate de normas",
-              "Mal: empezar por una encuesta aplaza la limpieza que la junta le pidió"
+              "Que debe elegir las tres de un mismo desafío, y que con ellas ya completa ese desafío",
+              "Que debe elegir las tres de un mismo desafío, y que son solo con las que empieza",
+              "Que puede tomarlas de los dos desafíos, y que son solo las tres con las que empieza"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Marca tres, de uno de los dos desafíos o de los dos: son las tres con las que empiezas, no el desafío completo."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

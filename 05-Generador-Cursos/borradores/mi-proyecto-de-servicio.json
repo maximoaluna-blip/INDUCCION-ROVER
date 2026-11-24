@@ -3,7 +3,7 @@
   "title": "Mi proyecto de servicio",
   "subtitle": "Ruta Servir en el Grupo · Nivel 3 · Proyecto",
   "description": "Para el Rover que ya sirve en una rama de su Grupo y quiere hacer un proyecto propio para ella. En unos 45 minutos diagnosticas qué necesita la rama, diseñas tu proyecto, lo cuidas, lo acuerdas y decides cómo lo vas a evaluar. Lección a lección vas armando tu plan, y al final lo descargas para llevarlo a la reunión donde lo acuerdas. Basado en el Modelo de Aplicación de la Política de Programa de Jóvenes (2026) y la Guía de Dirigente de Clan (2026) y el Equipo de Bolsillo - Rover (2025).",
-  "contentVersion": "2026-10-05",
+  "contentVersion": "2026-11-23",
   "route": "grupo",
   "level": 3,
   "branch": null,
@@ -149,22 +149,24 @@
         "title": "Evaluación - Diagnosticar",
         "questions": [
           {
-            "text": "Un Rover ve que la Manada usa unas pañoletas viejas y quiere que su proyecto sea conseguirles nuevas. Todavía no lo ha hablado con nadie. ¿Qué es lo más coherente con la lección?",
+            "text": "Le preguntas a la jefa de la Tropa qué necesita la rama y te responde: «Nos falta de todo». ¿Cómo sigues la conversación, según la lección?",
             "options": [
-              "Preguntarle al jefe de la Manada si le parece bien que consiga unas pañoletas nuevas",
-              "Preguntarle al jefe qué le está costando hoy a la Manada, y ver si las pañoletas entran ahí",
-              "Preguntarles a los lobatos, antes que al jefe, si quieren pañoletas nuevas: ellos las usan"
+              "Le haces preguntas abiertas, como ¿qué duele? y ¿qué falta?, y escuchas si tu idea encaja ahí.",
+              "Le haces preguntas abiertas, como ¿qué funciona? y ¿qué falta?, y escuchas si tu idea encaja ahí.",
+              "Le haces preguntas abiertas, como ¿qué funciona? y ¿qué sobra?, y escuchas si tu idea encaja ahí."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Preguntas abiertas, como las del diagnóstico: ¿qué duele?, ¿qué falta?"
           },
           {
-            "text": "Le preguntas al jefe de la Tropa qué necesita la rama y te responde: «Nos falta de todo». ¿Qué es lo más coherente con la lección?",
+            "text": "Un Rover quería conseguirle pañoletas nuevas a la Manada. Conversó con el jefe de la rama, que le dijo que lo que más les falta es material de juego. ¿Qué hace ahora, según la lección?",
             "options": [
-              "Preguntarle qué quiere que hagas, y hacer lo que él te asigne: él conoce mejor la Tropa",
-              "Preguntarle qué es lo que más les pesa hoy, y a quiénes les cambiaría resolverlo",
-              "Armar un proyecto por etapas que vaya cubriendo lo que a la Tropa le falta"
+              "Anota en su plan lo que le dijo, con el nombre de quien lo dijo, y cambia su idea para que responda a eso.",
+              "Anota en su plan lo que le dijo, con el nombre de quien lo dijo, y deja su idea como otro proyecto aparte.",
+              "Anota en su plan lo que le dijo, con el rol de quien lo dijo, y cambia su idea para que responda a eso."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Pregunta qué necesita la rama y escucha si tu idea responde a eso; si no, cámbiala. Y anota lo que te dijeron por el rol de quien lo dijo, no por su nombre."
           }
         ],
         "nextLabel": "Continuar: diseñar ➡️"
@@ -251,22 +253,24 @@
         "title": "Evaluación - Diseñar",
         "questions": [
           {
-            "text": "Estamos en abril. Tu proyecto es para la Familia de Cachorros, que no tiene dónde guardar su material. ¿Cuál objetivo va más con lo que pide la lección?",
+            "text": "Estamos en abril. Tu proyecto es para la Familia de Cachorros, que no tiene dónde guardar su material, y quieres que quepa en un microciclo del Modelo. ¿Cuál objetivo va con lo que pide la lección?",
             "options": [
-              "Que antes de diciembre del otro año la Familia guarde todo su material en su estante",
-              "Que antes de las vacaciones de junio la Familia guarde su material en su estante",
-              "Construir con la Familia un estante para su material en cuatro sábados de abril"
+              "Que dentro de tres semanas la Familia de Cachorros tenga su material guardado en un estante propio.",
+              "Que dentro de diez semanas la Familia de Cachorros tenga su material guardado en un estante propio.",
+              "Construir en tres semanas, con la Familia de Cachorros, un estante propio para guardar su material."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Y piensa en semanas, no en años: el Modelo llama microciclo a un ciclo de 4 a 12 semanas con un producto cercano y tangible (p. 78)."
           },
           {
-            "text": "Tu proyecto es preparar el material de un rally para la Tropa. Mientras lo diseñas, se te ocurre que el rally entero debería ser otro. ¿Qué es lo más coherente con la lección?",
+            "text": "Tu proyecto es preparar el material de un rally para la Tropa. Mientras lo diseñas, se te ocurre que el rally entero debería ser otro, y se lo propones al jefe de la Tropa. Según la lección, ¿quién decide qué?",
             "options": [
-              "Proponérselo al jefe y, mientras decide, ir armando el material del nuevo rally de la Tropa",
-              "Proponérselo al jefe y seguir con tu material mientras él y la Tropa deciden",
-              "Contárselo a los guías de patrulla en un descanso, para que se lo pidan al jefe"
+              "El rally lo deciden los dirigentes de la Tropa con la rama, y tu material lo sigues diseñando tú.",
+              "El rally lo deciden los dirigentes de la Tropa con la rama, y tu material lo rediseñan ellos contigo.",
+              "El rally lo decide tu Consejo de Clan con tu adulto acompañante, y tu material lo rediseñan ellos contigo."
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "El proyecto es tuyo: lo diseñas y lo ejecutas tú. Pero lo que se enseña, se juega o se decide con la rama sigue siendo de la rama y sus dirigentes, no tuyo."
           }
         ],
         "nextLabel": "Continuar: cuidar y acordar ➡️"
@@ -359,22 +363,24 @@
         "title": "Evaluación - Cuidar y acordar",
         "questions": [
           {
-            "text": "Tu proyecto incluye un sábado arreglando con la Manada el jardín de la sede, y ese día tiene que haber dos adultos del equipo presentes. ¿Cuándo es mejor resolver quiénes serán?",
+            "text": "Tu proyecto incluye un sábado arreglando con la Manada el jardín de la sede, y ese día tiene que haber dos adultos del equipo presentes. ¿Cuándo resuelves quiénes serán?",
             "options": [
-              "La semana anterior, cuando sepas cuántos lobatos van a trabajar, y anotarlo en el plan",
-              "Ahora, al escribir esa actividad en tu plan: acordarlo con el jefe de la Manada y anotarlo",
-              "El mismo sábado, con el jefe y los dirigentes de la Manada que lleguen a la reunión"
+              "Al revisar al final el plan ya escrito: lo acuerdas con su jefe y lo anotas por su rol.",
+              "Al cerrar los últimos detalles, la semana antes: lo acuerdas con su jefe y lo anotas por su rol.",
+              "Al escribir esa actividad en tu plan, al inicio: lo acuerdas con su jefe y lo anotas por su rol."
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Para el Modelo, la seguridad «no se “revisa al final”; se diseña desde el inicio»: en la planificación se explicita «quién hace qué ante un imprevisto» (p. 79)."
           },
           {
             "text": "En tu plan, para el sábado del jardín con la Manada, escribiste este riesgo: «Que un lobato se pique con una abeja · Qué se hará: botiquín». ¿Qué le falta a esa fila?",
             "options": [
-              "Escribir quién lo atiende y a quién se le avisa si pasa",
-              "Nada: con el botiquín a mano, ese riesgo ya quedó cubierto",
-              "Cambiar el jardín por una actividad bajo techo, sin abejas"
+              "Le falta escribir en qué parte del jardín y a qué hora es más probable que pase.",
+              "Le falta escribir quién se encarga de atenderlo si pasa, anotado por su rol.",
+              "Le falta escribir cuántos botiquines habrá y en qué lugar de la sede estarán."
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "en la planificación se explicita «quién hace qué ante un imprevisto» (p. 79). Por eso tu plan lleva sus riesgos, cada uno con lo que harás."
           }
         ],
         "nextLabel": "Continuar: evaluar y cerrar ➡️"
@@ -468,22 +474,24 @@
         "title": "Evaluación - Evaluar y cerrar",
         "questions": [
           {
-            "text": "Tu proyecto fue señalizar la sede para la Manada. ¿Cuál señal te diría mejor que funcionó?",
+            "text": "Tu proyecto es señalizar la sede para la Manada. Para saber si funcionó, ¿qué señal eliges y cuándo, según la lección?",
             "options": [
-              "Que el jefe de la Manada te dijo que los letreros le quedaron muy útiles a toda la rama",
-              "Que en el campamento la Manada se ubicó sola con los letreros que pusiste en la sede",
-              "Que pusiste los doce letreros del plan, en las fechas que habías acordado"
+              "Eliges al terminar esta señal: que en el campamento la Manada se ubique sola con los letreros de la sede.",
+              "Eliges antes de empezar esta señal: que en el campamento la Manada se ubique sola con los letreros de la sede.",
+              "Eliges al terminar esta señal: que el jefe de la Manada te diga que los letreros le sirven a toda la rama."
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Escribe ahora una o dos señales que se puedan ver en la rama si tu proyecto sirvió: algo que pasa, no algo que sientes."
           },
           {
-            "text": "Terminaste tu proyecto con la Tropa. ¿Qué es lo más coherente con la lección para cerrarlo?",
+            "text": "Terminaste tu proyecto con la Tropa y preparas la presentación pública con la que cierra el ciclo del Modelo. ¿Qué te pide la lección que hagas en ella?",
             "options": [
-              "Hacer con la Tropa una ronda en la que cada scout cuente qué le gustó más",
-              "Pedirle al jefe de la Tropa que lo evalúe y te mande por escrito qué podrías mejorar",
-              "Contarles a la Tropa y a su jefe por qué lo hiciste así, y oír qué cambiarían"
+              "Compartir el resultado con la Tropa y explicar qué aprendiste tú mientras hacías el proyecto.",
+              "Compartir el resultado con tu Clan y explicar qué aprendiste tú mientras hacías el proyecto.",
+              "Compartir el resultado con la Tropa y explicar por qué se tomaron ciertas decisiones en él."
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "En la presentación pública se comparte el resultado con su destinatario y se explica «por qué se tomaron ciertas decisiones»: «Es un acto de ciudadanía, no un show»."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

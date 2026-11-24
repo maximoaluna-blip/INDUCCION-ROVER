@@ -3,7 +3,7 @@
   "title": "Herramientas para la Familia de Cachorros",
   "subtitle": "Ruta Servir en el Grupo · Nivel 2 · Familia de Cachorros",
   "description": "Para el Rover que ya sirve en la Familia de Cachorros y quiere hacerlo mejor. En unos 40 minutos vas a aprender a elegir y adaptar juegos para 5 y 6 años, a proponer experiencias al aire libre, a escuchar y poner límites sin gritos, y a reconocer señales de alerta. Al final armas y descargas tu propio kit. Basado en la Guía para el Dirigente de Familia de Cachorros (2026).",
-  "contentVersion": "2026-10-02",
+  "contentVersion": "2026-11-23",
   "route": "grupo",
   "level": 2,
   "branch": "familia",
@@ -111,22 +111,24 @@
         "title": "Evaluación - Juegos",
         "questions": [
           {
-            "text": "Propones «Congelados» y a los dos minutos cinco cachorros ya están tocados, sentados a un lado mirando cómo juegan los demás. ¿Qué ajuste va mejor con lo que pide la Guía?",
+            "text": "Propones un juego de la selva y un cachorro muy tímido se queda mirando desde un lado, sin entrar. Quieres darle otro papel en el mismo juego, como sugiere la Guía para el más tímido. ¿Cuál le ofreces?",
             "options": [
-              "Terminar ese juego ya y empezar otro, para que los tocados no esperen más",
-              "Cambiar la regla para que un compañero pueda descongelar al que tocaron",
-              "Pedirles a los tocados que esperen sentados, para que aprendan a perder"
+              "Lo invitas a entrar con otro papel en el mismo juego: narrar en voz alta lo que va pasando",
+              "Lo invitas a entrar con otro papel en el mismo juego: observar y contar al final lo que vio",
+              "Lo invitas a entrar con otro papel en el mismo juego: guiar a un pequeño grupo de compañeros"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "quien no corre rápido puede narrar o observar; quién es más tímido puede guiar un pequeño grupo o encargarse de una tarea específica."
           },
           {
-            "text": "Tu juego nuevo tiene cuatro reglas y es la primera vez que los cachorros lo juegan. ¿Cómo lo presentas?",
+            "text": "Tu juego nuevo tiene cuatro reglas y es la primera vez que los cachorros lo juegan. Al explicarlo, nadie entiende. ¿Qué haces, según la lección?",
             "options": [
-              "Explicar las cuatro reglas antes de empezar, para que nadie se equivoque",
-              "Mostrarlo jugando tú una ronda con la regla más simple, y sumar las otras de a una",
-              "Pedirle a un cachorro que ya lo conoce que se lo explique a los demás"
+              "Juegas tú una ronda con la regla más simple, y sumas las otras de a una",
+              "Repites tú, más despacio, la regla más simple, y sumas las otras de a una",
+              "Explicas de nuevo, más despacio, las cuatro reglas, y luego juegas tú una ronda"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "no lo expliques más largo; muéstralo jugando tú una ronda y suma las reglas de a una"
           }
         ],
         "nextLabel": "Continuar: al aire libre ➡️"
@@ -182,22 +184,24 @@
         "title": "Evaluación - Al aire libre",
         "questions": [
           {
-            "text": "En una caminata corta, la Familia llega a un charco grande y los cachorros se detienen. ¿Qué va mejor con las habilidades que propone la Guía?",
+            "text": "En una salida, el sol está muy fuerte y, con los adultos atentos, los cachorros buscan cómo protegerse: uno propone ir a la sombra de un árbol y otra, ponerse la gorra. ¿Qué habilidad de vida al aire libre de la Guía están practicando?",
             "options": [
-              "Buscar tú el paso más fácil y guiarlos uno por uno, para no perder tiempo",
-              "Preguntarles cómo cruzarlo, para que lo resuelvan con los adultos atentos",
-              "Devolverse por otro camino, para que nadie se moje"
+              "Están practicando la habilidad de autonomía en tareas básicas",
+              "Están practicando la habilidad de resolver problemas por sí solos",
+              "Están practicando la habilidad de orientarse y explorar su entorno"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Resolver problemas por sí solos, como «cómo cruzar un charco, cómo protegerse del sol»"
           },
           {
-            "text": "Llegas al parque antes que la Familia y ves vidrios rotos junto a la zona donde será el juego. ¿Qué es lo más coherente con la gestión del riesgo?",
+            "text": "Ayudas al Viejo Lobo a preparar una salida al parque. Ya evaluaron el lugar antes, identificaron los riesgos físicos y adecuaron la actividad a la edad. Según la lección, ¿qué más pide la Guía para gestionar el riesgo?",
             "options": [
-              "Avisar al Viejo Lobo antes de empezar, para que decidan si hay que mover el juego",
-              "Recoger tú los vidrios antes de que lleguen, y contárselo después al Viejo Lobo",
-              "Proponer cancelar la salida y volver con la Familia a la sede"
+              "Que haya un botiquín revisado durante toda la actividad",
+              "Que haya un plan de evacuación durante toda la actividad",
+              "Que haya supervisión permanente durante toda la actividad"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "identificando riesgos físicos como caídas, objetos cortantes o superficies resbalosas, adecuando la actividad a la edad y con supervisión permanente"
           }
         ],
         "nextLabel": "Continuar: escuchar y poner límites ➡️"
@@ -247,20 +251,22 @@
           {
             "text": "Después de un juego, un cachorro se sienta aparte con los ojos llorosos. Le preguntas qué le pasa y responde: «nada». ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Llevarlo aparte, a la vista de los Viejos Lobos, y preguntarle con cariño hasta que te cuente",
-              "Sentarte a su lado, a la vista de todos, para que sepa que estás ahí",
-              "Invitarlo rápido a otro juego, para que se distraiga y se le pase"
+              "Te sientas cerca, a su altura y a la vista de todos, sin pedirle que te cuente",
+              "Te sientas cerca, a su altura y a la vista de todos, y le pides con calma que te cuente",
+              "Te sientas cerca, a su altura y a la vista de todos, y le haces preguntas de sí o no"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Cuando un cachorro no quiere hablar, no lo presiones: quédate cerca, a su altura y a la vista de todos."
           },
           {
-            "text": "Al final de la reunión, un cachorro se niega a recoger el material que usó. ¿Qué va más con la forma de poner límites que propone la Guía?",
+            "text": "Al final de la reunión, un cachorro se niega a recoger los conos que usó. ¿Qué le dices, según la forma de poner límites de la lección?",
             "options": [
-              "Decirle «mira a tu compañera, ella sí está recogiendo lo suyo»",
-              "Preguntarle «¿recoges primero los conos o las pelotas?»",
-              "Recogerlo tú en silencio y seguir con el cierre de la reunión"
+              "Le dices con calma: «Mira, tu compañera ya recogió lo suyo; tú también puedes»",
+              "Le preguntas con calma: «¿Recoges primero los conos rojos o los azules?»",
+              "Le dices con calma: «Recoge tus conos ahora, por favor, que ya vamos a cerrar»"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "Cuando no quiere hacer algo, dale dos opciones en vez de una orden."
           }
         ],
         "nextLabel": "Continuar: cuidar ➡️"
@@ -319,22 +325,24 @@
         "title": "Evaluación - Cuidar",
         "questions": [
           {
-            "text": "Hace varias semanas un cachorro llega sin haber comido, y casi siempre es el último al que recogen. ¿Qué es lo más coherente con la lección?",
+            "text": "Desde hace varias semanas un cachorro llega sin haber comido y casi siempre es el último al que recogen. No le has visto ninguna marca. ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Hablar tú con su mamá a la salida y después contarle al Viejo Lobo lo que te dijo",
-              "Contárselo al Viejo Lobo de inmediato, sin sacar conclusiones tú solo",
-              "Esperar unas semanas más y, si sigue igual, contárselo al Viejo Lobo"
+              "Se lo cuentas al Viejo Lobo cuando notes otra señal, para no alarmar sin motivo",
+              "Se lo cuentas al Viejo Lobo después de preguntarle con tacto al cachorro qué pasa",
+              "Se lo cuentas al Viejo Lobo de inmediato, aunque no estés seguro de que sea algo"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "Una señal sola no prueba nada, y tampoco tienes que estar seguro para contarla: contarla es justo lo que te toca."
           },
           {
             "text": "En un juego de equilibrio sobre un tronco bajo, un cachorro se tambalea y está a punto de caer. ¿Qué es lo más coherente con la Guía?",
             "options": [
-              "Avisarle «te tomo de la mano» y sujetarlo, para que recupere el equilibrio",
-              "Pedirle con calma «bájate despacito» sin tocarlo, y esperar a que se baje solo",
-              "Cargarlo y bajarlo del tronco, para que no vuelva a subir a ese juego"
+              "Le dices «te voy a tomar de la mano para que no te caigas» y lo sujetas",
+              "Lo sujetas de la mano sin decir nada y, ya a salvo, le explicas por qué",
+              "Le dices «bájate despacito, que no te puedo tocar» y esperas cerca de él"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "si es necesario para prevenir un accidente, la Guía pide que, en lo posible, se le advierta antes al niño, explicándole qué se hará y por qué"
           }
         ],
         "nextLabel": "Continuar: arma tu kit ➡️"
@@ -503,31 +511,34 @@
         "title": "Evaluación - Tu kit",
         "questions": [
           {
-            "text": "El Viejo Lobo te pide proponer algo para que los cachorros aprendan a cuidar el agua. ¿Cuál propuesta va más con todo lo del curso?",
+            "text": "El Viejo Lobo quiere que los cachorros aprendan una norma nueva de la Familia y te pide un juego de tu kit pensado justo para eso. ¿Cuál eliges?",
             "options": [
-              "Un taller corto sobre el ciclo del agua, con dibujos para que lo entiendan",
-              "Un cuento del agua que se juega, donde cada cachorro es gota, nube o planta",
-              "Un cuento del agua que se juega, con diez personajes y las reglas de cada uno"
+              "Un cuento que se juega, para que la norma se aprenda en una aventura",
+              "Una ronda con canción, para que la norma se aprenda en movimiento",
+              "Unos retos con reglas simples, para que la norma se aprenda en movimiento"
             ],
-            "correctIndex": 1
+            "correctIndex": 1,
+            "evidencia": "para moverse juntos y aprender una norma cantando"
           },
           {
-            "text": "A la salida, el papá de un cachorro te pregunta: «¿Mi hijo ya sabe amarrarse los zapatos? Los otros sí». ¿Qué es lo más coherente con la lección?",
+            "text": "A la salida, el papá de un cachorro te pregunta: «¿Cómo se portó hoy? En la casa está muy inquieto». ¿Qué le respondes, según tu lista de cuidado?",
             "options": [
-              "Decirle que todavía no, pero que varios de la Familia tampoco saben",
-              "Darle consejos para practicar en casa, como te los enseñó el Viejo Lobo",
-              "Contarle algo que lo viste intentar hoy, y que el Viejo Lobo le cuenta cómo va"
+              "Le cuentas cómo se portó hoy en el juego, y lo demás se lo cuenta el Viejo Lobo",
+              "Le cuentas lo que su hijo logró hoy en el juego, y lo demás se lo cuenta el Viejo Lobo",
+              "Le cuentas lo que su hijo vivió hoy en el juego, y lo demás se lo cuenta el Viejo Lobo"
             ],
-            "correctIndex": 2
+            "correctIndex": 2,
+            "evidencia": "Si una familia me pregunta, le cuento lo que su hijo vivió, no si «se portó bien»; lo demás, el Viejo Lobo."
           },
           {
-            "text": "Un cachorro se separó de la Familia cinco minutos en el parque y, cuando lo encuentran, llora sin parar. ¿Qué va con los primeros auxilios psicológicos?",
+            "text": "Al cierre de la reunión, un cachorro corre hacia ti con los brazos arriba y te pide un abrazo. ¿Qué haces, según tu lista de cuidado?",
             "options": [
-              "Agacharte a su altura y prometerle que nunca más se va a perder, para que se calme",
-              "Preguntarle por qué se alejó, para que entienda que no debe volver a hacerlo",
-              "Agacharte a su altura y hablarle despacio, para que se calme a su ritmo"
+              "Te agachas a su altura y le das el abrazo, sin alzarlo del piso",
+              "Te agachas a su altura y le das la mano, en lugar del abrazo",
+              "Te agachas a su altura y lo alzas un momento para darle el abrazo"
             ],
-            "correctIndex": 2
+            "correctIndex": 0,
+            "evidencia": "Si me pide un abrazo, me agacho a su altura y no lo cargo."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

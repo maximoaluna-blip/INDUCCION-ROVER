@@ -3,7 +3,7 @@
   "title": "Mensajeros de la Paz: paz y diálogo",
   "subtitle": "Ruta Servir en la comunidad · Nivel 2 · Herramientas",
   "description": "Para el Rover que va a servir en su comunidad con el desafío Constructores de Paz o con el método de Diálogos por la Paz. En unos 40 minutos conoces la ruta del desafío, las actividades del Kit para mayores de 18, cómo facilitar un diálogo sin tomar partido y cómo cuidar a quien recuerda. Al final armas y descargas tu propio kit. Basado en el Kit de Acción Constructores de Paz (ASC, 2021) y el Manual de Implementación Marco de Mundo Mejor (ASC, 2021).",
-  "contentVersion": "2026-10-12",
+  "contentVersion": "2026-11-23",
   "route": "comunidad",
   "level": 2,
   "branch": null,
@@ -112,20 +112,22 @@
           {
             "text": "Una Rover quiere arrancar Constructores de Paz con la junta de su barrio. Un compañero le dice: «Acuerda el viaje con tu adulto acompañante y deja la autoevaluación para el final, cuando ya sepas qué hiciste». ¿Tiene razón?",
             "options": [
-              "Sí: con su adulto acuerda el viaje, y la autoevaluación sirve para medir lo que ya hizo",
-              "A medias: el acuerdo con su adulto va antes, pero la autoevaluación también abre el viaje",
-              "No: si la junta ya pidió ayuda, la autoevaluación sobra; basta con acordarlo con su adulto"
+              "Solo en parte: el viaje se acuerda antes con su adulto, y la autoevaluación también lo abre",
+              "Solo en parte: el viaje se acuerda antes con su adulto, y la autoevaluación cierra cada etapa",
+              "Solo en parte: el viaje se acuerda antes con la junta, y la autoevaluación cierra cada etapa"
             ],
-            "correctIndex": 1
+            "correctIndex": 0,
+            "evidencia": "Empieza y termina con la autoevaluación. La de mayores de 18 tiene dos áreas"
           },
           {
-            "text": "Un Rover ya escogió con su adulto acompañante tres actividades del Kit, pero a mitad de camino ve que una no le sirve al grupo de la junta. ¿Qué es lo más coherente con la lección?",
+            "text": "Un Rover acordó con su adulto acompañante tres actividades del Kit, pero a mitad de camino ve que una no le sirve al grupo de la junta. ¿Qué dice la lección?",
             "options": [
-              "Cambiarla por otra que sí le sirva, de acuerdo con su adulto, y seguir el viaje",
-              "Seguir con las tres que acordó con su adulto: cambiarlas a mitad rompe el viaje",
-              "Quedarse con dos: el Kit pide tres, pero sus actividades son opcionales y adaptables"
+              "Puede cambiarla por otra, de acuerdo con su adulto, si se enmarca en el área de comunidad del Kit",
+              "Puede cambiarla por otra, de acuerdo con la junta, si se enmarca en el área de comunidad del Kit",
+              "Puede cambiarla por otra, de acuerdo con su adulto, si se enmarca en las competencias del Kit"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Desde los 11 años el Kit pide tres actividades de su ruta (p. 9), y son opcionales y adaptables si se enmarcan en sus competencias (p. 19)."
           }
         ],
         "nextLabel": "Continuar: las actividades ➡️"
@@ -207,22 +209,24 @@
         "title": "Evaluación - Actividades",
         "questions": [
           {
-            "text": "En las reuniones del salón comunal siempre pasa lo mismo: unos se van y otros gritan. La junta quiere que cada vecino se vea en eso y pruebe otra forma de discutir. ¿Qué actividad del Kit te sirve más para empezar?",
+            "text": "Las reuniones del salón comunal terminan siempre igual: unos se retiran callados y otros alzan la voz, y los de arriba culpan a los de abajo. Para prevenir que sigan terminando mal, la junta quiere que cada vecino descubra cómo responde él ante un desacuerdo y qué otras salidas tendría. ¿Con qué actividad del Kit empiezas?",
             "options": [
-              "Punto en el conflicto",
-              "¿Qué lugar ocupan las emociones?",
-              "Reconociendo"
+              "Hacer con los vecinos la actividad Creando un mapa",
+              "Hacer con los vecinos la actividad Punto en el conflicto",
+              "Hacer con los vecinos la actividad Reconociendo"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Un test sin carácter científico sobre cómo reacciona cada uno ante un conflicto, y qué otras opciones tiene."
           },
           {
-            "text": "Un Rover va a hacer La Declaración con los vecinos de la junta, y las situaciones del Kit le suenan lejanas al barrio. ¿Qué es lo más coherente con la lección?",
+            "text": "Un Rover va a hacer La Declaración con los vecinos de la junta, y las situaciones que trae el Kit le suenan lejanas al barrio. ¿Cómo la adapta sin cambiarle el propósito?",
             "options": [
-              "Situaciones parecidas a las del barrio, sin señalar a nadie, sobre el artículo 2",
-              "Cambiar el artículo 2 por uno que hable de lo que más le duele al barrio",
-              "Dejar que los vecinos escojan qué artículo trabajar, sin imponerles el del Kit"
+              "Mantiene el artículo 1 de la Declaración Universal y cambia las situaciones por unas del barrio",
+              "Mantiene las situaciones que trae el Kit y cambia el artículo 2 por uno más cercano al barrio",
+              "Mantiene el artículo 2 de la Declaración Universal y cambia las situaciones por unas del barrio"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Con el artículo 2 de la Declaración Universal de Derechos Humanos, el grupo decide si unas situaciones lo vulneran o no, y por qué."
           }
         ],
         "nextLabel": "Continuar: facilitar el diálogo ➡️"
@@ -299,20 +303,22 @@
           {
             "text": "En la reunión del salón comunal, un vecino de la parte baja le dice al Rover que modera: «Usted que es neutral, díganos quién tiene la razón». ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Darle su opinión al grupo con cuidado: si se la preguntaron, su deber es ser sincero",
-              "Devolver la pregunta al grupo, para que cada parte diga qué necesita y por qué",
-              "Reconocer que las dos partes tienen algo de razón y proponerles un punto medio"
+              "No darla, y preguntarle a cada parte qué necesita y cuánto está dispuesta a ceder para un acuerdo",
+              "No darla, y preguntarle a cada parte qué necesita y qué norma de la junta respalda lo que pide",
+              "No darla, y preguntarle a cada parte qué necesita y de qué experiencias le viene lo que piensa"
             ],
-            "correctIndex": 1
+            "correctIndex": 2,
+            "evidencia": "De dónde vienen tus pensamientos y emociones, tus experiencias y tus sesgos; y las experiencias, necesidades y perspectivas de los otros."
           },
           {
             "text": "Al final de la reunión, las dos partes coinciden en que el salón debe abrir los sábados para los niños. Quedan diez minutos. ¿Qué hace el Rover que modera?",
             "options": [
-              "Ayudarles a escribir ese punto en común y a acordar cómo lo van a cumplir",
-              "Cerrar sin acordar nada: quien modera no propone",
-              "Pedir que cada parte repita lo que oyó de la otra, y cerrar ahí la reunión"
+              "Ayudarles a escribir ese punto en común y a planear quién de cada parte lo hace cumplir",
+              "Ayudarles a escribir ese punto en común y a planear cómo llevar el diálogo a los demás vecinos",
+              "Ayudarles a escribir ese punto en común y a fijar ya la fecha de la próxima reunión entre ellos"
             ],
-            "correctIndex": 0
+            "correctIndex": 1,
+            "evidencia": "Poner la relación primero, construir a partir de intereses comunes y planear cómo llevar el diálogo a los demás en la comunidad."
           }
         ],
         "nextLabel": "Continuar: cuidar a quien recuerda ➡️"
@@ -369,20 +375,22 @@
           {
             "text": "En la actividad de memoria con la junta, una vecina empieza a contar lo que vivió su familia en esos años y se le quiebra la voz. ¿Qué es lo más coherente con la lección?",
             "options": [
-              "Agradecerle y ofrecerle un momento aparte, con un adulto de la organización",
-              "Llevarla aparte con un adulto de la organización, para que termine de contar",
-              "Seguir con la actividad como si nada: así no la expone más frente a todos"
+              "Agradecerle y ofrecerle un momento aparte con un adulto de la organización, para que explique si así lo quiere",
+              "Agradecerle y ofrecerle un momento aparte con un adulto de la organización, para que termine su relato con calma",
+              "Agradecerle y ofrecerle un momento aparte con un adulto de la organización, para que descanse sin explicar nada"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Si alguien se conmueve, no le pidas que explique. Agradécele y ofrécele un momento aparte, nunca a solas: con un adulto de la organización presente"
           },
           {
-            "text": "Para no revictimizar a nadie, un Rover decide quitar de su taller con la junta todo lo que tenga que ver con la memoria del barrio. ¿Qué es lo más coherente con la lección?",
+            "text": "Para no revictimizar a nadie, un Rover piensa quitar de su taller con la junta todo lo que tenga que ver con la memoria del barrio. Su adulto acompañante le pide mantenerla. ¿Cómo la trabaja según la lección?",
             "options": [
-              "Quitarla toda: sin memoria no hay riesgo de hacer daño a nadie del barrio",
-              "Dejarla, pero contarla él con noticias de prensa, sin que hable nadie del barrio",
-              "Mantenerla, empezando por lo que el barrio construyó y sin obligar a contar"
+              "Abriendo con un minuto de silencio por quienes el barrio perdió, con la organización de acuerdo desde antes",
+              "Abriendo con lo que el barrio construyó en esos años, con la organización de acuerdo desde antes",
+              "Abriendo con el testimonio de quien quiera contar lo que vivió, con su adulto acompañante de acuerdo"
             ],
-            "correctIndex": 2
+            "correctIndex": 1,
+            "evidencia": "Empieza y cierra la actividad con lo que la comunidad construyó, no con el dolor."
           }
         ],
         "nextLabel": "Continuar: arma tu kit ➡️"
@@ -546,22 +554,24 @@
         "title": "Evaluación - Tu kit",
         "questions": [
           {
-            "text": "En su kit, un Rover marca Punto en el conflicto y escribe: «Vecinos de la junta · cambio las situaciones del test por unas del salón comunal · cierro con: ¿quién tuvo la razón?». ¿Qué le corregirías?",
+            "text": "En su kit, un Rover marca ¿Qué lugar ocupan las emociones? y escribe: «Vecinos de la junta · uso una discusión del salón comunal · cierro con: ¿quién tuvo la culpa?». ¿Qué pregunta de cierre va con esa actividad?",
             "options": [
-              "La pregunta de cierre: pide un veredicto en vez de abrir otras salidas",
-              "Las situaciones del test: cambiarlas le quita al Kit lo que lo hace confiable",
-              "Nada: la pregunta y lo que escribe en su kit son suyos, no hay una forma mejor"
+              "Cerrar con: ¿qué hizo crecer la discusión y cómo lo podemos decir en voz alta?",
+              "Cerrar con: ¿cómo reaccionó cada uno y qué otra salida tenía a la mano?",
+              "Cerrar con: ¿a qué grupos pertenece cada uno y qué derechos les faltan?"
             ],
-            "correctIndex": 0
+            "correctIndex": 0,
+            "evidencia": "las emociones que empeoran un conflicto y cómo hacerlas explícitas"
           },
           {
             "text": "Un Rover arma las frases de su kit. Para cuando un vecino diga «con los de la parte baja no se puede hablar, nunca cumplen», ¿cuál va más con el curso?",
             "options": [
-              "«¿Qué tendría que pasar para que usted les crea? Digámoselo a ellos»",
-              "«¿Usted no cree que está siendo injusto con los de la parte baja?»",
-              "«Eso es un estereotipo, y con estereotipos aquí no vamos a llegar a nada»"
+              "«¿No sería mejor que hoy ellos digan primero qué van a cumplir con el salón?»",
+              "«¿Por qué no les da otra oportunidad? Así es como se vuelve a creer»",
+              "«¿Qué le haría falta ver de ellos para volver a creer en lo que dicen?»"
             ],
-            "correctIndex": 0
+            "correctIndex": 2,
+            "evidencia": "Pregunto, no sentencio: preguntas abiertas en lugar de posiciones o consejos."
           }
         ],
         "nextLabel": "Obtener Certificado 🏆"

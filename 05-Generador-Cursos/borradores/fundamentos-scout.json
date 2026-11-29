@@ -3,7 +3,7 @@
   "title": "Fundamentos del Movimiento Scout",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1",
   "description": "Curso completo sobre los fundamentos esenciales del Movimiento Scout: historia, misión, método scout y su impacto global. Base de la ruta para servir en el Grupo, apoyando a las otras ramas.",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-11-25",
   "route": "grupo",
   "level": 1,
   "branch": null,
@@ -50,7 +50,7 @@
       "sections": [
         {
           "type": "mission-box",
-          "text": "<h3>🌟 MISIÓN DEL MOVIMIENTO SCOUT</h3><blockquote style=\"font-size: 1.1rem; font-style: italic; text-align: center; margin: 20px 0; color: #1a4b6b;\">\"Contribuir a la educación de los jóvenes, mediante un sistema de valores basado en la Promesa y la Ley Scout, para ayudar a construir un mundo mejor donde las personas se sientan realizadas como individuos y asumen un papel constructivo en la sociedad.\"</blockquote>"
+          "text": "<h3>🌟 MISIÓN DEL MOVIMIENTO SCOUT</h3><blockquote style=\"font-size: 1.1rem; font-style: italic; text-align: center; margin: 20px 0; color: #1a4b6b;\">\"Contribuir a la educación de los jóvenes, mediante un sistema de valores basado en la Promesa y la Ley Scout, para ayudar a construir un mundo mejor donde las personas se sientan realizadas como individuos y jueguen un papel constructivo en la sociedad.\"</blockquote>"
         },
         {
           "type": "heading",
@@ -64,7 +64,7 @@
         {
           "type": "heading",
           "level": 3,
-          "text": "🎯 Nuestro Propósito Fundamental"
+          "text": "🎯 Lo que busca el escultismo"
         },
         {
           "type": "list",
@@ -72,7 +72,7 @@
           "items": [
             "<strong>Desarrollo del carácter:</strong> Formar personas íntegras con valores sólidos",
             "<strong>Entrenamiento para la ciudadanía:</strong> Preparar ciudadanos activos y responsables",
-            "<strong>Desarrollo físico y mental:</strong> Promover la salud integral",
+            "<strong>Desarrollo físico, mental y espiritual:</strong> Crecer como persona completa",
             "<strong>Servicio a los demás:</strong> Fomentar el compromiso social"
           ]
         },
@@ -83,7 +83,7 @@
         },
         {
           "type": "info-box",
-          "text": "<em>\"Prometo por mi honor hacer todo cuanto de mí dependa para cumplir mis deberes para con Dios y la Patria, ayudar al prójimo en toda circunstancia y cumplir fielmente la Ley Scout.\"</em>"
+          "text": "<em>\"Por mi honor y con la gracia de Dios, prometo hacer todo cuanto de mí dependa para cumplir mis deberes para con Dios y la Patria, ayudar a mi prójimo en toda circunstancia y cumplir fielmente la Ley Scout.\"</em>"
         },
         {
           "type": "heading",
@@ -96,14 +96,14 @@
           "items": [
             "El Scout cifra su honor en ser digno de confianza",
             "El Scout es leal",
-            "El Scout es útil y ayuda a los demás",
-            "El Scout es amigo de todos y hermano de cualquier Scout",
-            "El Scout es cortés",
-            "El Scout ama la naturaleza y protege a los animales y plantas",
-            "El Scout obedece sin replicar y hace las cosas en orden y completas",
+            "El Scout es útil, solidario y ayuda a los demás sin pensar en recompensa",
+            "El Scout es amigo de todos y hermano de cualquier otro Scout sin distinción de credo, etnia, nacionalidad o clase social",
+            "El Scout es cortés y respeta las convicciones de los demás",
+            "El Scout ve en la naturaleza la obra de Dios y procura su conservación y su progreso",
+            "El Scout es obediente, responsable y ordenado",
             "El Scout sonríe y canta en sus dificultades",
             "El Scout es económico, trabajador y cuidadoso del bien ajeno",
-            "El Scout es limpio y sano en pensamientos, palabras y obras"
+            "El Scout es limpio y sano, puro en pensamiento, palabras y acciones"
           ]
         }
       ],
@@ -124,11 +124,11 @@
             "evidencia": "Contribuir a la educación de los jóvenes, mediante un sistema de valores basado en la Promesa y la Ley Scout, para ayudar a construir un mundo mejor"
           },
           {
-            "text": "El Rover ayuda a planear un ciclo en la Tropa con una actividad por cada propósito fundamental que nombra la lección. ¿Qué lista usa?",
+            "text": "El Rover ayuda a planear un ciclo en la Tropa con una actividad por cada cosa que, según la lección, busca el escultismo. ¿Qué lista usa?",
             "options": [
-              "Desarrollo del carácter, entrenamiento para la ciudadanía, desarrollo físico y mental, y servicio a los demás",
-              "Desarrollo del carácter, aprender haciendo, desarrollo físico y mental, y servicio a los demás",
-              "Desarrollo del carácter, aprender haciendo, contacto con la naturaleza, y servicio a los demás"
+              "Desarrollo del carácter, entrenamiento para la ciudadanía, desarrollo físico, mental y espiritual, y servicio a los demás",
+              "Desarrollo del carácter, trabajo en equipo por patrullas, desarrollo físico, mental y espiritual, y servicio a los demás",
+              "Desarrollo del carácter, aprender haciendo, contacto con la naturaleza y la vida al aire libre, y servicio a los demás"
             ],
             "correctIndex": 0,
             "evidencia": "Entrenamiento para la ciudadanía: Preparar ciudadanos activos y responsables"
@@ -190,7 +190,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>💭 Dato Curioso:</strong> Los jóvenes de Mafeking usaban bicicletas para entregar mensajes, convirtiéndose en los primeros \"scouts\" no oficiales. Su lema era \"¡Siempre Listos!\" - que permanece hasta hoy."
+          "text": "<strong>💭 Dato Curioso:</strong> Los jóvenes de Mafeking usaban bicicletas para entregar mensajes, convirtiéndose en los primeros \"scouts\" no oficiales."
         }
       ],
       "reflection": {
@@ -333,7 +333,7 @@
             { "title": "1909: Las Niñas También Quieren", "description": "En el Rally de Crystal Palace aparecen niñas uniformadas que se autodenominan \"Scouts\". Baden-Powell crea las Guías Scouts con su hermana Agnes." },
             { "title": "1910: Cruce del Atlántico", "description": "El escultismo llega a América, Asia y África. Chile es el primer país hispanohablante en adoptar el movimiento." },
             { "title": "1920: Primer Jamboree Mundial", "description": "8,000 scouts de 34 países se reúnen en Londres. Baden-Powell es proclamado \"Jefe Scout Mundial\"." },
-            { "title": "1922: Más de 1 Millón de Scouts", "description": "El movimiento alcanza 32 países. Se crea la Conferencia Scout Mundial." }
+            { "title": "1922: Más de 1 Millón de Scouts", "description": "El escultismo ya reúne a más de un millón de scouts en el mundo." }
           ]
         },
         {
@@ -345,10 +345,9 @@
           "type": "list",
           "ordered": false,
           "items": [
-            "<strong>1913:</strong> Primeros grupos scout en Bogotá",
-            "<strong>1917:</strong> Fundación oficial de los Boy Scouts de Colombia",
-            "<strong>1936:</strong> Colombia es miembro fundador de la Oficina Scout Interamericana",
-            "<strong>Actualidad:</strong> Más de 15,000 scouts activos en todo el país"
+            "<strong>1912:</strong> Nace el movimiento scout en Bogotá",
+            "<strong>1931:</strong> El 22 de junio se funda en Bogotá la Asociación Scouts de Colombia, que entonces se llamaba Exploradores Colombianos y Boy Scouts de Colombia",
+            "<strong>1933:</strong> La reconoce la Oficina Internacional de los Boy Scouts, hoy la Organización Mundial del Movimiento Scout (OMMS)"
           ]
         },
         {
@@ -358,7 +357,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>Datos Actuales:</strong><br>• Presente en 172 países y territorios<br>• Más de 50 millones de scouts en el mundo<br>• Más de 500 millones de personas han sido scouts<br>• Es el movimiento educativo juvenil más grande del planeta"
+          "text": "<strong>Datos Actuales:</strong><br>• 176 organizaciones scouts nacionales en el mundo<br>• Más de 50 millones de scouts en el mundo<br>• Más de 500 millones de personas han sido scouts<br>• Es el movimiento educativo juvenil más grande del planeta"
         },
         {
           "type": "heading",
@@ -420,14 +419,14 @@
         {
           "type": "method-grid",
           "items": [
-            { "title": "1. 🤝 Adhesión a la Promesa y la Ley", "description": "Compromiso personal y voluntario con un código de valores positivos expresados en la Promesa y la Ley Scout.", "color": "#e8f5e9", "borderColor": "#4CAF50" },
+            { "title": "1. 🤝 Promesa y Ley Scout", "description": "Compromiso personal y voluntario con un código de valores positivos expresados en la Promesa y la Ley Scout.", "color": "#e8f5e9", "borderColor": "#4CAF50" },
             { "title": "2. 🎯 Aprender Haciendo", "description": "Educación activa donde se aprende a través de la experiencia práctica, la observación y la experimentación.", "color": "#e3f2fd", "borderColor": "#2196F3" },
             { "title": "3. 📈 Progresión Personal", "description": "Cada joven progresa a su propio ritmo, con objetivos personalizados y reconocimiento de logros individuales.", "color": "#f3e5f5", "borderColor": "#9C27B0" },
             { "title": "4. 👥 Sistema de Equipos", "description": "Pequeños grupos (patrullas/seisenas) donde se desarrolla el liderazgo, la responsabilidad y las habilidades sociales.", "color": "#fce4ec", "borderColor": "#E91E63" },
             { "title": "5. 🎭 Marco Simbólico", "description": "Uso de símbolos, ceremonias y tradiciones que dan identidad y refuerzan los valores del movimiento.", "color": "#fff3e0", "borderColor": "#FF9800" },
             { "title": "6. 🌲 Naturaleza", "description": "Contacto directo con el ambiente natural como espacio privilegiado de educación y desarrollo personal.", "color": "#e0f2f1", "borderColor": "#009688" },
             { "title": "7. 🤝 Apoyo del Adulto", "description": "Acompañamiento de adultos preparados que facilitan y apoyan el proceso educativo sin imponer ni substituir.", "color": "#fff8e1", "borderColor": "#FFC107" },
-            { "title": "8. 🌍 Involucramiento Comunitario", "description": "Participación activa de los jóvenes en su comunidad, desarrollando conciencia social y compromiso ciudadano.", "color": "#ffebee", "borderColor": "#F44336" }
+            { "title": "8. 🌍 Participación Comunitaria", "description": "Participación activa de los jóvenes en su comunidad, desarrollando conciencia social y compromiso ciudadano.", "color": "#ffebee", "borderColor": "#F44336" }
           ]
         },
         {
@@ -527,7 +526,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>Datos Impresionantes:</strong><br>• 500+ millones de personas han sido scouts<br>• 50+ millones de scouts activos actualmente<br>• 172 países con presencia scout<br>• 28% de los Premios Nobel han sido scouts<br>• 70% de astronautas han sido scouts<br>• 85% de estudiantes scouts completan estudios superiores"
+          "text": "<strong>Datos Impresionantes:</strong><br>• 500+ millones de personas han sido scouts<br>• 50+ millones de scouts activos actualmente<br>• 176 organizaciones scouts nacionales"
         },
         {
           "type": "heading",

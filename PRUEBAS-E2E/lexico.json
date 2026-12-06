@@ -24,6 +24,11 @@
       "patron": "18\\s*(-|–|a)\\s*22\\s*a",
       "porQue": "La Rama Rover es de 18 a 20 anos.",
       "enSuLugar": "18 a 20 anos"
+    },
+    {
+      "patron": "formaci[oó]n como dirigentes?",
+      "porQue": "El servicio es parte de la progresion del Rover (PARCE), no formacion de dirigente. Caracteristicas Educativas decia que el Clan era 'formacion como dirigentes' (re-auditoria del 06-12-2026; Modelo 2026 p. 21, Guia de Clan p. 10).",
+      "enSuLugar": "experiencias de liderazgo e incidencia / servicio"
     }
   ]
 }

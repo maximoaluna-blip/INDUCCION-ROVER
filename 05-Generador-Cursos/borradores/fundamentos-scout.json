@@ -2,14 +2,16 @@
   "courseId": "fundamentos-scout",
   "title": "Fundamentos del Movimiento Scout",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1",
-  "description": "Curso completo sobre los fundamentos esenciales del Movimiento Scout: historia, misión, método scout y su impacto global. Base de la ruta para servir en el Grupo, apoyando a las otras ramas.",
-  "contentVersion": "2026-11-25",
+  "description": "En unos 30 minutos vas a recorrer de dónde viene el Movimiento Scout (Mafeking, Brownsea, su expansión), qué busca y cómo funciona su Método, para mirar con ojos de servicio lo que ya viviste como scout. Es la base de la ruta Servir en el Grupo.",
+  "contentVersion": "2026-12-06",
   "route": "grupo",
   "level": 1,
   "branch": null,
-  "registration": { "motivationLabel": "¿Por qué quieres servir en otra rama de tu Grupo?" },
+  "registration": {
+    "motivationLabel": "¿Por qué quieres servir en otra rama de tu Grupo?"
+  },
   "icon": "🏕️",
-  "duration": "2 horas",
+  "duration": "30 minutos",
   "totalContentModules": 6,
   "modules": [
     {
@@ -20,25 +22,21 @@
       "isIntro": true,
       "sections": [
         {
-          "type": "info-box",
-          "text": "<strong>¡Siempre Listo/a para Servir!</strong><br>Estás a punto de embarcarte en un viaje educativo que te preparará para transmitir el legado scout a las nuevas generaciones."
+          "type": "paragraph",
+          "text": "Seguro te sabes la historia: Mafeking, Brownsea, la pañoleta. Pero el primer sábado que sirvas en otra rama, un niño te va a preguntar \"¿y esto para qué?\", y vas a notar que una cosa es haberlo vivido y otra es saber por qué funciona. Este curso es para eso: mirar lo que ya conoces con ojos de quien va a servir."
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "🎯 Objetivos del Curso"
-        },
-        {
-          "type": "list",
-          "ordered": false,
+          "type": "course-objectives",
           "items": [
-            "<strong>Conocer la misión y propósito</strong> del movimiento scout mundial",
-            "<strong>Comprender los orígenes históricos</strong> del movimiento scout",
-            "<strong>Dominar las características esenciales</strong> del escultismo",
-            "<strong>Entender los 8 elementos</strong> del método scout correctamente",
-            "<strong>Fortalecer conceptos educativos</strong> scouts aplicables a niños y niñas",
-            "<strong>Prepararte para servir en tu Grupo</strong>, apoyando a las otras ramas"
+            "<strong>Explicar</strong> a un niño o a una familia para qué existe el Movimiento Scout, con su misión.",
+            "<strong>Relacionar</strong> lo que pasó en Mafeking y en Brownsea con cómo funciona hoy una patrulla o una seisena.",
+            "<strong>Distinguir</strong> lo que busca el escultismo (sus propósitos) de cómo lo logra (los elementos del Método).",
+            "<strong>Reconocer</strong> en una actividad real qué elementos del Método se notan, sabiendo que se equilibran a lo largo del tiempo."
           ]
+        },
+        {
+          "type": "info-box",
+          "text": "<strong>Cómo avanzas</strong><br>Cada lección cierra con una reflexión, que leen tú y el equipo de formación, y con dos preguntas. Para seguir hay que acertar las dos; si fallas una, el curso te dice cuál revisar y puedes intentarlo las veces que quieras."
         }
       ]
     },
@@ -59,7 +57,7 @@
         },
         {
           "type": "paragraph",
-          "text": "A través de un sistema de valores basado en la <strong>Promesa y la Ley Scout</strong>, que ayuda a los jóvenes a construir un proyecto de vida basado en el servicio a los demás."
+          "text": "Según el Estatuto de la Asociación (Art. 6), la misión se cumple de tres formas: los jóvenes participan en un proceso de <strong>educación no formal</strong> durante sus años de formación; un método específico convierte a <strong>cada joven en el principal agente de su propio desarrollo</strong>, para que llegue a ser una persona autónoma, solidaria, responsable y comprometida; y se les ayuda a establecer un sistema de valores para su vida, que se expresa en la <strong>Promesa y la Ley Scout</strong>."
         },
         {
           "type": "heading",
@@ -108,29 +106,29 @@
         }
       ],
       "reflection": {
-        "prompt": "¿Cómo aplicarías estos valores al trabajar con los niños, niñas y jóvenes de la rama donde vas a servir?"
+        "prompt": "Elige un artículo de la Ley y piensa en un momento de una reunión de la rama donde vas a servir en que se pueda vivir sin decirlo en voz alta: un juego, la fila para comer, la limpieza. Escribe, tal cual, qué pasaría en ese momento y qué harías tú para que se note."
       },
       "quiz": {
         "title": "Evaluación - Misión y Propósito",
         "questions": [
           {
-            "text": "En la reunión de padres de la Manada, una mamá le pregunta al Rover para qué existe el Movimiento Scout. Él responde con la misión que trae la lección: «Contribuir a la educación de los jóvenes, mediante un sistema de…». ¿Cómo termina la frase?",
+            "text": "En la reunión de padres de la Manada, una mamá le pregunta al Rover qué busca el Movimiento Scout con su método. Él le responde con lo que trae la lección. ¿Qué le dice?",
             "options": [
-              "valores del Método Scout, para ayudar a construir un mundo mejor",
-              "valores del Método Scout, para formar a los líderes que pide el país",
-              "valores de la Promesa y la Ley, para ayudar a construir un mundo mejor"
+              "Que cada joven sea el principal agente de su propio desarrollo, para llegar a ser una persona autónoma, creativa, responsable y comprometida",
+              "Que cada joven sea el principal agente de su propio desarrollo, para llegar a ser una persona autónoma, creativa, responsable y emprendedora",
+              "Que cada joven sea el principal agente de su propio desarrollo, para llegar a ser una persona autónoma, solidaria, responsable y comprometida"
             ],
             "correctIndex": 2,
-            "evidencia": "Contribuir a la educación de los jóvenes, mediante un sistema de valores basado en la Promesa y la Ley Scout, para ayudar a construir un mundo mejor"
+            "evidencia": "un método específico convierte a cada joven en el principal agente de su propio desarrollo, para que llegue a ser una persona autónoma, solidaria, responsable y comprometida"
           },
           {
-            "text": "El Rover ayuda a planear un ciclo en la Tropa con una actividad por cada cosa que, según la lección, busca el escultismo. ¿Qué lista usa?",
+            "text": "El Rover apoya al dirigente de la Tropa a revisar si las actividades del ciclo cubren lo que, según la lección, busca el escultismo. Ya encontraron actividades para el desarrollo del carácter, para el desarrollo físico, mental y espiritual y para el servicio a los demás. ¿Para cuál les falta encontrar una?",
             "options": [
-              "Desarrollo del carácter, entrenamiento para la ciudadanía, desarrollo físico, mental y espiritual, y servicio a los demás",
-              "Desarrollo del carácter, trabajo en equipo por patrullas, desarrollo físico, mental y espiritual, y servicio a los demás",
-              "Desarrollo del carácter, aprender haciendo, contacto con la naturaleza y la vida al aire libre, y servicio a los demás"
+              "Para la formación del liderazgo juvenil",
+              "Para el contacto con la naturaleza",
+              "Para el entrenamiento para la ciudadanía"
             ],
-            "correctIndex": 0,
+            "correctIndex": 2,
             "evidencia": "Entrenamiento para la ciudadanía: Preparar ciudadanos activos y responsables"
           }
         ],
@@ -191,33 +189,37 @@
         {
           "type": "info-box",
           "text": "<strong>💭 Dato Curioso:</strong> Los jóvenes de Mafeking usaban bicicletas para entregar mensajes, convirtiéndose en los primeros \"scouts\" no oficiales."
+        },
+        {
+          "type": "info-box",
+          "text": "<strong>Para tu servicio:</strong><br>Si pasaste por la Tropa, ya lo viviste: la vez que tu patrulla tuvo a cargo algo de verdad. Cuando sirvas, tu tarea es no quitarles eso."
         }
       ],
       "reflection": {
-        "prompt": "¿Qué lecciones de Mafeking aplicarías al trabajar con niños y jóvenes? ¿Cómo les darías responsabilidades apropiadas?"
+        "prompt": "Piensa en una tarea de una reunión típica de la rama donde vas a servir que hoy hace un adulto y que los niños, niñas o jóvenes podrían hacer, por ejemplo repartir materiales o avisar el cambio de juego. Escribe cuál es y qué le propondrías al dirigente de la rama para entregársela."
       },
       "quiz": {
         "title": "Evaluación - Mafeking",
         "questions": [
           {
-            "text": "Un Rover que sirve en la Tropa quiere aplicar lo que Baden-Powell descubrió en Mafeking sobre los jóvenes. Según la lección, ¿qué les da?",
+            "text": "En Mafeking, Baden-Powell vio que los jóvenes, con responsabilidad y confianza, rinden más de lo que los adultos imaginan. Un Rover que sirve en la Tropa ya cuida dos de las condiciones que la lección saca de esa experiencia: tareas reales y grupos pequeños. ¿Cuál de estas es otra de esas condiciones?",
             "options": [
-              "Les da disciplina y confianza, y así rinden más de lo que los adultos imaginan",
-              "Les da responsabilidad y confianza, y así rinden más de lo que los adultos imaginan",
-              "Les da disciplina y supervisión cercana, y así rinden más de lo que los adultos imaginan"
+              "Que servir a los demás les deje satisfacción",
+              "Que el juego les despierte ganas de aprender",
+              "Que ver reconocido su logro les dé orgullo"
             ],
-            "correctIndex": 1,
-            "evidencia": "Baden-Powell descubrió que los jóvenes, cuando se les da responsabilidad y confianza, son capaces de mucho más de lo que los adultos imaginan."
+            "correctIndex": 0,
+            "evidencia": "El servicio a otros les genera satisfacción"
           },
           {
-            "text": "Para una velada de la Tropa, un Rover prepara una dramatización de Mafeking. Según la lección, ¿cómo presenta a los jóvenes de la ciudad?",
+            "text": "El dirigente de la Manada le pide al Rover ideas para la próxima reunión, a partir de lo que Mafeking le mostró a Baden-Powell. El Rover parte de darle a cada seisena una tarea real. ¿Qué otra condición de las que trae la lección le suma?",
             "options": [
-              "Como la Brigada Juvenil de Mafeking: mensajeros, primeros auxilios, centinelas y cocineros",
-              "Como la Brigada Juvenil de Mafeking: mensajeros, primeros auxilios, centinelas y rastreadores",
-              "Como el Cuerpo de Cadetes de Mafeking: mensajeros, primeros auxilios, centinelas y cocineros"
+              "Que cada seisena reciba una tarea real de la reunión y la haga con un adulto que le corrija cada paso",
+              "Que cada seisena reciba una tarea real de la reunión y sepa con claridad para qué sirve",
+              "Que cada seisena reciba una tarea real de la reunión y la cambie por otra cada semana"
             ],
-            "correctIndex": 2,
-            "evidencia": "Organizó a los jóvenes de la ciudad en el \"Cuerpo de Cadetes de Mafeking\". Les asignó tareas importantes: mensajeros, primeros auxilios, centinelas, cocineros."
+            "correctIndex": 1,
+            "evidencia": "Tienen un propósito claro"
           }
         ],
         "nextLabel": "Continuar a Brownsea 🏝️"
@@ -250,14 +252,38 @@
         {
           "type": "timeline",
           "items": [
-            { "title": "Día 1: Preliminares", "description": "Organización en patrullas, establecimiento del campamento, primeras instrucciones sobre vida al aire libre." },
-            { "title": "Día 2: Campaña", "description": "Técnicas de observación, seguimiento de pistas, deducciones al estilo Sherlock Holmes." },
-            { "title": "Día 3: Observación", "description": "Estudio de la naturaleza, reconocimiento de plantas y animales, juegos de Kim." },
-            { "title": "Día 4: Artes del Bosque", "description": "Pionerismo, nudos, construcción de refugios, cocina al aire libre." },
-            { "title": "Día 5: Caballerosidad", "description": "Código de honor, servicio a otros, primeros auxilios, salvamento." },
-            { "title": "Día 6: Salvamento", "description": "Técnicas de rescate, trabajo en equipo, simulacros de emergencia." },
-            { "title": "Día 7: Patriotismo", "description": "Historia, deberes ciudadanos, respeto a los símbolos patrios." },
-            { "title": "Día 8: Juegos", "description": "Competencias entre patrullas, fogata final, representaciones." }
+            {
+              "title": "Día 1: Preliminares",
+              "description": "Organización en patrullas, establecimiento del campamento, primeras instrucciones sobre vida al aire libre."
+            },
+            {
+              "title": "Día 2: Campaña",
+              "description": "Técnicas de observación, seguimiento de pistas, deducciones al estilo Sherlock Holmes."
+            },
+            {
+              "title": "Día 3: Observación",
+              "description": "Estudio de la naturaleza, reconocimiento de plantas y animales, juegos de Kim."
+            },
+            {
+              "title": "Día 4: Artes del Bosque",
+              "description": "Pionerismo, nudos, construcción de refugios, cocina al aire libre."
+            },
+            {
+              "title": "Día 5: Caballerosidad",
+              "description": "Código de honor, servicio a otros, primeros auxilios, salvamento."
+            },
+            {
+              "title": "Día 6: Salvamento",
+              "description": "Técnicas de rescate, trabajo en equipo, simulacros de emergencia."
+            },
+            {
+              "title": "Día 7: Patriotismo",
+              "description": "Historia, deberes ciudadanos, respeto a los símbolos patrios."
+            },
+            {
+              "title": "Día 8: Juegos",
+              "description": "Competencias entre patrullas, fogata final, representaciones."
+            }
           ]
         },
         {
@@ -279,32 +305,36 @@
         {
           "type": "info-box",
           "text": "<strong>✨ Resultado:</strong> El campamento fue un éxito rotundo. Los jóvenes regresaron entusiasmados, y la noticia se esparció rápidamente. En 1908, Baden-Powell publicó \"Scouting for Boys\" (Escultismo para Muchachos), que se convirtió en uno de los libros más vendidos de todos los tiempos."
+        },
+        {
+          "type": "info-box",
+          "text": "<strong>Para tu servicio:</strong><br>Brownsea es el primer ensayo de varias cosas que vas a ver en la rama: patrullas, aprender haciendo, vida en la naturaleza, valores e insignias."
         }
       ],
       "reflection": {
-        "prompt": "¿Qué elementos del campamento de Brownsea implementarías en la rama donde vas a servir? ¿Por qué crees que fue tan exitoso?"
+        "prompt": "Recuerda la primera vez que tu patrulla, tu seisena o tu equipo resolvió algo sin que un adulto lo hiciera por ustedes. Escribe qué fue y una cosa que, cuando sirvas, no vas a hacer por ellos."
       },
       "quiz": {
         "title": "Evaluación - Brownsea Island",
         "questions": [
           {
-            "text": "En la Tropa, un Rover cuenta cómo fue el campamento experimental de Brownsea en 1907. Según la lección, ¿a quiénes reunió Baden-Powell?",
+            "text": "El Rover apoya al dirigente de la Tropa a preparar un campamento al estilo de Brownsea, y el dirigente le pregunta en qué momento armó Baden-Powell las patrullas. Según la lección, ¿qué le responde?",
             "options": [
-              "A 20 jóvenes de diferentes clases sociales, en una isla del Canal de la Mancha",
-              "A 40 jóvenes de diferentes clases sociales, en una isla del Canal de la Mancha",
-              "A 40 jóvenes de una misma escuela inglesa, en una isla del Canal de la Mancha"
+              "Que las armó el primer día, mientras se montaba el campamento",
+              "Que las armó el segundo día, mientras se montaba el campamento",
+              "Que las armó el segundo día, al ver con quién se juntaba cada uno"
             ],
             "correctIndex": 0,
-            "evidencia": "20 jóvenes de diferentes clases sociales • 9 días de actividades • 4 patrullas: Cuervos, Lobos, Toros y Chorlitos"
+            "evidencia": "Organización en patrullas, establecimiento del campamento, primeras instrucciones sobre vida al aire libre."
           },
           {
-            "text": "Para un campamento de la Tropa al estilo de Brownsea, un Rover propone organizar a los scouts como en 1907. Según la lección, ¿qué propone?",
+            "text": "Para ese mismo campamento, el Rover le propone al dirigente de la Tropa organizar a los scouts como en Brownsea en 1907. Según la lección, ¿qué propone?",
             "options": [
-              "Cuatro patrullas con nombres de animales, cada una con un dirigente adulto al frente",
-              "Cuatro patrullas con nombres de animales, cada una con su propio líder juvenil",
-              "Cuatro patrullas con nombres de próceres, cada una con un dirigente adulto al frente"
+              "Cuatro patrullas, Cuervos, Lobos, Toros y Halcones, cada una con su propio líder juvenil",
+              "Cuatro patrullas, Cuervos, Lobos, Toros y Halcones, cada una con un adulto al frente",
+              "Cuatro patrullas, Cuervos, Lobos, Toros y Chorlitos, cada una con su propio líder juvenil"
             ],
-            "correctIndex": 1,
+            "correctIndex": 2,
             "evidencia": "4 patrullas: Cuervos, Lobos, Toros y Chorlitos • Cada patrulla con su propio líder juvenil"
           }
         ],
@@ -329,11 +359,26 @@
         {
           "type": "timeline",
           "items": [
-            { "title": "1908: El Libro que Cambió Todo", "description": "\"Escultismo para Muchachos\" se publica por entregas. Miles de jóvenes forman patrullas espontáneamente sin esperar organización adulta." },
-            { "title": "1909: Las Niñas También Quieren", "description": "En el Rally de Crystal Palace aparecen niñas uniformadas que se autodenominan \"Scouts\". Baden-Powell crea las Guías Scouts con su hermana Agnes." },
-            { "title": "1910: Cruce del Atlántico", "description": "El escultismo llega a América, Asia y África. Chile es el primer país hispanohablante en adoptar el movimiento." },
-            { "title": "1920: Primer Jamboree Mundial", "description": "8,000 scouts de 34 países se reúnen en Londres. Baden-Powell es proclamado \"Jefe Scout Mundial\"." },
-            { "title": "1922: Más de 1 Millón de Scouts", "description": "El escultismo ya reúne a más de un millón de scouts en el mundo." }
+            {
+              "title": "1908: El Libro que Cambió Todo",
+              "description": "\"Escultismo para Muchachos\" se publica por entregas. Miles de jóvenes forman patrullas espontáneamente sin esperar organización adulta."
+            },
+            {
+              "title": "1909: Las Niñas También Quieren",
+              "description": "En el Rally de Crystal Palace aparecen niñas uniformadas que se autodenominan \"Scouts\". Baden-Powell crea las Guías Scouts con su hermana Agnes."
+            },
+            {
+              "title": "1910: Cruce del Atlántico",
+              "description": "El escultismo llega a América, Asia y África. Chile es el primer país hispanohablante en adoptar el movimiento."
+            },
+            {
+              "title": "1920: Primer Jamboree Mundial",
+              "description": "8,000 scouts de 34 países se reúnen en Londres. Baden-Powell es proclamado \"Jefe Scout Mundial\"."
+            },
+            {
+              "title": "1922: Más de 1 Millón de Scouts",
+              "description": "El escultismo ya reúne a más de un millón de scouts en el mundo."
+            }
           ]
         },
         {
@@ -377,30 +422,30 @@
         }
       ],
       "reflection": {
-        "prompt": "¿Cómo crees que el escultismo colombiano puede aportar a la hermandad scout mundial? ¿Qué elementos de nuestra cultura enriquecen el movimiento?"
+        "prompt": "Escribe, tal cual, cómo le contarías en dos frases a la rama donde vas a servir que miles de jóvenes formaron patrullas sin esperar a los adultos, y qué pregunta les harías después para conectarlo con su propio equipo."
       },
       "quiz": {
         "title": "Evaluación - Expansión Mundial",
         "questions": [
           {
-            "text": "En la Tropa, una scout pregunta desde cuándo hay niñas en el escultismo. ¿Qué le responde el Rover con lo que trae la lección?",
+            "text": "Para el aniversario del Grupo, la Tropa encuentra un recorte viejo que habla de los «Exploradores Colombianos y Boy Scouts de Colombia», y un scout pregunta qué era eso. ¿Qué le responde el Rover con lo que trae la lección?",
             "options": [
-              "Que en 1909, en el Rally de Crystal Palace, aparecieron niñas y Baden-Powell creó las Guías Scouts con su esposa Olave",
-              "Que en 1920, en el primer Jamboree Mundial, aparecieron niñas y Baden-Powell creó las Guías Scouts con su esposa Olave",
-              "Que en 1909, en el Rally de Crystal Palace, aparecieron niñas y Baden-Powell creó las Guías Scouts con su hermana Agnes"
+              "Que así se llamaba la Asociación Scouts de Colombia, fundada en Bogotá en 1912 y reconocida por la Oficina Internacional en 1933",
+              "Que así se llamaba la Asociación Scouts de Colombia, fundada en Bogotá en 1931 y reconocida por la Oficina Internacional en 1933",
+              "Que así se llamaba la Asociación Scouts de Colombia, fundada en Bogotá en 1912 y reconocida por la Oficina Internacional en 1931"
             ],
-            "correctIndex": 2,
-            "evidencia": "En el Rally de Crystal Palace aparecen niñas uniformadas que se autodenominan \"Scouts\". Baden-Powell crea las Guías Scouts con su hermana Agnes."
+            "correctIndex": 1,
+            "evidencia": "1931: El 22 de junio se funda en Bogotá la Asociación Scouts de Colombia, que entonces se llamaba Exploradores Colombianos y Boy Scouts de Colombia"
           },
           {
-            "text": "Un Rover le cuenta a la Tropa qué pasó en 1908 con Escultismo para Muchachos. Según la lección, ¿qué pasó?",
+            "text": "En la Tropa, un scout que vio un video de scouts de otro país dice que \"allá no son scouts de verdad\" porque sus actividades son muy distintas. Según la lección, ¿qué le explica el Rover?",
             "options": [
-              "Que se publicó por entregas y miles de jóvenes formaron patrullas sin esperar organización adulta",
-              "Que se publicó en un solo tomo y miles de jóvenes formaron patrullas sin esperar organización adulta",
-              "Que se publicó en un solo tomo y miles de maestros formaron patrullas en sus propias escuelas"
+              "Que cada país adapta el programa a su realidad, y por eso el escultismo creció tan rápido en tantas culturas",
+              "Que la OMMS le ajusta a cada país su programa, y por eso el escultismo creció tan rápido en tantas culturas",
+              "Que Baden-Powell dejó un programa para cada cultura, y por eso el escultismo creció tan rápido en tantas culturas"
             ],
             "correctIndex": 0,
-            "evidencia": "se publica por entregas. Miles de jóvenes forman patrullas espontáneamente sin esperar organización adulta."
+            "evidencia": "Adaptabilidad: Cada país adapta el programa a su realidad"
           }
         ],
         "nextLabel": "Continuar al Método Scout ⚙️"
@@ -414,19 +459,63 @@
       "sections": [
         {
           "type": "paragraph",
+          "text": "En Brownsea ya asomaban varios de estos ocho: patrullas, aprender haciendo, la vida en la naturaleza, un código de valores y las insignias, que hoy acompañan la progresión. Aquí los ves completos y, sobre todo, la idea de que funcionan juntos."
+        },
+        {
+          "type": "paragraph",
           "text": "El Método Scout es un sistema educativo único que funciona a través de la interacción de 8 elementos esenciales. Cuando sirvas en otra rama, es fundamental que comprendas cómo se aplica cada uno."
         },
         {
           "type": "method-grid",
           "items": [
-            { "title": "1. 🤝 Promesa y Ley Scout", "description": "Compromiso personal y voluntario con un código de valores positivos expresados en la Promesa y la Ley Scout.", "color": "#e8f5e9", "borderColor": "#4CAF50" },
-            { "title": "2. 🎯 Aprender Haciendo", "description": "Educación activa donde se aprende a través de la experiencia práctica, la observación y la experimentación.", "color": "#e3f2fd", "borderColor": "#2196F3" },
-            { "title": "3. 📈 Progresión Personal", "description": "Cada joven progresa a su propio ritmo, con objetivos personalizados y reconocimiento de logros individuales.", "color": "#f3e5f5", "borderColor": "#9C27B0" },
-            { "title": "4. 👥 Sistema de Equipos", "description": "Pequeños grupos (patrullas/seisenas) donde se desarrolla el liderazgo, la responsabilidad y las habilidades sociales.", "color": "#fce4ec", "borderColor": "#E91E63" },
-            { "title": "5. 🎭 Marco Simbólico", "description": "Uso de símbolos, ceremonias y tradiciones que dan identidad y refuerzan los valores del movimiento.", "color": "#fff3e0", "borderColor": "#FF9800" },
-            { "title": "6. 🌲 Naturaleza", "description": "Contacto directo con el ambiente natural como espacio privilegiado de educación y desarrollo personal.", "color": "#e0f2f1", "borderColor": "#009688" },
-            { "title": "7. 🤝 Apoyo del Adulto", "description": "Acompañamiento de adultos preparados que facilitan y apoyan el proceso educativo sin imponer ni substituir.", "color": "#fff8e1", "borderColor": "#FFC107" },
-            { "title": "8. 🌍 Participación Comunitaria", "description": "Participación activa de los jóvenes en su comunidad, desarrollando conciencia social y compromiso ciudadano.", "color": "#ffebee", "borderColor": "#F44336" }
+            {
+              "title": "1. 🤝 Promesa y Ley Scout",
+              "description": "Compromiso personal y voluntario con un código de valores positivos expresados en la Promesa y la Ley Scout.",
+              "color": "#e8f5e9",
+              "borderColor": "#4CAF50"
+            },
+            {
+              "title": "2. 🎯 Aprender Haciendo",
+              "description": "Educación activa donde se aprende a través de la experiencia práctica, la observación y la experimentación.",
+              "color": "#e3f2fd",
+              "borderColor": "#2196F3"
+            },
+            {
+              "title": "3. 📈 Progresión Personal",
+              "description": "Cada joven progresa a su propio ritmo, con objetivos personalizados y reconocimiento de logros individuales.",
+              "color": "#f3e5f5",
+              "borderColor": "#9C27B0"
+            },
+            {
+              "title": "4. 👥 Sistema de Equipos",
+              "description": "Pequeños grupos (patrullas/seisenas) donde se desarrolla el liderazgo, la responsabilidad y las habilidades sociales.",
+              "color": "#fce4ec",
+              "borderColor": "#E91E63"
+            },
+            {
+              "title": "5. 🎭 Marco Simbólico",
+              "description": "Uso de símbolos, ceremonias y tradiciones que dan identidad y refuerzan los valores del movimiento.",
+              "color": "#fff3e0",
+              "borderColor": "#FF9800"
+            },
+            {
+              "title": "6. 🌲 Naturaleza",
+              "description": "Contacto directo con el ambiente natural como espacio privilegiado de educación y desarrollo personal.",
+              "color": "#e0f2f1",
+              "borderColor": "#009688"
+            },
+            {
+              "title": "7. 🤝 Apoyo del Adulto",
+              "description": "Acompañamiento de adultos preparados que facilitan y apoyan el proceso educativo sin imponer ni substituir.",
+              "color": "#fff8e1",
+              "borderColor": "#FFC107"
+            },
+            {
+              "title": "8. 🌍 Participación Comunitaria",
+              "description": "Participación activa de los jóvenes en su comunidad, desarrollando conciencia social y compromiso ciudadano.",
+              "color": "#ffebee",
+              "borderColor": "#F44336"
+            }
           ]
         },
         {
@@ -440,34 +529,38 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>💡 Para el Rover en servicio:</strong><br>Al apoyar en una rama, verás que el Método funciona cuando TODOS estos elementos actúan de manera equilibrada a lo largo del tiempo, aunque en cada actividad unos se noten más que otros. Por ejemplo:<br>• En manada: el marco simbólico de La Fantasía, con El Libro de las Tierras Vírgenes como fondo motivador + sistema de seisenas + progresión por insignias<br>• En tropa: Mayor énfasis en el sistema de patrullas + vida al aire libre + servicio comunitario"
+          "text": "<strong>💡 Para el Rover en servicio:</strong><br>Al apoyar en una rama, verás que el Método funciona cuando TODOS estos elementos actúan de manera equilibrada a lo largo del tiempo, aunque en cada actividad unos se noten más que otros. Por ejemplo:<br>• En manada: el marco simbólico de La Fantasía, con El Libro de las Tierras Vírgenes como fondo motivador + sistema de seisenas + progresión por insignias<br>• En tropa: Mayor énfasis en el sistema de patrullas + vida al aire libre + servicio comunitario<br>• En la Familia de Cachorros o en la Comunidad: lo verás con ejemplos en el curso de esa rama."
+        },
+        {
+          "type": "info-box",
+          "text": "En <em>Características Educativas</em> vas a ver cada uno de estos 8 elementos a fondo, y por qué ninguno funciona aislado. Aquí te quedas con lo esencial: se equilibran a lo largo del tiempo, no en cada actividad."
         }
       ],
       "reflection": {
-        "prompt": "¿Cuál de los 8 elementos consideras más desafiante para implementar? ¿Cómo los integrarías en una actividad específica?"
+        "prompt": "Piensa en una actividad concreta que viste o viviste en la rama donde vas a servir. Escribe qué elementos del Método se notaron más, cuál casi no apareció y en qué podrías apoyar tú la próxima vez, sin cambiar lo que planeó el dirigente."
       },
       "quiz": {
         "title": "Evaluación - Método Scout",
         "questions": [
           {
-            "text": "En la Tropa, el Rover ve que un dirigente resuelve cada problema por los scouts. Quiere conversarlo desde el elemento Apoyo del Adulto, tal como lo describe la lección. ¿Qué dice ese elemento?",
+            "text": "En la Tropa, el Rover vio que el dirigente le resolvió a una patrulla el problema de su cocina. Después de la reunión, el dirigente le cuenta qué hará la próxima vez. Según cómo describe la lección el Apoyo del Adulto, ¿qué le cuenta?",
             "options": [
-              "Adultos preparados que orientan y corrigen el proceso educativo, sin imponer ni sustituir",
-              "Adultos preparados que facilitan y apoyan el proceso educativo, sin imponer ni sustituir",
-              "Adultos preparados que orientan y corrigen el proceso educativo, con firmeza y cercanía"
+              "Acompañar a la patrulla mientras busca la solución, y dársela si ve que se frustra mucho",
+              "Acompañar a la patrulla mientras ella misma busca la solución, sin imponerle ni sustituirla",
+              "Acompañar a la patrulla dándole la solución ya armada, para que ella solo la ejecute"
             ],
             "correctIndex": 1,
             "evidencia": "Acompañamiento de adultos preparados que facilitan y apoyan el proceso educativo sin imponer ni substituir."
           },
           {
-            "text": "En una reunión de la Tropa casi no se notaron la naturaleza ni el marco simbólico, y el Rover se preocupa. ¿Qué le aclara la lección sobre cómo funciona el Método?",
+            "text": "Antes de revisar el ciclo, el dirigente de la Tropa le pide al Rover que repase lo que dice la lección sobre cómo se viven los elementos del Método en esa rama. ¿Qué encuentra?",
             "options": [
-              "Que funciona cuando los 8 elementos actúan equilibrados a lo largo del tiempo, aunque en cada actividad unos se noten más",
-              "Que funciona cuando sus 5 elementos principales actúan equilibrados a lo largo del tiempo, aunque en cada actividad unos se noten más",
-              "Que funciona cuando sus 5 elementos principales actúan equilibrados en cada actividad, sin que ninguno se note más que otro"
+              "Que en la Tropa pesan más las patrullas, el aire libre y las insignias, y que todos los elementos se equilibran a lo largo del tiempo",
+              "Que en la Tropa pesan más el marco simbólico, el aire libre y las insignias, y que todos los elementos se equilibran a lo largo del tiempo",
+              "Que en la Tropa pesan más las patrullas, el aire libre y el servicio, y que todos los elementos se equilibran a lo largo del tiempo"
             ],
-            "correctIndex": 0,
-            "evidencia": "el Método funciona cuando TODOS estos elementos actúan de manera equilibrada a lo largo del tiempo, aunque en cada actividad unos se noten más que otros"
+            "correctIndex": 2,
+            "evidencia": "En tropa: Mayor énfasis en el sistema de patrullas + vida al aire libre + servicio comunitario"
           }
         ],
         "nextLabel": "Continuar al Impacto Global 💫"
@@ -513,10 +606,22 @@
         {
           "type": "timeline",
           "items": [
-            { "title": "🕊️ Construcción de Paz", "description": "Los Jamborees mundiales reúnen jóvenes de países en conflicto, promoviendo la comprensión intercultural. El escultismo tiene estatus consultivo en la ONU." },
-            { "title": "🌱 Conservación Ambiental", "description": "Millones de scouts participan en proyectos de reforestación, limpieza de playas y ríos, y educación ambiental." },
-            { "title": "❤️ Servicio Comunitario", "description": "Se estima que los scouts contribuyen con más de 2 mil millones de horas de servicio comunitario anualmente a nivel mundial." },
-            { "title": "🚨 Respuesta a Emergencias", "description": "Los scouts son frecuentemente los primeros en responder a desastres naturales, proporcionando ayuda humanitaria y apoyo logístico." }
+            {
+              "title": "🕊️ Construcción de Paz",
+              "description": "Los Jamborees mundiales reúnen jóvenes de países en conflicto, promoviendo la comprensión intercultural. El escultismo tiene estatus consultivo en la ONU."
+            },
+            {
+              "title": "🌱 Conservación Ambiental",
+              "description": "Millones de scouts participan en proyectos de reforestación, limpieza de playas y ríos, y educación ambiental."
+            },
+            {
+              "title": "❤️ Servicio Comunitario",
+              "description": "Se estima que los scouts del mundo han aportado más de 2 mil millones de horas de servicio comunitario."
+            },
+            {
+              "title": "🚨 Respuesta a Emergencias",
+              "description": "Los scouts son frecuentemente los primeros en responder a desastres naturales, proporcionando ayuda humanitaria y apoyo logístico."
+            }
           ]
         },
         {
@@ -543,30 +648,42 @@
             "Programas de prevención de drogas",
             "Inclusión de poblaciones vulnerables"
           ]
+        },
+        {
+          "type": "info-box",
+          "text": "<strong>Para tu servicio:</strong><br>Esos 2 mil millones de horas no salen solo de grandes campañas: también se suman de acciones chicas, como la limpieza de un parque que planea una patrulla. Cuando sirvas, tu aporte es ayudar a que la rama haga la suya, a su medida."
+        },
+        {
+          "type": "info-box",
+          "text": "<strong>¿Y esto para qué?</strong><br>Ya tienes la respuesta para ese niño: para crecer como persona y ayudar a construir un mundo mejor; esa es la misión. Y funciona porque, cuando a los jóvenes se les confía algo real, en pequeños grupos y con un propósito claro, rinden más de lo que los adultos imaginan. Tu servicio es ayudar a que eso pase."
+        },
+        {
+          "type": "info-box",
+          "text": "<strong>Tu siguiente paso.</strong> Sigue con <em>Características Educativas</em> y después con <em>Servir en el Grupo</em>."
         }
       ],
       "reflection": {
-        "prompt": "Cuando sirvas en otra rama de tu Grupo, ¿cómo contribuirás al impacto positivo del escultismo? ¿Qué legado quieres dejar en los niños, niñas y jóvenes con quienes vas a compartir?"
+        "prompt": "Escribe una acción de servicio concreta que hayas visto o hecho en tu Clan o tu Grupo, y ubícala en una de las cuatro contribuciones de la lección. ¿Qué parte de esa acción podrían vivir los niños, niñas o jóvenes de la rama donde vas a servir, a su medida?"
       },
       "quiz": {
         "title": "Evaluación Final - Impacto Global",
         "questions": [
           {
-            "text": "Un Rover arma con la Tropa una cartelera sobre el impacto del escultismo en el mundo. Según la lección, ¿qué cifras pone?",
+            "text": "La Tropa quiere \"hacer algo por el planeta\" y una patrulla dice que eso solo lo logran las organizaciones grandes. ¿Qué le responde el Rover, con lo que trae la lección?",
             "options": [
-              "Más de 200 millones de personas han sido scouts y hoy hay más de 20 millones activos",
-              "Más de 200 millones de personas han sido scouts y hoy hay más de 50 millones activos",
-              "Más de 500 millones de personas han sido scouts y hoy hay más de 50 millones activos"
+              "Que el impacto no sale solo de grandes campañas: también suman acciones chicas, como limpiar un parque, y él les ayuda a hacer la suya",
+              "Que el impacto no sale de grandes campañas sino de acciones chicas, como limpiar un parque, y él les organiza una a su medida",
+              "Que el impacto no sale de grandes campañas sino de acciones chicas, como limpiar un parque, y él les ayuda a hacer la suya"
             ],
-            "correctIndex": 2,
-            "evidencia": "500+ millones de personas han sido scouts • 50+ millones de scouts activos actualmente"
+            "correctIndex": 0,
+            "evidencia": "no salen solo de grandes campañas: también se suman de acciones chicas, como la limpieza de un parque que planea una patrulla"
           },
           {
             "text": "En la Tropa, un scout pregunta qué tiene que ver el escultismo con la paz. ¿Qué le responde el Rover con lo que trae la lección?",
             "options": [
-              "Que los campamentos regionales reúnen jóvenes de zonas en conflicto y que el escultismo tiene estatus consultivo en la ONU",
+              "Que los Jamborees mundiales reúnen jóvenes de países en conflicto y que el escultismo es una agencia de la ONU",
               "Que los Jamborees mundiales reúnen jóvenes de países en conflicto y que el escultismo tiene estatus consultivo en la ONU",
-              "Que los campamentos regionales reúnen jóvenes de zonas en conflicto y que el escultismo tiene voto en la Asamblea de la ONU"
+              "Que los campamentos regionales reúnen jóvenes de zonas en conflicto y que el escultismo es una agencia de la ONU"
             ],
             "correctIndex": 1,
             "evidencia": "Los Jamborees mundiales reúnen jóvenes de países en conflicto, promoviendo la comprensión intercultural. El escultismo tiene estatus consultivo en la ONU."
@@ -577,14 +694,40 @@
     }
   ],
   "achievements": [
-    { "id": "achievement-1", "name": "Historiador Scout", "emoji": "📚", "unlockOnModule": 3 },
-    { "id": "achievement-2", "name": "Conocedor de la Misión", "emoji": "🎯", "unlockOnModule": 2 },
-    { "id": "achievement-3", "name": "Metodólogo Scout", "emoji": "⚙️", "unlockOnModule": 6 },
-    { "id": "achievement-4", "name": "Ciudadano Global", "emoji": "🌍", "unlockOnModule": 7 },
-    { "id": "achievement-5", "name": "Rover Certificado", "emoji": "🎓", "unlockOnModule": -1 }
+    {
+      "id": "achievement-1",
+      "name": "Conocedor de la Misión",
+      "emoji": "🎯",
+      "unlockOnModule": 2
+    },
+    {
+      "id": "achievement-2",
+      "name": "Historiador Scout",
+      "emoji": "📚",
+      "unlockOnModule": 3
+    },
+    {
+      "id": "achievement-3",
+      "name": "Metodólogo Scout",
+      "emoji": "⚙️",
+      "unlockOnModule": 6
+    },
+    {
+      "id": "achievement-4",
+      "name": "Ciudadano Global",
+      "emoji": "🌍",
+      "unlockOnModule": 7
+    },
+    {
+      "id": "achievement-5",
+      "name": "Rover Certificado",
+      "emoji": "🎓",
+      "unlockOnModule": -1
+    }
   ],
   "certificate": {
     "courseName": "FUNDAMENTOS DEL MOVIMIENTO SCOUT",
-    "description": "ha completado exitosamente el curso Fundamentos del Movimiento Scout, demostrando comprensión de su historia y de sus características esenciales, base para servir en su Grupo Scout."
+    "description": "ha completado exitosamente el curso Fundamentos del Movimiento Scout, demostrando comprensión de su historia, su misión y su Método, base para servir en su Grupo Scout.",
+    "commitmentPrompt": "Escribe tu compromiso para tus primeras cuatro reuniones, completando la frase: «En la ___ voy a ayudar a que se note ___ (un elemento del Método o un artículo de la Ley), y nunca voy a hacer por ellos ___»."
   }
 }

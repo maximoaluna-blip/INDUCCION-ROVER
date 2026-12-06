@@ -2,9 +2,9 @@
   {
     "courseId": "fundamentos-scout",
     "title": "Fundamentos del Movimiento Scout",
-    "description": "Curso completo sobre los fundamentos esenciales del Movimiento Scout: historia, misión, método scout y su impacto global. Base de la ruta para servir en el Grupo, apoyando a las otras ramas.",
+    "description": "En unos 30 minutos vas a recorrer de dónde viene el Movimiento Scout (Mafeking, Brownsea, su expansión), qué busca y cómo funciona su Método, para mirar con ojos de servicio lo que ya viviste como scout. Es la base de la ruta Servir en el Grupo.",
     "icon": "🏕️",
-    "duration": "2 horas",
+    "duration": "30 minutos",
     "modules": 7,
     "route": "grupo",
     "level": 1,

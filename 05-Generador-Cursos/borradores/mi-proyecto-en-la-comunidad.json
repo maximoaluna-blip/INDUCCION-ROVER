@@ -3,7 +3,7 @@
   "title": "Mi proyecto de servicio en la comunidad",
   "subtitle": "Ruta Servir en la comunidad · Nivel 3 · Proyecto",
   "description": "Para el Rover que quiere hacer un proyecto de servicio con una organización de su comunidad. En unos 45 minutos ves la necesidad con quienes la viven, diseñas tu proyecto, lo cuidas, lo acuerdas y decides cómo lo vas a evaluar y a mostrar. Lección a lección vas armando tu plan, y al final lo descargas para llevarlo a la reunión donde lo acuerdas. Basado en el Modelo de Aplicación de la Política Nacional de Programa de Jóvenes (2026), la Guía de Dirigente de Clan (2026) y el Equipo de Bolsillo - Rover (2025).",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "route": "comunidad",
   "level": 3,
   "branch": null,
@@ -315,7 +315,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Las tres partes ya las viste en <em>Servir más allá del Grupo</em>: tu <strong>Consejo de Clan</strong>, que establece, orienta y evalúa los proyectos del Clan (<em>Guía de Dirigente de Clan</em>, p. 29); tu <strong>adulto acompañante del Clan</strong>, que asesora los proyectos de los Rovers (<em>Modelo</em>, p. 22); y el <strong>responsable de la organización aliada</strong>. Aquí lo nuevo es que el acuerdo va <strong>por escrito y antes de empezar</strong>: al final de este curso descargas tu plan con un recuadro para que lo firmen las tres. Acordarlo con las tres partes, y que firmen, es una recomendación de este curso; el ejemplo del <em>Equipo de Bolsillo</em> empieza justo por establecer acuerdos con los aliados (p. 26)."
+          "text": "Las tres partes ya las viste en <em>Servir más allá del Grupo</em>: tu <strong>Consejo de Clan</strong>, que establece, orienta y evalúa los proyectos del Clan (<em>Guía de Dirigente de Clan</em>, p. 27); tu <strong>adulto acompañante del Clan</strong>, que asesora los proyectos de los Rovers (<em>Modelo</em>, p. 22); y el <strong>responsable de la organización aliada</strong>. Aquí lo nuevo es que el acuerdo va <strong>por escrito y antes de empezar</strong>: al final de este curso descargas tu plan con un recuadro para que lo firmen las tres. Acordarlo con las tres partes, y que firmen, es una recomendación de este curso; el ejemplo del <em>Equipo de Bolsillo</em> empieza justo por establecer acuerdos con los aliados (p. 26)."
         },
         {
           "type": "plan-builder",

@@ -3,7 +3,7 @@
   "title": "Servir en la Manada",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1 · Manada",
   "description": "Para el Rover que va a servir con niños y niñas de 7 a 10 años. En ~35 minutos vas a conocer cómo son a esa edad, cómo se vive la Selva, cómo hablarles con firmeza y ternura, cómo funcionan las seisenas y el Consejo de Roca, y cómo cuidarlos en cada actividad. Basado en la Guía para el Dirigente de Manada (2026).",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "route": "grupo",
   "level": 1,
   "branch": "manada",
@@ -361,7 +361,7 @@
         },
         {
           "type": "paragraph",
-          "text": "La Guía de Manada recoge la <strong>estrategia 2+1</strong> de la Política A Salvo del Peligro: que siempre haya al menos tres personas presentes —dos adultas responsables y una menor de edad, o una adulta y dos menores—, también en las comunicaciones (p. 64). Vale para todos, dirigentes incluidos. Y como viste en <em>Servir en el Grupo</em>, tú no cuentas en la proporción de adultos de la unidad: esa cuenta la hacen los dirigentes."
+          "text": "La Guía de Manada recoge la <strong>estrategia 2+1</strong> de la Política A Salvo del Peligro: que siempre haya al menos tres personas presentes —dos adultas responsables y una menor de edad, o una adulta y dos menores—, también en las comunicaciones (p. 64). Vale para todos, dirigentes incluidos. Y como viste en <em>Servir en el Grupo</em>, tú no cuentas en la proporción de adultos de la unidad, y ese curso te pidió que tampoco cuentes como uno de los adultos de la 2+1: esas cuentas las hacen los dirigentes."
         },
         {
           "type": "paragraph",

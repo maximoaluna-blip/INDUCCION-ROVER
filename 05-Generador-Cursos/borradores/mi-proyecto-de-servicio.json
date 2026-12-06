@@ -3,7 +3,7 @@
   "title": "Mi proyecto de servicio",
   "subtitle": "Ruta Servir en el Grupo · Nivel 3 · Proyecto",
   "description": "Para el Rover que ya sirve en una rama de su Grupo y quiere hacer un proyecto propio para ella. En unos 45 minutos diagnosticas qué necesita la rama, diseñas tu proyecto, lo cuidas, lo acuerdas y decides cómo lo vas a evaluar. Lección a lección vas armando tu plan, y al final lo descargas para llevarlo a la reunión donde lo acuerdas. Basado en el Modelo de Aplicación de la Política de Programa de Jóvenes (2026) y la Guía de Dirigente de Clan (2026) y el Equipo de Bolsillo - Rover (2025).",
-  "contentVersion": "2026-11-23",
+  "contentVersion": "2026-12-06",
   "route": "grupo",
   "level": 3,
   "branch": null,
@@ -35,7 +35,7 @@
         },
         {
           "type": "paragraph",
-          "text": "En <em>El servicio Rover</em> viste la diferencia: el servicio social se hace <strong>para</strong> alguien; el servicio como proyecto se hace <strong>con</strong> él. Aquí, con la rama y con sus dirigentes. Tú diseñas y ejecutas tu proyecto; lo educativo de la rama sigue siendo de sus dirigentes. Tu proyecto puede ser parte de tu progresión: en el PARCE, cada Rover define en qué proyectos participa y con qué rol (<em>Guía de Dirigente de Clan</em>, p. 28). Y en el Clan, un adulto acompañante asesora hasta cinco proyectos, clubes o iniciativas (<em>Modelo</em>, p. 22). Te recomendamos que el tuyo sea uno de ellos."
+          "text": "En <em>El servicio Rover</em> viste la diferencia: el servicio social se hace <strong>para</strong> alguien; el servicio como proyecto se hace <strong>con</strong> él. Aquí, con la rama y con sus dirigentes. Tú diseñas y ejecutas tu proyecto; lo educativo de la rama sigue siendo de sus dirigentes. Tu proyecto puede ser parte de tu progresión: en el PARCE, cada Rover define en qué proyectos participa y con qué rol (<em>Guía de Dirigente de Clan</em>, p. 26). Y en el Clan, un adulto acompañante asesora hasta cinco proyectos, clubes o iniciativas (<em>Modelo</em>, p. 22). Te recomendamos que el tuyo sea uno de ellos."
         },
         {
           "type": "info-box",
@@ -312,7 +312,7 @@
         },
         {
           "type": "paragraph",
-          "text": "En <em>Servir en el Grupo</em> viste las tres conversaciones de un servicio: con el Jefe de Grupo, con el jefe de la rama y en tu Clan (allí, el Consejo de Clan orienta y evalúa los proyectos en los que participa el Clan, también los que presentan sus integrantes: <em>Guía de Dirigente de Clan</em>, p. 29). Un proyecto se acuerda igual, y en el Clan conviene sumar a tu adulto acompañante, que es quien asesora los proyectos de los Rovers (<em>Modelo</em>, p. 22). Lleva tu plan escrito: al final de este curso lo descargas con un recuadro para que firmen quienes lo acuerdan."
+          "text": "En <em>Servir en el Grupo</em> viste las tres conversaciones de un servicio: con el Jefe de Grupo, con el jefe de la rama y en tu Clan (allí, el Consejo de Clan orienta y evalúa los proyectos en los que participa el Clan, también los que presentan sus integrantes: <em>Guía de Dirigente de Clan</em>, p. 27). Un proyecto se acuerda igual, y en el Clan conviene sumar a tu adulto acompañante, que es quien asesora los proyectos de los Rovers (<em>Modelo</em>, p. 22). Lleva tu plan escrito: al final de este curso lo descargas con un recuadro para que firmen quienes lo acuerdan."
         },
         {
           "type": "plan-builder",
@@ -402,7 +402,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>Qué significa para ti.</strong> Escribe ahora una o dos señales que se puedan ver en la rama si tu proyecto sirvió: algo que pasa, no algo que sientes. Fija una fecha para evaluarlo con el jefe de la rama y con tu adulto acompañante del Clan. Para obtener tu certificado, tu plan tiene que estar completo: el curso certifica que <strong>diseñaste</strong> tu plan. Si lo ejecutas, eso puede contar en tu progresión, como lo acuerdes en tu Clan."
+          "text": "<strong>Qué significa para ti.</strong> Escribe ahora una o dos señales que se puedan ver en la rama si tu proyecto sirvió: algo que pasa, no algo que sientes. Fija una fecha para evaluarlo con el jefe de la rama y con tu adulto acompañante del Clan, y llévalo también a tu Consejo de Clan, que evalúa los proyectos que presentan sus integrantes. Para obtener tu certificado, tu plan tiene que estar completo: el curso certifica que <strong>diseñaste</strong> tu plan. Si lo ejecutas, eso puede contar en tu progresión, como lo acuerdes en tu Clan."
         },
         {
           "type": "plan-builder",

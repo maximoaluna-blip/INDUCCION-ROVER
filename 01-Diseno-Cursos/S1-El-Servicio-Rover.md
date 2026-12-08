@@ -34,6 +34,14 @@ La segunda mitad es cita literal de la *Guía de Dirigente de Clan* 2026, §6.4,
 - **Patrón 6.2:** variante B (apertura narrativa y luego la cita). Las citas son cortas y van en `blockquote`, porque Rover no tiene `policy-quote`.
 - **Reflexiones:** ninguna pide nombres. Hablan de roles («tu dirigente de Clan») y de situaciones.
 
+## Qué cambió el 08-12-2026 (piloto del voluntario novato)
+
+Decisiones sobre el informe `docs/piloto-novato/2026-12-06-rover/informe.md` (registro en `decisiones.md` de esa carpeta). Aplicadas igual en el JSON; `contentVersion` 2026-12-08.
+- **Descripción y objetivo 4 (H-07):** «PARCE» se glosa la primera vez: «tu progresión personal como Rover / en el Clan» (*Guía de Clan* 2026, §4.2).
+- **L1 y L2 (H-09):** la *Guía de Dirigente de Clan* se presenta como «la guía oficial de la Asociación para quienes acompañan a los Clanes», y el *Modelo de Aplicación* como «el documento oficial que explica cómo se vive el Programa de Jóvenes en cada rama» (*Modelo* DNPJ-2026-024, portada).
+- **L2 (H-02):** la carta constitutiva se define al aparecer: «el documento donde el Clan escribe sus acuerdos, deberes y derechos» (*Guía de Clan* 2026, §6.4, tabla de elementos de identidad, p. 31 del PDF).
+- **L4 (H-20):** se mantiene la aclaración del ADR-141 (la Guía anuncia seis y describe cuatro), pero dicha para el lector: «No te falta nada… Esta plataforma trabaja con esas cuatro». La caja «Hoy, en esta plataforma» deja de decir que los cursos de herramientas «se están preparando»: los tres están activos en `cursos.json`.
+
 ## Lecciones
 
 ### 1 · Bienvenida (intro, sin quiz)

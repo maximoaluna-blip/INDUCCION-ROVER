@@ -10,7 +10,7 @@
 | Ruta / nivel | Ruta 1 «Servir en el Grupo» · Nivel 1 «Conocer» (`route: grupo`, `level: 1`, `branch: null`) |
 | Público | Rovers de 18 a 20 años de la Regional Valle del Cauca que van a servir en otra rama de su Grupo |
 | Duración declarada | 30 minutos (medida el 06-12-2026: 1.612 palabras, 12 preguntas y 6 reflexiones; antes decía «2 horas»). Partir el curso queda a decisión del dueño |
-| `contentVersion` | 2026-12-06 |
+| `contentVersion` | 2026-12-08 |
 | Certificado | «FUNDAMENTOS DEL MOVIMIENTO SCOUT» — ha completado exitosamente el curso Fundamentos del Movimiento Scout, demostrando comprensión de su historia, su misión y su Método, base para servir en su Grupo Scout. |
 | Compromiso (`commitmentPrompt`) | «Escribe tu compromiso para tus primeras cuatro reuniones, completando la frase: «En la ___ voy a ayudar a que se note ___ (un elemento del Método o un artículo de la Ley), y nunca voy a hacer por ellos ___».» |
 | Recomendado antes | S1 «El servicio Rover» (cuando exista); no es requisito |
@@ -47,6 +47,17 @@ En unos 30 minutos vas a recorrer de dónde viene el Movimiento Scout (Mafeking,
     - Se cambiaron los distractores no del todo falsos de la 3.2, 6.1 y 7.2.
     - Los enunciados 2.2 y 6.1 dejan de poner al Rover a planear el ciclo o a acordar lo que hará el dirigente.
   - **Pendiente (sin fuente en el corpus):** el programa día a día de Brownsea. La fuente secundaria (ScoutWiki) corre un día los días 2 a 4, y la lección dice «9 días» pero muestra 8. Ninguna pregunta lo evalúa ya. Corregirlo o quitar el detalle por día queda para cuando haya fuente oficial o lo decida el dueño. La cifra de 2 mil millones de horas tampoco está en el corpus.
+
+## Qué cambió el 08-12-2026 (piloto del voluntario novato)
+
+Decisiones sobre el informe `docs/piloto-novato/2026-12-06-rover/informe.md` (registro en `decisiones.md` de esa carpeta). Aplicadas igual en el JSON; `contentVersion` 2026-12-08.
+- **H-01 (falso positivo):** la lista de condiciones de Mafeking está en el JSON como `subitems`; la vista del piloto no la copiaba. Sin cambio.
+- **Bienvenida y descripción (H-04):** el gancho ya no da por hecho un pasado scout: «Quizá te sabes la historia… o quizá llegaste al Clan sin pasar por las otras ramas».
+- **Objetivo 2 (H-14):** «una patrulla o una seisena» pasa a «un pequeño equipo de niños o jóvenes: la patrulla en la Tropa, la seisena en la Manada».
+- **L1 (H-09):** el Estatuto se presenta como «la norma principal de la Asociación» (*Estatuto* 2025, Art. 6, p. 6).
+- **L3, Brownsea (H-08):** «9 días de actividades» pasa a «Un tema de actividades para cada día»: la lista muestra ocho y no hay fuente oficial para el programa día a día. El pendiente de abajo (fuente del programa) sigue abierto.
+- **L5 (H-05):** «La Fantasía, que envuelve toda la vida de la Manada, con las historias de El Libro de las Tierras Vírgenes como fondo motivador» (*Guía de Dirigente de Manada* 2026, §6.9, p. 30).
+- Duración y partición: sin tocar (decisión del dueño).
 
 ## Lecciones
 

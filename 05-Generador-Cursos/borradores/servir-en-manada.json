@@ -2,8 +2,8 @@
   "courseId": "servir-en-manada",
   "title": "Servir en la Manada",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1 · Manada",
-  "description": "Para el Rover que va a servir con niños y niñas de 7 a 10 años. En ~35 minutos vas a conocer cómo son a esa edad, cómo se vive la Selva, cómo hablarles con firmeza y ternura, cómo funcionan las seisenas y el Consejo de Roca, y cómo cuidarlos en cada actividad. Basado en la Guía para el Dirigente de Manada (2026).",
-  "contentVersion": "2026-12-06",
+  "description": "Para el Rover que va a servir con niños y niñas de 7 a 10 años. En ~35 minutos vas a conocer cómo son a esa edad, cómo se vive la Selva, cómo hablarles con firmeza y ternura, cómo funcionan las seisenas (sus pequeños grupos) y el Consejo de Roca (donde los lobatos opinan y deciden), y cómo cuidarlos en cada actividad. Basado en la Guía para el Dirigente de Manada (2026).",
+  "contentVersion": "2026-12-08",
   "route": "grupo",
   "level": 1,
   "branch": "manada",
@@ -43,7 +43,7 @@
             "<strong>Describir</strong> cómo son los niños y niñas de 7 a 10 años",
             "<strong>Distinguir</strong> el marco simbólico, el fondo motivador y los elementos propios de la Manada",
             "<strong>Reformular</strong> una indicación en lenguaje positivo, con firmeza y sin gritos",
-            "<strong>Apoyar</strong> las seisenas y el Consejo de Roca sin quitarles la palabra a los lobatos",
+            "<strong>Apoyar</strong> las seisenas —los pequeños grupos de la Manada— y el Consejo de Roca —su espacio para opinar y decidir— sin quitarles la palabra a los lobatos",
             "<strong>Aplicar</strong> la estrategia 2+1 y la gestión del riesgo en las actividades"
           ]
         }
@@ -150,7 +150,7 @@
           "items": [
             "El lema <strong>«Siempre Mejor»</strong> y el color amarillo",
             "El lobo, la Flor Roja y el Libro de Oro",
-            "El <strong>Gran Clamor</strong>, que se vive con especial fuerza en momentos como la investidura"
+            "El <strong>Gran Clamor</strong>, un elemento ceremonial que refuerza la unidad de la Manada y cobra especial fuerza en momentos como la investidura, cuando un niño o una niña ingresa oficialmente al Movimiento y a la Manada (p. 32)"
           ]
         },
         {
@@ -332,14 +332,14 @@
             "evidencia": "Los lobatos pueden cambiar de seisena, pero no como forma de huir de un conflicto: ahí el adulto acompaña para que aprendan a dialogar"
           },
           {
-            "text": "El Viejo Lobo conduce el Consejo de Roca y te pidió apoyarlo. Hablan siempre los mismos tres lobatos y queda poco tiempo. Antes de seguir, te pide recordar qué busca la Guía con la participación de los lobatos. ¿Qué le recuerdas?",
+            "text": "El Viejo Lobo conduce el Consejo de Roca y te pidió apoyarlo. Hablan siempre los mismos tres lobatos y queda poco tiempo. Según la lección, ¿qué le propones y por qué?",
             "options": [
-              "Que no se trata de que dirijan la Manada, sino de que experimenten su capacidad de convivir",
-              "Que no se trata de que dirijan la Manada, sino de que experimenten su capacidad de aportar",
-              "Que no se trata de que dirijan la Manada, sino de que experimenten su capacidad de escuchar"
+              "Darles la palabra a los que no han hablado, porque la Guía busca que todos aprendan a dirigir la Manada",
+              "Darles la palabra a los que no han hablado, porque la Guía busca que todos experimenten su capacidad de aportar",
+              "Cerrar con lo que propusieron los tres, porque la Guía busca que el Consejo tome decisiones sencillas a tiempo"
             ],
             "correctIndex": 1,
-            "evidencia": "la Guía aclara: «El objetivo no es que dirijan la Manada, sino que experimenten su capacidad de aportar»"
+            "evidencia": "El papel del Viejo Lobo es «facilitar el diálogo, cuidar el respeto y asegurarte de que todos tengan oportunidad de hablar» (p. 54). Y sobre toda la participación de los lobatos, la Guía aclara: «El objetivo no es que dirijan la Manada, sino que experimenten su capacidad de aportar»"
           }
         ],
         "nextLabel": "Continuar: tu apoyo, paso a paso ➡️"
@@ -361,7 +361,7 @@
         },
         {
           "type": "paragraph",
-          "text": "La Guía de Manada recoge la <strong>estrategia 2+1</strong> de la Política A Salvo del Peligro: que siempre haya al menos tres personas presentes —dos adultas responsables y una menor de edad, o una adulta y dos menores—, también en las comunicaciones (p. 64). Vale para todos, dirigentes incluidos. Y como viste en <em>Servir en el Grupo</em>, tú no cuentas en la proporción de adultos de la unidad, y ese curso te pidió que tampoco cuentes como uno de los adultos de la 2+1: esas cuentas las hacen los dirigentes."
+          "text": "La Guía de Manada recoge la <strong>estrategia 2+1</strong> de la Política A Salvo del Peligro: que siempre haya al menos tres personas presentes —dos adultas responsables y una menor de edad, o una adulta y dos menores—, también en las comunicaciones (p. 64). Ojo, porque a veces sorprende: una adulta con dos menores también cumple la 2+1; lo que nunca la cumple es una persona adulta a solas con un solo menor. Vale para todos, dirigentes incluidos. Y como viste en <em>Servir en el Grupo</em>, tú no cuentas en la proporción de adultos de la unidad, y ese curso te pidió que tampoco cuentes como uno de los adultos de la 2+1: esas cuentas las hacen los dirigentes."
         },
         {
           "type": "paragraph",

@@ -41,6 +41,14 @@ Es cita literal de la Guía, p. 9. Al Rover que llega queriendo «poner orden» 
 - **Akela no se define como cargo.** La Guía lo nombra como personaje del libro (p. 30) y en la ceremonia de paso («es presentado a Akela por el Jefe de Grupo», p. 32), pero no dice qué dirigente lo encarna. El curso dice «los Viejos Lobos» (así llama la Guía a los dirigentes, p. 26 y 58) y no afirma quién es Akela.
 - **A Salvo del Peligro:** la Guía de Manada no trae reglas propias de baño ni de contacto como la de Familia. Remite a la política y a la estrategia 2+1 (p. 64). El curso no inventa reglas: aplica la 2+1 y la gestión del riesgo (p. 64–65), y remite a *Servir en el Grupo*.
 
+## Qué cambió el 08-12-2026 (piloto del voluntario novato)
+
+Decisiones sobre el informe `docs/piloto-novato/2026-12-06-rover/informe.md` (registro en `decisiones.md` de esa carpeta). Aplicadas igual en el JSON; `contentVersion` 2026-12-08.
+- **Descripción y objetivo 4 (H-14):** seisenas («sus pequeños grupos») y Consejo de Roca («donde los lobatos opinan y deciden», Guía p. 54) se glosan al aparecer.
+- **L3 (H-15):** Gran Clamor e investidura se definen: «un elemento ceremonial que refuerza la unidad de la Manada y cobra especial fuerza en momentos como la investidura, cuando un niño o una niña ingresa oficialmente al Movimiento y a la Manada (p. 32)».
+- **L5, P2 (H-06):** deja de evaluar una palabra suelta (aportar / convivir / escuchar) y pasa a una decisión: con los mismos tres lobatos hablando, darles la palabra a los demás porque la Guía busca que experimenten su capacidad de aportar (p. 54); distractores: «aprendan a dirigir la Manada» (lo que la cita niega) y cerrar con los tres para decidir a tiempo.
+- **L6 (H-31):** sin cambio doctrinal; la lección dice expresamente lo que sorprende: «una adulta con dos menores también cumple la 2+1; lo que nunca la cumple es una persona adulta a solas con un solo menor» (Política p. 26; Guía p. 64).
+
 ## Lecciones
 
 ### 1 · Bienvenida (intro)

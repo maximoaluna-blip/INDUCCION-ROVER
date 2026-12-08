@@ -2,8 +2,8 @@
   "courseId": "servir-en-el-grupo",
   "title": "Servir en el Grupo",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1",
-  "description": "El curso común de la ruta. En ~40 minutos vas a ubicar la rama donde quieres servir dentro de tu Grupo, entender la diferencia entre apoyar y dirigir, acordar tu servicio con las personas indicadas, aplicar lo básico de A Salvo del Peligro y planear tu primera semana.",
-  "contentVersion": "2026-11-23",
+  "description": "El curso común de la ruta. En ~40 minutos vas a ubicar la rama donde quieres servir dentro de tu Grupo, entender la diferencia entre apoyar y dirigir, acordar tu servicio con las personas indicadas, aplicar lo básico de A Salvo del Peligro, la política de la Asociación que protege a niños, niñas y jóvenes, y planear tu primera semana.",
+  "contentVersion": "2026-12-08",
   "route": "grupo",
   "level": 1,
   "branch": null,
@@ -43,7 +43,7 @@
             "<strong>Ubicar</strong> la rama donde vas a servir dentro de tu Grupo",
             "<strong>Distinguir</strong> lo que hace un Rover que apoya de lo que le corresponde al dirigente",
             "<strong>Acordar</strong> tu servicio con el Jefe de Grupo, el jefe de la rama y tu Clan",
-            "<strong>Aplicar</strong> lo básico de A Salvo del Peligro",
+            "<strong>Aplicar</strong> lo básico de A Salvo del Peligro, la política que protege a niños, niñas y jóvenes en la Asociación",
             "<strong>Planear</strong> tu primera semana de servicio"
           ]
         }
@@ -94,7 +94,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Cada una es una <strong>unidad</strong>: el <em>Modelo de Aplicación</em> la llama «la comunidad educativa básica» (p. 20). La conducen sus dirigentes, y el programa de todas las ramas lo conduce el <strong>Equipo de Jefatura de Grupo</strong>, que arma el Jefe de Grupo con el Subjefe de Grupo, los Jefes y Subjefes de Rama y los Ayudantes y Auxiliares de Jefatura (Reglamento de Grupos, 6.2). El Jefe de Grupo coordina a los dirigentes de las ramas y es quien los nombra (<em>Manual de Cargos y Perfiles</em>, fichas del Jefe de Grupo y de los Jefes de rama)."
+          "text": "Cada una es una <strong>unidad</strong>: el <em>Modelo de Aplicación</em> la llama «la comunidad educativa básica» (p. 20). La conducen sus dirigentes, y el programa de todas las ramas lo conduce el <strong>Equipo de Jefatura de Grupo</strong>, es decir, el Jefe de Grupo con su Subjefe y los dirigentes de todas las ramas (Reglamento de Grupos, 6.2). El Jefe de Grupo coordina a los dirigentes de las ramas y es quien los nombra (<em>Manual de Cargos y Perfiles</em>, fichas del Jefe de Grupo y de los Jefes de rama)."
         },
         {
           "type": "info-box",
@@ -316,7 +316,7 @@
         },
         {
           "type": "paragraph",
-          "text": "La política describe la <strong>estrategia 2+1</strong>, una medida de protección: que siempre haya al menos tres personas presentes en las actividades, interacciones o acompañamientos —dos personas adultas responsables y una menor de edad, o una adulta y dos menores—, y que valga también para las comunicaciones (p. 26). La misma página pide cuidar el contacto en plataformas digitales y la publicación de imágenes de los jóvenes. (No la confundas con la coevaluación 2+1 que quizá conoces del seguimiento de tu progresión: son cosas distintas.)"
+          "text": "La política describe la <strong>estrategia 2+1</strong>, una medida de protección: que siempre haya al menos tres personas presentes en las actividades, interacciones o acompañamientos —dos personas adultas responsables y una menor de edad, o una adulta y dos menores—, y que valga también para las comunicaciones (p. 26). La misma página pide cuidar el contacto en plataformas digitales y la publicación de imágenes de los jóvenes. (Quizá oigas hablar de otra «2+1»: la coevaluación de dos fortalezas y una mejora, con la que a veces se cierra una actividad. Es otra cosa: la 2+1 de esta lección cuenta cuántas personas están presentes.)"
         },
         {
           "type": "info-box",
@@ -391,8 +391,8 @@
           {
             "text": "Al final de una reunión, una niña de la Manada le cuenta al Rover algo que le pasa en casa y le pide que no se lo diga a nadie. El Rover la escucha sin presionarla y va a avisar al dirigente de inmediato. Según la lección, ¿qué le dice a ella antes?",
             "options": [
-              "No le promete el secreto: le dice que lo que le contó tiene solución y que el dirigente lo resolverá pronto",
-              "No le promete el secreto: le dice que lo que le contó tiene solución y que buscará a alguien que pueda ayudar",
+              "No le promete el secreto: le dice que lo que le contó es importante y que antes va a averiguar qué pasó",
+              "No le promete el secreto: le dice que lo que le contó es importante y que pedirá consejo en su Clan",
               "No le promete el secreto: le dice que lo que le contó es importante y que buscará a alguien que pueda ayudar"
             ],
             "correctIndex": 2,

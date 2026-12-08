@@ -2,7 +2,7 @@
   {
     "courseId": "fundamentos-scout",
     "title": "Fundamentos del Movimiento Scout",
-    "description": "En unos 30 minutos vas a recorrer de dónde viene el Movimiento Scout (Mafeking, Brownsea, su expansión), qué busca y cómo funciona su Método, para mirar con ojos de servicio lo que ya viviste como scout. Es la base de la ruta Servir en el Grupo.",
+    "description": "En unos 30 minutos vas a recorrer de dónde viene el Movimiento Scout (Mafeking, Brownsea, su expansión), qué busca y cómo funciona su Método, para mirar con ojos de servicio lo que viviste como scout o lo que vas a encontrar en la rama. Es la base de la ruta Servir en el Grupo.",
     "icon": "🏕️",
     "duration": "30 minutos",
     "modules": 7,
@@ -28,7 +28,7 @@
   {
     "courseId": "servicio-rover",
     "title": "El servicio Rover",
-    "description": "El primer curso de la plataforma. En ~35 minutos vas a entender por qué «Servir» es el lema de tu rama, qué formas toma el servicio, dónde puedes servir —en tu Grupo o en tu comunidad— y cómo tu servicio entra en tu PARCE sin descuidar a tu Clan.",
+    "description": "El primer curso de la plataforma. En ~35 minutos vas a entender por qué «Servir» es el lema de tu rama, qué formas toma el servicio, dónde puedes servir —en tu Grupo o en tu comunidad— y cómo tu servicio entra en tu PARCE, tu progresión personal como Rover, sin descuidar a tu Clan.",
     "icon": "🤝",
     "duration": "35 minutos",
     "modules": 6,
@@ -41,7 +41,7 @@
   {
     "courseId": "servir-en-el-grupo",
     "title": "Servir en el Grupo",
-    "description": "El curso común de la ruta. En ~40 minutos vas a ubicar la rama donde quieres servir dentro de tu Grupo, entender la diferencia entre apoyar y dirigir, acordar tu servicio con las personas indicadas, aplicar lo básico de A Salvo del Peligro y planear tu primera semana.",
+    "description": "El curso común de la ruta. En ~40 minutos vas a ubicar la rama donde quieres servir dentro de tu Grupo, entender la diferencia entre apoyar y dirigir, acordar tu servicio con las personas indicadas, aplicar lo básico de A Salvo del Peligro, la política de la Asociación que protege a niños, niñas y jóvenes, y planear tu primera semana.",
     "icon": "🏕️",
     "duration": "40 minutos",
     "modules": 7,
@@ -67,7 +67,7 @@
   {
     "courseId": "servir-en-manada",
     "title": "Servir en la Manada",
-    "description": "Para el Rover que va a servir con niños y niñas de 7 a 10 años. En ~35 minutos vas a conocer cómo son a esa edad, cómo se vive la Selva, cómo hablarles con firmeza y ternura, cómo funcionan las seisenas y el Consejo de Roca, y cómo cuidarlos en cada actividad. Basado en la Guía para el Dirigente de Manada (2026).",
+    "description": "Para el Rover que va a servir con niños y niñas de 7 a 10 años. En ~35 minutos vas a conocer cómo son a esa edad, cómo se vive la Selva, cómo hablarles con firmeza y ternura, cómo funcionan las seisenas (sus pequeños grupos) y el Consejo de Roca (donde los lobatos opinan y deciden), y cómo cuidarlos en cada actividad. Basado en la Guía para el Dirigente de Manada (2026).",
     "icon": "🐺",
     "duration": "35 minutos",
     "modules": 6,

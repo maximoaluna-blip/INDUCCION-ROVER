@@ -34,6 +34,14 @@ Frase del curso, no cita. Se enuncia en la bienvenida, se retoma en la lección 
 - **La regla 2+1 aplicada a un Rover** es una lectura prudente del curso, y así se presenta. La política habla de «personas adultas responsables», y el Rover es mayor de edad, pero en la rama donde sirve no es el responsable. De ahí la regla práctica: **nunca a solas con un niño, niña o joven, tampoco por chat.**
 - **Reflexiones:** sin nombres, solo roles.
 
+## Qué cambió el 08-12-2026 (piloto del voluntario novato)
+
+Decisiones sobre el informe `docs/piloto-novato/2026-12-06-rover/informe.md` (registro en `decisiones.md` de esa carpeta). Aplicadas igual en el JSON; `contentVersion` 2026-12-08.
+- **Descripción y objetivo 4 (H-10):** «A Salvo del Peligro» se glosa como «la política de la Asociación que protege a niños, niñas y jóvenes» (*Política Nacional A Salvo del Peligro*, dic-2025).
+- **L2 (H-11):** el Equipo de Jefatura se resume como «el Jefe de Grupo con su Subjefe y los dirigentes de todas las ramas» (Reglamento de Grupos 6.2); la lista completa de cargos sale de la prosa.
+- **L5 (H-03):** la aclaración de la otra «2+1» ya no la da por conocida: «la coevaluación de dos fortalezas y una mejora… Es otra cosa: la 2+1 de esta lección cuenta cuántas personas están presentes» (*Recursos Educativos para Dirigentes 2.0*, p. 6; GLOSARIO, «2+1 (dos acepciones)»).
+- **L6, P1 (H-13):** los dos distractores dejan de ser promesas fáciles de descartar («tiene solución») y pasan a errores que la propia lección nombra: averiguar qué pasó («Tú no investigas», Política p. 29) y pedir consejo en el Clan («Ni tu Clan»). La correcta no cambia.
+
 ## Lecciones
 
 ### 1 · Bienvenida (intro)

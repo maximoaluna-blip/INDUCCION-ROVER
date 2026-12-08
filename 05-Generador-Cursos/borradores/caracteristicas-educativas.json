@@ -3,7 +3,7 @@
   "title": "Características Educativas del Movimiento Scout",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1",
   "description": "Curso sobre las características educativas que definen al Movimiento Scout: su propósito, el Método Scout con sus 8 elementos, el sistema de valores y los principios que lo hacen único como movimiento juvenil mundial.",
-  "contentVersion": "2026-12-06",
+  "contentVersion": "2026-12-08",
   "route": "grupo",
   "level": 1,
   "branch": null,
@@ -63,7 +63,7 @@
       "sections": [
         {
           "type": "mission-box",
-          "text": "<h3>🌟 MISIÓN DEL MOVIMIENTO SCOUT</h3><blockquote style=\"font-size: 1.1rem; font-style: italic; text-align: center; margin: 20px 0; color: #1a4b6b;\">\"Contribuir a la educación de los jóvenes, mediante un sistema de valores basado en la Promesa y la Ley Scout, para ayudar a construir un mundo mejor donde las personas se sientan realizadas como individuos y jueguen un papel constructivo en la sociedad.\"</blockquote><p style=\"text-align: center; font-size: 0.9em;\">— Misión del Movimiento Scout, adoptada por la Asociación Scouts de Colombia (Estatuto Nacional 2025, art. 6)</p>"
+          "text": "<h3>🌟 MISIÓN DEL MOVIMIENTO SCOUT</h3><blockquote style=\"font-size: 1.1rem; font-style: italic; text-align: center; margin: 20px 0; color: #1a4b6b;\">\"Contribuir a la educación de los jóvenes, mediante un sistema de valores basado en la Promesa y la Ley Scout, para ayudar a construir un mundo mejor donde las personas se sientan realizadas como individuos y jueguen un papel constructivo en la sociedad.\"</blockquote><p style=\"text-align: center; font-size: 0.9em;\">— Misión del Movimiento Scout, adoptada por la Asociación Scouts de Colombia en su norma principal (Estatuto Nacional 2025, art. 6)</p>"
         },
         {
           "type": "heading",
@@ -614,7 +614,7 @@
             },
             {
               "title": "🐺 Infancia media (Manada de Lobatos, 7 a 10 años)",
-              "description": "Énfasis en el juego, la imaginación, el descubrimiento y la socialización básica dentro del marco simbólico de La Fantasía, que se alimenta de El Libro de las Tierras Vírgenes."
+              "description": "Énfasis en el juego, la imaginación, el descubrimiento y la socialización básica dentro del marco simbólico de La Fantasía, que envuelve toda la vida de la Manada y se alimenta de las historias de El Libro de las Tierras Vírgenes."
             },
             {
               "title": "⚜️ Preadolescencia (Tropa de Scouts, 11 a 14 años)",

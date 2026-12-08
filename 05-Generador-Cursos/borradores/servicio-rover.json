@@ -2,8 +2,8 @@
   "courseId": "servicio-rover",
   "title": "El servicio Rover",
   "subtitle": "Tronco común · Empieza aquí",
-  "description": "El primer curso de la plataforma. En ~35 minutos vas a entender por qué «Servir» es el lema de tu rama, qué formas toma el servicio, dónde puedes servir —en tu Grupo o en tu comunidad— y cómo tu servicio entra en tu PARCE sin descuidar a tu Clan.",
-  "contentVersion": "2026-11-23",
+  "description": "El primer curso de la plataforma. En ~35 minutos vas a entender por qué «Servir» es el lema de tu rama, qué formas toma el servicio, dónde puedes servir —en tu Grupo o en tu comunidad— y cómo tu servicio entra en tu PARCE, tu progresión personal como Rover, sin descuidar a tu Clan.",
+  "contentVersion": "2026-12-08",
   "route": "tronco",
   "level": 1,
   "branch": null,
@@ -31,7 +31,7 @@
         },
         {
           "type": "paragraph",
-          "text": "La segunda mitad de esa frase no es nuestra: es como la <em>Guía de Dirigente de Clan</em> (2026) describe el lema de tu rama. Este curso trata de eso, y de algo muy práctico: dónde y cómo vas a servir tú."
+          "text": "La segunda mitad de esa frase no es nuestra: es como la <em>Guía de Dirigente de Clan</em> (2026), la guía oficial de la Asociación para quienes acompañan a los Clanes, describe el lema de tu rama. Este curso trata de eso, y de algo muy práctico: dónde y cómo vas a servir tú."
         },
         {
           "type": "paragraph",
@@ -47,7 +47,7 @@
             "<strong>Explicar</strong> por qué «Servir» es el lema de la rama y qué tiene que ver con la ciudadanía activa",
             "<strong>Distinguir</strong> una acción espontánea, un servicio social y un servicio como proyecto",
             "<strong>Elegir</strong> dónde vas a servir y qué ruta de la plataforma te corresponde",
-            "<strong>Ubicar</strong> tu servicio dentro de tu PARCE",
+            "<strong>Ubicar</strong> tu servicio dentro de tu PARCE, tu progresión personal en el Clan",
             "<strong>Formular</strong> un compromiso de servicio que cuide a tu Clan"
           ]
         }
@@ -65,7 +65,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Piensa en tu Clan un sábado cualquiera. Pueden estar planeando una salida, discutiendo la carta constitutiva o recogiendo mercado para una familia del barrio. Las tres cosas son vida de Clan. Pero solo una de ellas se parece a lo que tu rama pone en su lema. ¿O no?"
+          "text": "Piensa en tu Clan un sábado cualquiera. Pueden estar planeando una salida, discutiendo la carta constitutiva —el documento donde el Clan escribe sus acuerdos, deberes y derechos— o recogiendo mercado para una familia del barrio. Las tres cosas son vida de Clan. Pero solo una de ellas se parece a lo que tu rama pone en su lema. ¿O no?"
         },
         {
           "type": "paragraph",
@@ -89,7 +89,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Por eso el <em>Modelo de Aplicación</em> define al Clan como <strong>«una comunidad de afianzamiento y servicio»</strong> (p. 21), y a tu rama como el momento de <strong>«compromiso con el servicio a la sociedad»</strong> (p. 19)."
+          "text": "Por eso el <em>Modelo de Aplicación</em> —el documento oficial que explica cómo se vive el Programa de Jóvenes en cada rama— define al Clan como <strong>«una comunidad de afianzamiento y servicio»</strong> (p. 21), y a tu rama como el momento de <strong>«compromiso con el servicio a la sociedad»</strong> (p. 19)."
         },
         {
           "type": "paragraph",
@@ -234,7 +234,7 @@
         },
         {
           "type": "paragraph",
-          "text": "La otra ruta mira hacia afuera: tu barrio, tu vereda, tu ciudad. La <em>Guía de Dirigente de Clan</em> presenta <strong>Scouts por los ODS</strong> como la propuesta que conecta el Programa de Jóvenes con los Objetivos de Desarrollo Sostenible «mediante seis iniciativas y sus desafíos que promueven el aprendizaje por la acción y el servicio comunitario» (p. 61); la Guía las anuncia así, pero describe cuatro, y el <em>Modelo de Aplicación</em> también ordena cuatro (§16.1). Se apoya en el marco de <strong>Mundo Mejor</strong>, que organiza iniciativas y desafíos en cuatro áreas de aprendizaje (<em>Manual de Implementación Marco de Mundo Mejor</em>, p. 9)."
+          "text": "La otra ruta mira hacia afuera: tu barrio, tu vereda, tu ciudad. La <em>Guía de Dirigente de Clan</em> presenta <strong>Scouts por los ODS</strong> como la propuesta que conecta el Programa de Jóvenes con los Objetivos de Desarrollo Sostenible «mediante seis iniciativas y sus desafíos que promueven el aprendizaje por la acción y el servicio comunitario» (p. 61). No te falta nada: aunque esa frase dice «seis», la Guía describe cuatro iniciativas, y el <em>Modelo de Aplicación</em> también ordena cuatro (§16.1). Esta plataforma trabaja con esas cuatro. Se apoya en el marco de <strong>Mundo Mejor</strong>, que organiza iniciativas y desafíos en cuatro áreas de aprendizaje (<em>Manual de Implementación Marco de Mundo Mejor</em>, p. 9)."
         },
         {
           "type": "paragraph",
@@ -242,7 +242,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>Hoy, en esta plataforma:</strong> las dos rutas están abiertas. La de <strong>Servir en la comunidad</strong> empieza con <em>Servir más allá del Grupo: Mundo Mejor</em>, y sus cursos de herramientas por iniciativa se están preparando."
+          "text": "<strong>Hoy, en esta plataforma:</strong> las dos rutas están abiertas. La de <strong>Servir en la comunidad</strong> empieza con <em>Servir más allá del Grupo: Mundo Mejor</em>, y sigue con sus cursos de herramientas por iniciativa."
         }
       ],
       "reflection": {

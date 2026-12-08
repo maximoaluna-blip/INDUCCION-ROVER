@@ -10,7 +10,7 @@
 | Ruta / nivel | Ruta 1 «Servir en el Grupo» · Nivel 1 «Conocer» (`route: grupo`, `level: 1`, `branch: null`) |
 | Público | Rovers de 18 a 20 años de la Regional Valle del Cauca que van a servir en otra rama de su Grupo |
 | Duración declarada | 2 horas (se recorta a ~40 min en la entrega E6, ver spec §4) |
-| `contentVersion` | 2026-12-06 |
+| `contentVersion` | 2026-12-08 |
 | Certificado | «CARACTERÍSTICAS EDUCATIVAS DEL MOVIMIENTO SCOUT» — ha completado exitosamente el curso de Características Educativas del Movimiento Scout, demostrando conocimiento sobre el propósito, método, valores y principios que definen al escultismo mundial |
 | Compromiso (`commitmentPrompt`) | «Escribe una cosa que vas a cuidar del Método cuando sirvas en otra rama, y cómo te vas a dar cuenta de que la estás cuidando.» |
 | Recomendado antes | «El servicio Rover» y «Fundamentos del Movimiento Scout»; no son requisito (la bienvenida lo dice) |
@@ -50,6 +50,13 @@ Re-auditoría doctrinal y regla ciega (mismo día):
 - **Re-auditoría** (0 críticos, 4 mayores, 6 menores): L7 P3 y P4 tenían distractores que *Características Esenciales* p. 36 hace verdaderos (se reescribieron); «caminante» → «nómada» en L5 P2, L5 P3 y L6 P2; caja de L2 «como parte de su comunidad» (p. 8); caja de L5 «también fuera de la reunión» (estrategia 2+1); L3 P2 nombra al dirigente (*Modelo* p. 57); L6 P3 cita el Estatuto Nacional, no la Constitución; principio 6 «Evaluación formativa» (glosario). Hecha la entrada del glosario «Etapas de desarrollo por sección».
 - **Regla ciega** (lectores Sonnet, ADR-162): vuelta 1, 14/20 a ciegas; vuelta 2 (4.3 y 7.3), 12/20; vuelta 3 (tras la re-auditoría), 15/20 y 2 de 6 quizzes; vuelta 4 (L6 P2 y L7 P1–P4 reescritas con dos datos), **13/20 y 1 de 6**; con la lección, 20/20 sin dudas. Verificación doctrinal final: L7 P3 distractor ajustado a «deciden juntos las actividades del Grupo».
 - El build avisa «oveja negra» en 1 de 20 preguntas (solo aviso; estructura de dos datos).
+
+## Qué cambió el 08-12-2026 (piloto del voluntario novato)
+
+Decisiones sobre el informe `docs/piloto-novato/2026-12-06-rover/informe.md` (registro en `decisiones.md` de esa carpeta). Aplicadas igual en el JSON; `contentVersion` 2026-12-08.
+- **L2 (H-09):** la misión se atribuye a la Asociación «en su norma principal (Estatuto Nacional 2025, art. 6)».
+- **L5 (H-05):** «La Fantasía, que envuelve toda la vida de la Manada y se alimenta de las historias de El Libro de las Tierras Vírgenes» (*Guía de Dirigente de Manada* 2026, §6.9, p. 30).
+- Duración («2 horas») y partición: sin tocar (decisión abierta del dueño).
 
 ## Lecciones
 

@@ -2,8 +2,8 @@
   "courseId": "fundamentos-scout",
   "title": "Fundamentos del Movimiento Scout",
   "subtitle": "Ruta Servir en el Grupo · Nivel 1",
-  "description": "En unos 30 minutos vas a recorrer de dónde viene el Movimiento Scout (Mafeking, Brownsea, su expansión), qué busca y cómo funciona su Método, para mirar con ojos de servicio lo que ya viviste como scout. Es la base de la ruta Servir en el Grupo.",
-  "contentVersion": "2026-12-06",
+  "description": "En unos 30 minutos vas a recorrer de dónde viene el Movimiento Scout (Mafeking, Brownsea, su expansión), qué busca y cómo funciona su Método, para mirar con ojos de servicio lo que viviste como scout o lo que vas a encontrar en la rama. Es la base de la ruta Servir en el Grupo.",
+  "contentVersion": "2026-12-08",
   "route": "grupo",
   "level": 1,
   "branch": null,
@@ -23,13 +23,13 @@
       "sections": [
         {
           "type": "paragraph",
-          "text": "Seguro te sabes la historia: Mafeking, Brownsea, la pañoleta. Pero el primer sábado que sirvas en otra rama, un niño te va a preguntar \"¿y esto para qué?\", y vas a notar que una cosa es haberlo vivido y otra es saber por qué funciona. Este curso es para eso: mirar lo que ya conoces con ojos de quien va a servir."
+          "text": "Quizá te sabes la historia —Mafeking, Brownsea, la pañoleta—, o quizá llegaste al Clan sin pasar por las otras ramas. En los dos casos, el primer sábado que sirvas en otra rama un niño te va a preguntar \"¿y esto para qué?\", y no basta con haberlo vivido ni con haberlo oído: hay que saber por qué funciona. Este curso es para eso: mirar de dónde viene lo que vas a encontrar en la rama, con ojos de quien va a servir."
         },
         {
           "type": "course-objectives",
           "items": [
             "<strong>Explicar</strong> a un niño o a una familia para qué existe el Movimiento Scout, con su misión.",
-            "<strong>Relacionar</strong> lo que pasó en Mafeking y en Brownsea con cómo funciona hoy una patrulla o una seisena.",
+            "<strong>Relacionar</strong> lo que pasó en Mafeking y en Brownsea con cómo funciona hoy un pequeño equipo de niños o jóvenes: la patrulla en la Tropa, la seisena en la Manada.",
             "<strong>Distinguir</strong> lo que busca el escultismo (sus propósitos) de cómo lo logra (los elementos del Método).",
             "<strong>Reconocer</strong> en una actividad real qué elementos del Método se notan, sabiendo que se equilibran a lo largo del tiempo."
           ]
@@ -57,7 +57,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Según el Estatuto de la Asociación (Art. 6), la misión se cumple de tres formas: los jóvenes participan en un proceso de <strong>educación no formal</strong> durante sus años de formación; un método específico convierte a <strong>cada joven en el principal agente de su propio desarrollo</strong>, para que llegue a ser una persona autónoma, solidaria, responsable y comprometida; y se les ayuda a establecer un sistema de valores para su vida, que se expresa en la <strong>Promesa y la Ley Scout</strong>."
+          "text": "Según el Estatuto, la norma principal de la Asociación (Art. 6), la misión se cumple de tres formas: los jóvenes participan en un proceso de <strong>educación no formal</strong> durante sus años de formación; un método específico convierte a <strong>cada joven en el principal agente de su propio desarrollo</strong>, para que llegue a ser una persona autónoma, solidaria, responsable y comprometida; y se les ayuda a establecer un sistema de valores para su vida, que se expresa en la <strong>Promesa y la Ley Scout</strong>."
         },
         {
           "type": "heading",
@@ -242,7 +242,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>🏕️ El Campamento Experimental</strong><br>• 20 jóvenes de diferentes clases sociales<br>• 9 días de actividades<br>• 4 patrullas: Cuervos, Lobos, Toros y Chorlitos<br>• Cada patrulla con su propio líder juvenil"
+          "text": "<strong>🏕️ El Campamento Experimental</strong><br>• 20 jóvenes de diferentes clases sociales<br>• Un tema de actividades para cada día<br>• 4 patrullas: Cuervos, Lobos, Toros y Chorlitos<br>• Cada patrulla con su propio líder juvenil"
         },
         {
           "type": "heading",
@@ -529,7 +529,7 @@
         },
         {
           "type": "info-box",
-          "text": "<strong>💡 Para el Rover en servicio:</strong><br>Al apoyar en una rama, verás que el Método funciona cuando TODOS estos elementos actúan de manera equilibrada a lo largo del tiempo, aunque en cada actividad unos se noten más que otros. Por ejemplo:<br>• En manada: el marco simbólico de La Fantasía, con El Libro de las Tierras Vírgenes como fondo motivador + sistema de seisenas + progresión por insignias<br>• En tropa: Mayor énfasis en el sistema de patrullas + vida al aire libre + servicio comunitario<br>• En la Familia de Cachorros o en la Comunidad: lo verás con ejemplos en el curso de esa rama."
+          "text": "<strong>💡 Para el Rover en servicio:</strong><br>Al apoyar en una rama, verás que el Método funciona cuando TODOS estos elementos actúan de manera equilibrada a lo largo del tiempo, aunque en cada actividad unos se noten más que otros. Por ejemplo:<br>• En manada: el marco simbólico de La Fantasía, que envuelve toda la vida de la Manada, con las historias de El Libro de las Tierras Vírgenes como fondo motivador + sistema de seisenas + progresión por insignias<br>• En tropa: Mayor énfasis en el sistema de patrullas + vida al aire libre + servicio comunitario<br>• En la Familia de Cachorros o en la Comunidad: lo verás con ejemplos en el curso de esa rama."
         },
         {
           "type": "info-box",
